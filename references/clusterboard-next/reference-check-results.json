@@ -1,0 +1,134 @@
+{
+  "scope": "Actual current prototype modules in Node VM; minimal DOM and localStorage mocks. Not browser QA, not security testing.",
+  "date": "2026-12-03",
+  "summary": {
+    "checks": 12,
+    "passed": 12,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "name": "Clean boot has shared context, no implicit actor or auth controls",
+      "pass": true,
+      "evidence": {
+        "route": "structure",
+        "actor": null,
+        "persisted": true
+      }
+    },
+    {
+      "name": "Cascade change saves IDs and excludes runtime data",
+      "pass": true,
+      "evidence": {
+        "scope": {
+          "streamId": "efs",
+          "teamId": "t01",
+          "personId": "p004"
+        },
+        "depth": "team"
+      }
+    },
+    {
+      "name": "Fresh VM / reopened page restores saved filters and depth",
+      "pass": true,
+      "evidence": {
+        "scope": {
+          "streamId": "efs",
+          "teamId": "t01",
+          "personId": "p004"
+        },
+        "depth": "team"
+      }
+    },
+    {
+      "name": "Invalid JSON and unknown format version recover without impersonation",
+      "pass": true,
+      "evidence": {
+        "inputs": 4
+      }
+    },
+    {
+      "name": "Preferences validate hierarchy, enum values, deleted IDs and bounded search",
+      "pass": true,
+      "evidence": {
+        "invalid": {
+          "streamId": "sdk",
+          "teamId": "all",
+          "personId": "all"
+        },
+        "derivedParent": "efs"
+      }
+    },
+    {
+      "name": "Denied storage renders and keeps new filters for session",
+      "pass": true,
+      "evidence": {
+        "persistence": "unavailable",
+        "scope": {
+          "streamId": "efs",
+          "teamId": "t01",
+          "personId": "p004"
+        }
+      }
+    },
+    {
+      "name": "Quota error does not discard restored filters or report a saved change",
+      "pass": true,
+      "evidence": {
+        "current": "p003",
+        "stored": "p004"
+      }
+    },
+    {
+      "name": "Hierarchical switch clears incompatible child selections",
+      "pass": true,
+      "evidence": {
+        "reset": {
+          "streamId": "all",
+          "teamId": "all",
+          "personId": "all"
+        }
+      }
+    },
+    {
+      "name": "Dual assignments remain visible while headcount and FTE stay distinct",
+      "pass": true,
+      "evidence": {
+        "teams": [
+          "t01",
+          "t04"
+        ],
+        "uniquePeople": 1,
+        "fte": 1
+      }
+    },
+    {
+      "name": "Stream filter gives matching cards and initiative counts",
+      "pass": true,
+      "evidence": {
+        "goals": 1,
+        "openTasks": 1,
+        "initiatives": 2,
+        "undated": 1
+      }
+    },
+    {
+      "name": "Person filter includes goal contributions without hiding all open tasks",
+      "pass": true,
+      "evidence": {
+        "goals": 3,
+        "review": 1,
+        "open": 4
+      }
+    },
+    {
+      "name": "Overall and participant updates have explicit subjects without verified identity",
+      "pass": true,
+      "evidence": {
+        "recordedFor": "p004",
+        "identityVerified": false,
+        "actorAfterReset": null
+      }
+    }
+  ]
+}

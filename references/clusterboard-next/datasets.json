@@ -1,0 +1,5535 @@
+{
+  "meta": {
+    "seed": 1400312,
+    "synthetic": true,
+    "asOf": "2026-12-03",
+    "usage": "Модельные симуляции и концептуальные экраны. Не данные пользователя."
+  },
+  "sparse": {
+    "id": "sparse",
+    "label": "Синтетические данные",
+    "seed": 1400312,
+    "streams": [
+      {
+        "id": "efs",
+        "name": "ЕФС",
+        "leadPersonId": "p001"
+      },
+      {
+        "id": "tips",
+        "name": "СберЧаевые",
+        "leadPersonId": null
+      },
+      {
+        "id": "sdk",
+        "name": "Платёжный SDK",
+        "leadPersonId": "p009"
+      }
+    ],
+    "teams": [
+      {
+        "id": "t01",
+        "streamId": "efs",
+        "name": "Клиентский путь",
+        "leadPersonId": "p001"
+      },
+      {
+        "id": "t02",
+        "streamId": "tips",
+        "name": "Интеграции ЕФС",
+        "leadPersonId": null
+      },
+      {
+        "id": "t03",
+        "streamId": "sdk",
+        "name": "Сервисы платформы",
+        "leadPersonId": "p009"
+      }
+    ],
+    "people": [
+      {
+        "id": "p001",
+        "name": "Алексей Орлов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Тимлид",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p002",
+        "name": "Мария Орлова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p003",
+        "name": "Дмитрий Орлов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p004",
+        "name": "Анна Орлова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p005",
+        "name": "Илья Орлов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t02",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p006",
+        "name": "Ольга Орлова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t02",
+        "role": "QA-инженер",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p007",
+        "name": "Никита Орлов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t02",
+        "role": "Системный аналитик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p008",
+        "name": "Елена Орлова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t02",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p009",
+        "name": "Артём Орлов",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t03",
+        "role": "Тимлид",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p010",
+        "name": "Софья Орлова",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t03",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p011",
+        "name": "Максим Орлов",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t03",
+        "role": "QA-инженер",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p012",
+        "name": "Виктория Орлова",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t03",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      }
+    ],
+    "positions": [
+      {
+        "id": "pos001",
+        "personId": "p001",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos002",
+        "personId": "p002",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos003",
+        "personId": "p003",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos004",
+        "personId": "p004",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos005",
+        "personId": "p005",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos006",
+        "personId": "p006",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos007",
+        "personId": "p007",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos008",
+        "personId": "p008",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos009",
+        "personId": "p009",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos010",
+        "personId": "p010",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos011",
+        "personId": "p011",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos012",
+        "personId": "p012",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "vac01",
+        "personId": null,
+        "teamId": "t01",
+        "load": 100,
+        "vacant": true,
+        "role": "Открытая вакансия разработчика"
+      },
+      {
+        "id": "vac02",
+        "personId": null,
+        "teamId": "t02",
+        "load": 100,
+        "vacant": true,
+        "role": "Открытая вакансия разработчика"
+      },
+      {
+        "id": "vac03",
+        "personId": null,
+        "teamId": "t03",
+        "load": 100,
+        "vacant": true,
+        "role": "Открытая вакансия разработчика"
+      },
+      {
+        "id": "vac04",
+        "personId": null,
+        "teamId": "t01",
+        "load": 100,
+        "vacant": true,
+        "role": "Открытая вакансия разработчика"
+      },
+      {
+        "id": "vac05",
+        "personId": null,
+        "teamId": "t02",
+        "load": 100,
+        "vacant": true,
+        "role": "Открытая вакансия разработчика"
+      },
+      {
+        "id": "vac06",
+        "personId": null,
+        "teamId": "t03",
+        "load": 100,
+        "vacant": true,
+        "role": "Открытая вакансия разработчика"
+      }
+    ],
+    "products": [
+      {
+        "id": "prd01",
+        "name": "Продукт · Клиентский путь",
+        "teamIds": [
+          "t01"
+        ],
+        "ownerIds": [
+          "p001",
+          "p002"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "prd03",
+        "name": "Продукт · Сервисы платформы",
+        "teamIds": [
+          "t03"
+        ],
+        "ownerIds": [
+          "p009",
+          "p010"
+        ],
+        "isSynthetic": true
+      }
+    ]
+  },
+  "standard": {
+    "id": "standard",
+    "label": "Синтетические данные",
+    "seed": 1400312,
+    "streams": [
+      {
+        "id": "efs",
+        "name": "ЕФС",
+        "leadPersonId": "p001"
+      },
+      {
+        "id": "tips",
+        "name": "СберЧаевые",
+        "leadPersonId": "p051"
+      },
+      {
+        "id": "sdk",
+        "name": "Платёжный SDK",
+        "leadPersonId": "p095"
+      }
+    ],
+    "teams": [
+      {
+        "id": "t01",
+        "streamId": "efs",
+        "name": "Клиентский путь",
+        "leadPersonId": "p001"
+      },
+      {
+        "id": "t02",
+        "streamId": "efs",
+        "name": "Интеграции ЕФС",
+        "leadPersonId": "p011"
+      },
+      {
+        "id": "t03",
+        "streamId": "efs",
+        "name": "Сервисы платформы",
+        "leadPersonId": "p021"
+      },
+      {
+        "id": "t04",
+        "streamId": "efs",
+        "name": "Данные и аналитика",
+        "leadPersonId": "p031"
+      },
+      {
+        "id": "t05",
+        "streamId": "efs",
+        "name": "Надёжность ЕФС",
+        "leadPersonId": "p041"
+      },
+      {
+        "id": "t06",
+        "streamId": "tips",
+        "name": "Core Чаевых",
+        "leadPersonId": "p051"
+      },
+      {
+        "id": "t07",
+        "streamId": "tips",
+        "name": "Партнёрские интеграции",
+        "leadPersonId": "p062"
+      },
+      {
+        "id": "t08",
+        "streamId": "tips",
+        "name": "Продуктовый опыт",
+        "leadPersonId": "p073"
+      },
+      {
+        "id": "t09",
+        "streamId": "tips",
+        "name": "Расчёты и сверки",
+        "leadPersonId": "p084"
+      },
+      {
+        "id": "t10",
+        "streamId": "sdk",
+        "name": "Web SDK",
+        "leadPersonId": "p095"
+      },
+      {
+        "id": "t11",
+        "streamId": "sdk",
+        "name": "Mobile SDK",
+        "leadPersonId": "p105"
+      },
+      {
+        "id": "t12",
+        "streamId": "sdk",
+        "name": "API и контракты",
+        "leadPersonId": "p114"
+      },
+      {
+        "id": "t13",
+        "streamId": "sdk",
+        "name": "SDK QA",
+        "leadPersonId": "p123"
+      },
+      {
+        "id": "t14",
+        "streamId": "sdk",
+        "name": "Платформа SDK",
+        "leadPersonId": "p132"
+      }
+    ],
+    "people": [
+      {
+        "id": "p001",
+        "name": "Алексей Орлов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Тимлид",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p002",
+        "name": "Мария Орлова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p003",
+        "name": "Дмитрий Орлов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p004",
+        "name": "Анна Орлова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p005",
+        "name": "Илья Орлов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p006",
+        "name": "Ольга Орлова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "QA-инженер",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p007",
+        "name": "Никита Орлов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p008",
+        "name": "Елена Орлова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p009",
+        "name": "Артём Орлов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p010",
+        "name": "Софья Орлова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p011",
+        "name": "Максим Орлов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "Тимлид",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p012",
+        "name": "Виктория Орлова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "Системный аналитик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p013",
+        "name": "Павел Орлов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p014",
+        "name": "Ирина Орлова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p015",
+        "name": "Роман Орлов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p016",
+        "name": "Алина Орлова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "QA-инженер",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p017",
+        "name": "Сергей Орлов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p018",
+        "name": "Дарья Орлова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p019",
+        "name": "Михаил Орлов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p020",
+        "name": "Юлия Орлова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p021",
+        "name": "Алексей Смирнов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "Тимлид",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p022",
+        "name": "Мария Смирнова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p023",
+        "name": "Дмитрий Смирнов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p024",
+        "name": "Анна Смирнова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "Системный аналитик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p025",
+        "name": "Илья Смирнов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p026",
+        "name": "Ольга Смирнова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "QA-инженер",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p027",
+        "name": "Никита Смирнов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p028",
+        "name": "Елена Смирнова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p029",
+        "name": "Артём Смирнов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p030",
+        "name": "Софья Смирнова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p031",
+        "name": "Максим Смирнов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t04",
+        "role": "Тимлид",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p032",
+        "name": "Виктория Смирнова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t04",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p033",
+        "name": "Павел Смирнов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t04",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p034",
+        "name": "Ирина Смирнова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t04",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p035",
+        "name": "Роман Смирнов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t04",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p036",
+        "name": "Алина Смирнова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t04",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p037",
+        "name": "Сергей Смирнов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t04",
+        "role": "Системный аналитик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p038",
+        "name": "Дарья Смирнова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t04",
+        "role": "Системный аналитик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p039",
+        "name": "Михаил Смирнов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t04",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p040",
+        "name": "Юлия Смирнова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t04",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p041",
+        "name": "Алексей Морозов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t05",
+        "role": "Тимлид",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p042",
+        "name": "Мария Морозова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t05",
+        "role": "Системный аналитик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p043",
+        "name": "Дмитрий Морозов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t05",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p044",
+        "name": "Анна Морозова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t05",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p045",
+        "name": "Илья Морозов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t05",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p046",
+        "name": "Ольга Морозова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t05",
+        "role": "Системный аналитик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p047",
+        "name": "Никита Морозов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t05",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p048",
+        "name": "Елена Морозова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t05",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p049",
+        "name": "Артём Морозов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t05",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p050",
+        "name": "Софья Морозова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t05",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p051",
+        "name": "Максим Морозов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t06",
+        "role": "Тимлид",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p052",
+        "name": "Виктория Морозова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t06",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p053",
+        "name": "Павел Морозов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t06",
+        "role": "Системный аналитик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p054",
+        "name": "Ирина Морозова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t06",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p055",
+        "name": "Роман Морозов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t06",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p056",
+        "name": "Алина Морозова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t06",
+        "role": "Системный аналитик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p057",
+        "name": "Сергей Морозов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t06",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p058",
+        "name": "Дарья Морозова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t06",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p059",
+        "name": "Михаил Морозов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t06",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p060",
+        "name": "Юлия Морозова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t06",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p061",
+        "name": "Алексей Волков",
+        "homeStreamId": "tips",
+        "homeTeamId": "t06",
+        "role": "Системный аналитик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p062",
+        "name": "Мария Волкова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t07",
+        "role": "Тимлид",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p063",
+        "name": "Дмитрий Волков",
+        "homeStreamId": "tips",
+        "homeTeamId": "t07",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p064",
+        "name": "Анна Волкова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t07",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p065",
+        "name": "Илья Волков",
+        "homeStreamId": "tips",
+        "homeTeamId": "t07",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p066",
+        "name": "Ольга Волкова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t07",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p067",
+        "name": "Никита Волков",
+        "homeStreamId": "tips",
+        "homeTeamId": "t07",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p068",
+        "name": "Елена Волкова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t07",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p069",
+        "name": "Артём Волков",
+        "homeStreamId": "tips",
+        "homeTeamId": "t07",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p070",
+        "name": "Софья Волкова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t07",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p071",
+        "name": "Максим Волков",
+        "homeStreamId": "tips",
+        "homeTeamId": "t07",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p072",
+        "name": "Виктория Волкова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t07",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p073",
+        "name": "Павел Волков",
+        "homeStreamId": "tips",
+        "homeTeamId": "t08",
+        "role": "Тимлид",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p074",
+        "name": "Ирина Волкова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t08",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p075",
+        "name": "Роман Волков",
+        "homeStreamId": "tips",
+        "homeTeamId": "t08",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p076",
+        "name": "Алина Волкова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t08",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p077",
+        "name": "Сергей Волков",
+        "homeStreamId": "tips",
+        "homeTeamId": "t08",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p078",
+        "name": "Дарья Волкова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t08",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p079",
+        "name": "Михаил Волков",
+        "homeStreamId": "tips",
+        "homeTeamId": "t08",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p080",
+        "name": "Юлия Волкова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t08",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p081",
+        "name": "Алексей Соколов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t08",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p082",
+        "name": "Мария Соколова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t08",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p083",
+        "name": "Дмитрий Соколов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t08",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p084",
+        "name": "Анна Соколова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t09",
+        "role": "Тимлид",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p085",
+        "name": "Илья Соколов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t09",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p086",
+        "name": "Ольга Соколова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t09",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p087",
+        "name": "Никита Соколов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t09",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p088",
+        "name": "Елена Соколова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t09",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p089",
+        "name": "Артём Соколов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t09",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p090",
+        "name": "Софья Соколова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t09",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p091",
+        "name": "Максим Соколов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t09",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p092",
+        "name": "Виктория Соколова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t09",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p093",
+        "name": "Павел Соколов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t09",
+        "role": "Системный аналитик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p094",
+        "name": "Ирина Соколова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t09",
+        "role": "Системный аналитик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p095",
+        "name": "Роман Соколов",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t10",
+        "role": "Тимлид",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p096",
+        "name": "Алина Соколова",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t10",
+        "role": "Системный аналитик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p097",
+        "name": "Сергей Соколов",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t10",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p098",
+        "name": "Дарья Соколова",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t10",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p099",
+        "name": "Михаил Соколов",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t10",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p100",
+        "name": "Юлия Соколова",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t10",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p101",
+        "name": "Алексей Кузнецов",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t10",
+        "role": "Системный аналитик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p102",
+        "name": "Мария Кузнецова",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t10",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p103",
+        "name": "Дмитрий Кузнецов",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t10",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p104",
+        "name": "Анна Кузнецова",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t10",
+        "role": "Системный аналитик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p105",
+        "name": "Илья Кузнецов",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t11",
+        "role": "Тимлид",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p106",
+        "name": "Ольга Кузнецова",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t11",
+        "role": "Системный аналитик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p107",
+        "name": "Никита Кузнецов",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t11",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p108",
+        "name": "Елена Кузнецова",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t11",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p109",
+        "name": "Артём Кузнецов",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t11",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p110",
+        "name": "Софья Кузнецова",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t11",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p111",
+        "name": "Максим Кузнецов",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t11",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p112",
+        "name": "Виктория Кузнецова",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t11",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p113",
+        "name": "Павел Кузнецов",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t11",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p114",
+        "name": "Ирина Кузнецова",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t12",
+        "role": "Тимлид",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p115",
+        "name": "Роман Кузнецов",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t12",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p116",
+        "name": "Алина Кузнецова",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t12",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p117",
+        "name": "Сергей Кузнецов",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t12",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p118",
+        "name": "Дарья Кузнецова",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t12",
+        "role": "Системный аналитик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p119",
+        "name": "Михаил Кузнецов",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t12",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p120",
+        "name": "Юлия Кузнецова",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t12",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p121",
+        "name": "Алексей Лебедев",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t12",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p122",
+        "name": "Мария Лебедева",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t12",
+        "role": "Системный аналитик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p123",
+        "name": "Дмитрий Лебедев",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t13",
+        "role": "Тимлид",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p124",
+        "name": "Анна Лебедева",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t13",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p125",
+        "name": "Илья Лебедев",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t13",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p126",
+        "name": "Ольга Лебедева",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t13",
+        "role": "Системный аналитик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p127",
+        "name": "Никита Лебедев",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t13",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p128",
+        "name": "Елена Лебедева",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t13",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p129",
+        "name": "Артём Лебедев",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t13",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p130",
+        "name": "Софья Лебедева",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t13",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p131",
+        "name": "Максим Лебедев",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t13",
+        "role": "QA-инженер",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p132",
+        "name": "Виктория Лебедева",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t14",
+        "role": "Тимлид",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p133",
+        "name": "Павел Лебедев",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t14",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p134",
+        "name": "Ирина Лебедева",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t14",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p135",
+        "name": "Роман Лебедев",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t14",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p136",
+        "name": "Алина Лебедева",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t14",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p137",
+        "name": "Сергей Лебедев",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t14",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p138",
+        "name": "Дарья Лебедева",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t14",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p139",
+        "name": "Михаил Лебедев",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t14",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p140",
+        "name": "Юлия Лебедева",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t14",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      }
+    ],
+    "positions": [
+      {
+        "id": "pos001",
+        "personId": "p001",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos002",
+        "personId": "p002",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos003",
+        "personId": "p003",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos004",
+        "personId": "p004",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos005",
+        "personId": "p005",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos006",
+        "personId": "p006",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos007",
+        "personId": "p007",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos008",
+        "personId": "p008",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos009",
+        "personId": "p009",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos010",
+        "personId": "p010",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos011",
+        "personId": "p011",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos012",
+        "personId": "p012",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos013",
+        "personId": "p013",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos014",
+        "personId": "p014",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos015",
+        "personId": "p015",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos016",
+        "personId": "p016",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos017",
+        "personId": "p017",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos018",
+        "personId": "p018",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos019",
+        "personId": "p019",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos020",
+        "personId": "p020",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos021",
+        "personId": "p021",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos022",
+        "personId": "p022",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos023",
+        "personId": "p023",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos024",
+        "personId": "p024",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos025",
+        "personId": "p025",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos026",
+        "personId": "p026",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos027",
+        "personId": "p027",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos028",
+        "personId": "p028",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos029",
+        "personId": "p029",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos030",
+        "personId": "p030",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos031",
+        "personId": "p031",
+        "teamId": "t04",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos032",
+        "personId": "p032",
+        "teamId": "t04",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos033",
+        "personId": "p033",
+        "teamId": "t04",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos034",
+        "personId": "p034",
+        "teamId": "t04",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos035",
+        "personId": "p035",
+        "teamId": "t04",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos036",
+        "personId": "p036",
+        "teamId": "t04",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos037",
+        "personId": "p037",
+        "teamId": "t04",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos038",
+        "personId": "p038",
+        "teamId": "t04",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos039",
+        "personId": "p039",
+        "teamId": "t04",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos040",
+        "personId": "p040",
+        "teamId": "t04",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos041",
+        "personId": "p041",
+        "teamId": "t05",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos042",
+        "personId": "p042",
+        "teamId": "t05",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos043",
+        "personId": "p043",
+        "teamId": "t05",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos044",
+        "personId": "p044",
+        "teamId": "t05",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos045",
+        "personId": "p045",
+        "teamId": "t05",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos046",
+        "personId": "p046",
+        "teamId": "t05",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos047",
+        "personId": "p047",
+        "teamId": "t05",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos048",
+        "personId": "p048",
+        "teamId": "t05",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos049",
+        "personId": "p049",
+        "teamId": "t05",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos050",
+        "personId": "p050",
+        "teamId": "t05",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos051",
+        "personId": "p051",
+        "teamId": "t06",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos052",
+        "personId": "p052",
+        "teamId": "t06",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos053",
+        "personId": "p053",
+        "teamId": "t06",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos054",
+        "personId": "p054",
+        "teamId": "t06",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos055",
+        "personId": "p055",
+        "teamId": "t06",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos056",
+        "personId": "p056",
+        "teamId": "t06",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos057",
+        "personId": "p057",
+        "teamId": "t06",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos058",
+        "personId": "p058",
+        "teamId": "t06",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos059",
+        "personId": "p059",
+        "teamId": "t06",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos060",
+        "personId": "p060",
+        "teamId": "t06",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos061",
+        "personId": "p061",
+        "teamId": "t06",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos062",
+        "personId": "p062",
+        "teamId": "t07",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos063",
+        "personId": "p063",
+        "teamId": "t07",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos064",
+        "personId": "p064",
+        "teamId": "t07",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos065",
+        "personId": "p065",
+        "teamId": "t07",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos066",
+        "personId": "p066",
+        "teamId": "t07",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos067",
+        "personId": "p067",
+        "teamId": "t07",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos068",
+        "personId": "p068",
+        "teamId": "t07",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos069",
+        "personId": "p069",
+        "teamId": "t07",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos070",
+        "personId": "p070",
+        "teamId": "t07",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos071",
+        "personId": "p071",
+        "teamId": "t07",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos072",
+        "personId": "p072",
+        "teamId": "t07",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos073",
+        "personId": "p073",
+        "teamId": "t08",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos074",
+        "personId": "p074",
+        "teamId": "t08",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos075",
+        "personId": "p075",
+        "teamId": "t08",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos076",
+        "personId": "p076",
+        "teamId": "t08",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos077",
+        "personId": "p077",
+        "teamId": "t08",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos078",
+        "personId": "p078",
+        "teamId": "t08",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos079",
+        "personId": "p079",
+        "teamId": "t08",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos080",
+        "personId": "p080",
+        "teamId": "t08",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos081",
+        "personId": "p081",
+        "teamId": "t08",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos082",
+        "personId": "p082",
+        "teamId": "t08",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos083",
+        "personId": "p083",
+        "teamId": "t08",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos084",
+        "personId": "p084",
+        "teamId": "t09",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos085",
+        "personId": "p085",
+        "teamId": "t09",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos086",
+        "personId": "p086",
+        "teamId": "t09",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos087",
+        "personId": "p087",
+        "teamId": "t09",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos088",
+        "personId": "p088",
+        "teamId": "t09",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos089",
+        "personId": "p089",
+        "teamId": "t09",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos090",
+        "personId": "p090",
+        "teamId": "t09",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos091",
+        "personId": "p091",
+        "teamId": "t09",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos092",
+        "personId": "p092",
+        "teamId": "t09",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos093",
+        "personId": "p093",
+        "teamId": "t09",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos094",
+        "personId": "p094",
+        "teamId": "t09",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos095",
+        "personId": "p095",
+        "teamId": "t10",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos096",
+        "personId": "p096",
+        "teamId": "t10",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos097",
+        "personId": "p097",
+        "teamId": "t10",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos098",
+        "personId": "p098",
+        "teamId": "t10",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos099",
+        "personId": "p099",
+        "teamId": "t10",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos100",
+        "personId": "p100",
+        "teamId": "t10",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos101",
+        "personId": "p101",
+        "teamId": "t10",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos102",
+        "personId": "p102",
+        "teamId": "t10",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos103",
+        "personId": "p103",
+        "teamId": "t10",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos104",
+        "personId": "p104",
+        "teamId": "t10",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos105",
+        "personId": "p105",
+        "teamId": "t11",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos106",
+        "personId": "p106",
+        "teamId": "t11",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos107",
+        "personId": "p107",
+        "teamId": "t11",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos108",
+        "personId": "p108",
+        "teamId": "t11",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos109",
+        "personId": "p109",
+        "teamId": "t11",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos110",
+        "personId": "p110",
+        "teamId": "t11",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos111",
+        "personId": "p111",
+        "teamId": "t11",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos112",
+        "personId": "p112",
+        "teamId": "t11",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos113",
+        "personId": "p113",
+        "teamId": "t11",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos114",
+        "personId": "p114",
+        "teamId": "t12",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos115",
+        "personId": "p115",
+        "teamId": "t12",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos116",
+        "personId": "p116",
+        "teamId": "t12",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos117",
+        "personId": "p117",
+        "teamId": "t12",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos118",
+        "personId": "p118",
+        "teamId": "t12",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos119",
+        "personId": "p119",
+        "teamId": "t12",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos120",
+        "personId": "p120",
+        "teamId": "t12",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos121",
+        "personId": "p121",
+        "teamId": "t12",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos122",
+        "personId": "p122",
+        "teamId": "t12",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos123",
+        "personId": "p123",
+        "teamId": "t13",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos124",
+        "personId": "p124",
+        "teamId": "t13",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos125",
+        "personId": "p125",
+        "teamId": "t13",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos126",
+        "personId": "p126",
+        "teamId": "t13",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos127",
+        "personId": "p127",
+        "teamId": "t13",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos128",
+        "personId": "p128",
+        "teamId": "t13",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos129",
+        "personId": "p129",
+        "teamId": "t13",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos130",
+        "personId": "p130",
+        "teamId": "t13",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos131",
+        "personId": "p131",
+        "teamId": "t13",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos132",
+        "personId": "p132",
+        "teamId": "t14",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos133",
+        "personId": "p133",
+        "teamId": "t14",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos134",
+        "personId": "p134",
+        "teamId": "t14",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos135",
+        "personId": "p135",
+        "teamId": "t14",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos136",
+        "personId": "p136",
+        "teamId": "t14",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos137",
+        "personId": "p137",
+        "teamId": "t14",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos138",
+        "personId": "p138",
+        "teamId": "t14",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos139",
+        "personId": "p139",
+        "teamId": "t14",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos140",
+        "personId": "p140",
+        "teamId": "t14",
+        "load": 100,
+        "vacant": false
+      }
+    ],
+    "products": [
+      {
+        "id": "prd01",
+        "name": "Продукт · Клиентский путь",
+        "teamIds": [
+          "t01"
+        ],
+        "ownerIds": [
+          "p001",
+          "p002"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "prd02",
+        "name": "Продукт · Интеграции ЕФС",
+        "teamIds": [
+          "t02"
+        ],
+        "ownerIds": [
+          "p011",
+          "p012"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "prd03",
+        "name": "Продукт · Сервисы платформы",
+        "teamIds": [
+          "t03"
+        ],
+        "ownerIds": [
+          "p021",
+          "p022"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "prd04",
+        "name": "Продукт · Данные и аналитика",
+        "teamIds": [
+          "t04"
+        ],
+        "ownerIds": [
+          "p031",
+          "p032"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "prd05",
+        "name": "Продукт · Надёжность ЕФС",
+        "teamIds": [
+          "t05"
+        ],
+        "ownerIds": [
+          "p041",
+          "p042"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "prd06",
+        "name": "Продукт · Core Чаевых",
+        "teamIds": [
+          "t06"
+        ],
+        "ownerIds": [
+          "p051",
+          "p052"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "prd07",
+        "name": "Продукт · Партнёрские интеграции",
+        "teamIds": [
+          "t07"
+        ],
+        "ownerIds": [
+          "p062",
+          "p063"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "prd08",
+        "name": "Продукт · Продуктовый опыт",
+        "teamIds": [
+          "t08"
+        ],
+        "ownerIds": [
+          "p073",
+          "p074"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "prd09",
+        "name": "Продукт · Расчёты и сверки",
+        "teamIds": [
+          "t09"
+        ],
+        "ownerIds": [
+          "p084",
+          "p085"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "prd10",
+        "name": "Продукт · Web SDK",
+        "teamIds": [
+          "t10"
+        ],
+        "ownerIds": [
+          "p095",
+          "p096"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "prd11",
+        "name": "Продукт · Mobile SDK",
+        "teamIds": [
+          "t11"
+        ],
+        "ownerIds": [
+          "p105",
+          "p106"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "prd12",
+        "name": "Продукт · API и контракты",
+        "teamIds": [
+          "t12"
+        ],
+        "ownerIds": [
+          "p114",
+          "p115"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "prd13",
+        "name": "Продукт · SDK QA",
+        "teamIds": [
+          "t13"
+        ],
+        "ownerIds": [
+          "p123",
+          "p124"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "prd14",
+        "name": "Продукт · Платформа SDK",
+        "teamIds": [
+          "t14"
+        ],
+        "ownerIds": [
+          "p132",
+          "p133"
+        ],
+        "isSynthetic": true
+      }
+    ]
+  },
+  "skewed": {
+    "id": "skewed",
+    "label": "Синтетические данные",
+    "seed": 1400312,
+    "streams": [
+      {
+        "id": "efs",
+        "name": "ЕФС",
+        "leadPersonId": "p001"
+      },
+      {
+        "id": "tips",
+        "name": "СберЧаевые",
+        "leadPersonId": "p080"
+      },
+      {
+        "id": "sdk",
+        "name": "Платёжный SDK",
+        "leadPersonId": "p117"
+      }
+    ],
+    "teams": [
+      {
+        "id": "t01",
+        "streamId": "efs",
+        "name": "Команда сопровождения межпродуктовых интеграций и платформенных контрактов",
+        "leadPersonId": "p001"
+      },
+      {
+        "id": "t02",
+        "streamId": "efs",
+        "name": "Интеграции ЕФС",
+        "leadPersonId": "p038"
+      },
+      {
+        "id": "t03",
+        "streamId": "efs",
+        "name": "Сервисы платформы",
+        "leadPersonId": "p061"
+      },
+      {
+        "id": "t04",
+        "streamId": "tips",
+        "name": "Данные и аналитика",
+        "leadPersonId": "p080"
+      },
+      {
+        "id": "t05",
+        "streamId": "tips",
+        "name": "Надёжность ЕФС",
+        "leadPersonId": "p095"
+      },
+      {
+        "id": "t06",
+        "streamId": "tips",
+        "name": "Core Чаевых",
+        "leadPersonId": "p107"
+      },
+      {
+        "id": "t07",
+        "streamId": "sdk",
+        "name": "Партнёрские интеграции",
+        "leadPersonId": "p117"
+      },
+      {
+        "id": "t08",
+        "streamId": "sdk",
+        "name": "Продуктовый опыт",
+        "leadPersonId": "p125"
+      },
+      {
+        "id": "t09",
+        "streamId": "sdk",
+        "name": "Расчёты и сверки",
+        "leadPersonId": "p132"
+      },
+      {
+        "id": "t10",
+        "streamId": "sdk",
+        "name": "Web SDK",
+        "leadPersonId": "p137"
+      },
+      {
+        "id": "t11",
+        "streamId": "sdk",
+        "name": "Mobile SDK",
+        "leadPersonId": "p140"
+      }
+    ],
+    "people": [
+      {
+        "id": "p001",
+        "name": "Александра Константиновна Рождественская-Соколова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Тимлид",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p002",
+        "name": "Мария Орлова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p003",
+        "name": "Дмитрий Орлов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p004",
+        "name": "Анна Орлова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p005",
+        "name": "Илья Орлов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p006",
+        "name": "Ольга Орлова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p007",
+        "name": "Никита Орлов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p008",
+        "name": "Елена Орлова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Системный аналитик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p009",
+        "name": "Артём Орлов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p010",
+        "name": "Софья Орлова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p011",
+        "name": "Максим Орлов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Системный аналитик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p012",
+        "name": "Виктория Орлова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p013",
+        "name": "Павел Орлов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p014",
+        "name": "Ирина Орлова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p015",
+        "name": "Роман Орлов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p016",
+        "name": "Алина Орлова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p017",
+        "name": "Сергей Орлов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p018",
+        "name": "Дарья Орлова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p019",
+        "name": "Михаил Орлов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p020",
+        "name": "Юлия Орлова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Системный аналитик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p021",
+        "name": "Алексей Смирнов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Системный аналитик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p022",
+        "name": "Мария Смирнова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p023",
+        "name": "Дмитрий Смирнов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p024",
+        "name": "Анна Смирнова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p025",
+        "name": "Илья Смирнов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p026",
+        "name": "Ольга Смирнова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "QA-инженер",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p027",
+        "name": "Никита Смирнов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p028",
+        "name": "Елена Смирнова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p029",
+        "name": "Артём Смирнов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p030",
+        "name": "Софья Смирнова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p031",
+        "name": "Максим Смирнов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Системный аналитик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p032",
+        "name": "Виктория Смирнова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p033",
+        "name": "Павел Смирнов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p034",
+        "name": "Ирина Смирнова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p035",
+        "name": "Роман Смирнов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p036",
+        "name": "Алина Смирнова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "QA-инженер",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p037",
+        "name": "Сергей Смирнов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t01",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p038",
+        "name": "Дарья Смирнова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "Тимлид",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p039",
+        "name": "Михаил Смирнов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p040",
+        "name": "Юлия Смирнова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p041",
+        "name": "Алексей Морозов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p042",
+        "name": "Мария Морозова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p043",
+        "name": "Дмитрий Морозов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p044",
+        "name": "Анна Морозова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p045",
+        "name": "Илья Морозов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p046",
+        "name": "Ольга Морозова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "Системный аналитик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p047",
+        "name": "Никита Морозов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "Системный аналитик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p048",
+        "name": "Елена Морозова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "Системный аналитик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p049",
+        "name": "Артём Морозов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p050",
+        "name": "Софья Морозова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "Системный аналитик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p051",
+        "name": "Максим Морозов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p052",
+        "name": "Виктория Морозова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p053",
+        "name": "Павел Морозов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p054",
+        "name": "Ирина Морозова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p055",
+        "name": "Роман Морозов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p056",
+        "name": "Алина Морозова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "QA-инженер",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p057",
+        "name": "Сергей Морозов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p058",
+        "name": "Дарья Морозова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p059",
+        "name": "Михаил Морозов",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p060",
+        "name": "Юлия Морозова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t02",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p061",
+        "name": "Алексей Волков",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "Тимлид",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p062",
+        "name": "Мария Волкова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "Системный аналитик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p063",
+        "name": "Дмитрий Волков",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p064",
+        "name": "Анна Волкова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p065",
+        "name": "Илья Волков",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p066",
+        "name": "Ольга Волкова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p067",
+        "name": "Никита Волков",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p068",
+        "name": "Елена Волкова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p069",
+        "name": "Артём Волков",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "Системный аналитик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p070",
+        "name": "Софья Волкова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p071",
+        "name": "Максим Волков",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p072",
+        "name": "Виктория Волкова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "Системный аналитик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p073",
+        "name": "Павел Волков",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p074",
+        "name": "Ирина Волкова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p075",
+        "name": "Роман Волков",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p076",
+        "name": "Алина Волкова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p077",
+        "name": "Сергей Волков",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p078",
+        "name": "Дарья Волкова",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p079",
+        "name": "Михаил Волков",
+        "homeStreamId": "efs",
+        "homeTeamId": "t03",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p080",
+        "name": "Юлия Волкова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t04",
+        "role": "Тимлид",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p081",
+        "name": "Алексей Соколов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t04",
+        "role": "Системный аналитик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p082",
+        "name": "Мария Соколова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t04",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p083",
+        "name": "Дмитрий Соколов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t04",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p084",
+        "name": "Анна Соколова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t04",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p085",
+        "name": "Илья Соколов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t04",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p086",
+        "name": "Ольга Соколова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t04",
+        "role": "QA-инженер",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p087",
+        "name": "Никита Соколов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t04",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p088",
+        "name": "Елена Соколова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t04",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p089",
+        "name": "Артём Соколов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t04",
+        "role": "Системный аналитик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p090",
+        "name": "Софья Соколова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t04",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p091",
+        "name": "Максим Соколов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t04",
+        "role": "Системный аналитик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p092",
+        "name": "Виктория Соколова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t04",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p093",
+        "name": "Павел Соколов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t04",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p094",
+        "name": "Ирина Соколова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t04",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p095",
+        "name": "Роман Соколов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t05",
+        "role": "Тимлид",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p096",
+        "name": "Алина Соколова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t05",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p097",
+        "name": "Сергей Соколов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t05",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p098",
+        "name": "Дарья Соколова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t05",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p099",
+        "name": "Михаил Соколов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t05",
+        "role": "Системный аналитик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p100",
+        "name": "Юлия Соколова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t05",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p101",
+        "name": "Алексей Кузнецов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t05",
+        "role": "Системный аналитик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p102",
+        "name": "Мария Кузнецова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t05",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p103",
+        "name": "Дмитрий Кузнецов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t05",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p104",
+        "name": "Анна Кузнецова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t05",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p105",
+        "name": "Илья Кузнецов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t05",
+        "role": "Системный аналитик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p106",
+        "name": "Ольга Кузнецова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t05",
+        "role": "QA-инженер",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p107",
+        "name": "Никита Кузнецов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t06",
+        "role": "Тимлид",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p108",
+        "name": "Елена Кузнецова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t06",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p109",
+        "name": "Артём Кузнецов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t06",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p110",
+        "name": "Софья Кузнецова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t06",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p111",
+        "name": "Максим Кузнецов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t06",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p112",
+        "name": "Виктория Кузнецова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t06",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p113",
+        "name": "Павел Кузнецов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t06",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p114",
+        "name": "Ирина Кузнецова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t06",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p115",
+        "name": "Роман Кузнецов",
+        "homeStreamId": "tips",
+        "homeTeamId": "t06",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p116",
+        "name": "Алина Кузнецова",
+        "homeStreamId": "tips",
+        "homeTeamId": "t06",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p117",
+        "name": "Сергей Кузнецов",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t07",
+        "role": "Тимлид",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p118",
+        "name": "Дарья Кузнецова",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t07",
+        "role": "Backend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p119",
+        "name": "Михаил Кузнецов",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t07",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p120",
+        "name": "Юлия Кузнецова",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t07",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p121",
+        "name": "Алексей Лебедев",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t07",
+        "role": "Системный аналитик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p122",
+        "name": "Мария Лебедева",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t07",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p123",
+        "name": "Дмитрий Лебедев",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t07",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p124",
+        "name": "Анна Лебедева",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t07",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p125",
+        "name": "Илья Лебедев",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t08",
+        "role": "Тимлид",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p126",
+        "name": "Ольга Лебедева",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t08",
+        "role": "Системный аналитик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p127",
+        "name": "Никита Лебедев",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t08",
+        "role": "Системный аналитик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p128",
+        "name": "Елена Лебедева",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t08",
+        "role": "Frontend-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p129",
+        "name": "Артём Лебедев",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t08",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p130",
+        "name": "Софья Лебедева",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t08",
+        "role": "Системный аналитик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p131",
+        "name": "Максим Лебедев",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t08",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p132",
+        "name": "Виктория Лебедева",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t09",
+        "role": "Тимлид",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p133",
+        "name": "Павел Лебедев",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t09",
+        "role": "DevOps-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p134",
+        "name": "Ирина Лебедева",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t09",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p135",
+        "name": "Роман Лебедев",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t09",
+        "role": "Системный аналитик",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p136",
+        "name": "Алина Лебедева",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t09",
+        "role": "Mobile-разработчик",
+        "marketBudgetHours": null,
+        "isSynthetic": true
+      },
+      {
+        "id": "p137",
+        "name": "Сергей Лебедев",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t10",
+        "role": "Тимлид",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p138",
+        "name": "Дарья Лебедева",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t10",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p139",
+        "name": "Михаил Лебедев",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t10",
+        "role": "QA-инженер",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      },
+      {
+        "id": "p140",
+        "name": "Юлия Лебедева",
+        "homeStreamId": "sdk",
+        "homeTeamId": "t11",
+        "role": "Тимлид",
+        "marketBudgetHours": 4,
+        "isSynthetic": true
+      }
+    ],
+    "positions": [
+      {
+        "id": "pos001",
+        "personId": "p001",
+        "teamId": "t01",
+        "load": 80,
+        "vacant": false
+      },
+      {
+        "id": "pos002",
+        "personId": "p002",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos003",
+        "personId": "p003",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos004",
+        "personId": "p004",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos005",
+        "personId": "p005",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos006",
+        "personId": "p006",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos007",
+        "personId": "p007",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos008",
+        "personId": "p008",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos009",
+        "personId": "p009",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos010",
+        "personId": "p010",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos011",
+        "personId": "p011",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos012",
+        "personId": "p012",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos013",
+        "personId": "p013",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos014",
+        "personId": "p014",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos015",
+        "personId": "p015",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos016",
+        "personId": "p016",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos017",
+        "personId": "p017",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos018",
+        "personId": "p018",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos019",
+        "personId": "p019",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos020",
+        "personId": "p020",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos021",
+        "personId": "p021",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos022",
+        "personId": "p022",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos023",
+        "personId": "p023",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos024",
+        "personId": "p024",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos025",
+        "personId": "p025",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos026",
+        "personId": "p026",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos027",
+        "personId": "p027",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos028",
+        "personId": "p028",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos029",
+        "personId": "p029",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos030",
+        "personId": "p030",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos031",
+        "personId": "p031",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos032",
+        "personId": "p032",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos033",
+        "personId": "p033",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos034",
+        "personId": "p034",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos035",
+        "personId": "p035",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos036",
+        "personId": "p036",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos037",
+        "personId": "p037",
+        "teamId": "t01",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos038",
+        "personId": "p038",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos039",
+        "personId": "p039",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos040",
+        "personId": "p040",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos041",
+        "personId": "p041",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos042",
+        "personId": "p042",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos043",
+        "personId": "p043",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos044",
+        "personId": "p044",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos045",
+        "personId": "p045",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos046",
+        "personId": "p046",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos047",
+        "personId": "p047",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos048",
+        "personId": "p048",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos049",
+        "personId": "p049",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos050",
+        "personId": "p050",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos051",
+        "personId": "p051",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos052",
+        "personId": "p052",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos053",
+        "personId": "p053",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos054",
+        "personId": "p054",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos055",
+        "personId": "p055",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos056",
+        "personId": "p056",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos057",
+        "personId": "p057",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos058",
+        "personId": "p058",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos059",
+        "personId": "p059",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos060",
+        "personId": "p060",
+        "teamId": "t02",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos061",
+        "personId": "p061",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos062",
+        "personId": "p062",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos063",
+        "personId": "p063",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos064",
+        "personId": "p064",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos065",
+        "personId": "p065",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos066",
+        "personId": "p066",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos067",
+        "personId": "p067",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos068",
+        "personId": "p068",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos069",
+        "personId": "p069",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos070",
+        "personId": "p070",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos071",
+        "personId": "p071",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos072",
+        "personId": "p072",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos073",
+        "personId": "p073",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos074",
+        "personId": "p074",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos075",
+        "personId": "p075",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos076",
+        "personId": "p076",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos077",
+        "personId": "p077",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos078",
+        "personId": "p078",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos079",
+        "personId": "p079",
+        "teamId": "t03",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos080",
+        "personId": "p080",
+        "teamId": "t04",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos081",
+        "personId": "p081",
+        "teamId": "t04",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos082",
+        "personId": "p082",
+        "teamId": "t04",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos083",
+        "personId": "p083",
+        "teamId": "t04",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos084",
+        "personId": "p084",
+        "teamId": "t04",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos085",
+        "personId": "p085",
+        "teamId": "t04",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos086",
+        "personId": "p086",
+        "teamId": "t04",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos087",
+        "personId": "p087",
+        "teamId": "t04",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos088",
+        "personId": "p088",
+        "teamId": "t04",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos089",
+        "personId": "p089",
+        "teamId": "t04",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos090",
+        "personId": "p090",
+        "teamId": "t04",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos091",
+        "personId": "p091",
+        "teamId": "t04",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos092",
+        "personId": "p092",
+        "teamId": "t04",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos093",
+        "personId": "p093",
+        "teamId": "t04",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos094",
+        "personId": "p094",
+        "teamId": "t04",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos095",
+        "personId": "p095",
+        "teamId": "t05",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos096",
+        "personId": "p096",
+        "teamId": "t05",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos097",
+        "personId": "p097",
+        "teamId": "t05",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos098",
+        "personId": "p098",
+        "teamId": "t05",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos099",
+        "personId": "p099",
+        "teamId": "t05",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos100",
+        "personId": "p100",
+        "teamId": "t05",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos101",
+        "personId": "p101",
+        "teamId": "t05",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos102",
+        "personId": "p102",
+        "teamId": "t05",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos103",
+        "personId": "p103",
+        "teamId": "t05",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos104",
+        "personId": "p104",
+        "teamId": "t05",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos105",
+        "personId": "p105",
+        "teamId": "t05",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos106",
+        "personId": "p106",
+        "teamId": "t05",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos107",
+        "personId": "p107",
+        "teamId": "t06",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos108",
+        "personId": "p108",
+        "teamId": "t06",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos109",
+        "personId": "p109",
+        "teamId": "t06",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos110",
+        "personId": "p110",
+        "teamId": "t06",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos111",
+        "personId": "p111",
+        "teamId": "t06",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos112",
+        "personId": "p112",
+        "teamId": "t06",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos113",
+        "personId": "p113",
+        "teamId": "t06",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos114",
+        "personId": "p114",
+        "teamId": "t06",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos115",
+        "personId": "p115",
+        "teamId": "t06",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos116",
+        "personId": "p116",
+        "teamId": "t06",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos117",
+        "personId": "p117",
+        "teamId": "t07",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos118",
+        "personId": "p118",
+        "teamId": "t07",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos119",
+        "personId": "p119",
+        "teamId": "t07",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos120",
+        "personId": "p120",
+        "teamId": "t07",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos121",
+        "personId": "p121",
+        "teamId": "t07",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos122",
+        "personId": "p122",
+        "teamId": "t07",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos123",
+        "personId": "p123",
+        "teamId": "t07",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos124",
+        "personId": "p124",
+        "teamId": "t07",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos125",
+        "personId": "p125",
+        "teamId": "t08",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos126",
+        "personId": "p126",
+        "teamId": "t08",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos127",
+        "personId": "p127",
+        "teamId": "t08",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos128",
+        "personId": "p128",
+        "teamId": "t08",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos129",
+        "personId": "p129",
+        "teamId": "t08",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos130",
+        "personId": "p130",
+        "teamId": "t08",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos131",
+        "personId": "p131",
+        "teamId": "t08",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos132",
+        "personId": "p132",
+        "teamId": "t09",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos133",
+        "personId": "p133",
+        "teamId": "t09",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos134",
+        "personId": "p134",
+        "teamId": "t09",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos135",
+        "personId": "p135",
+        "teamId": "t09",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos136",
+        "personId": "p136",
+        "teamId": "t09",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos137",
+        "personId": "p137",
+        "teamId": "t10",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos138",
+        "personId": "p138",
+        "teamId": "t10",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos139",
+        "personId": "p139",
+        "teamId": "t10",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "pos140",
+        "personId": "p140",
+        "teamId": "t11",
+        "load": 100,
+        "vacant": false
+      },
+      {
+        "id": "vac01",
+        "personId": null,
+        "teamId": "t01",
+        "load": 100,
+        "vacant": true,
+        "role": "Открытая вакансия разработчика"
+      },
+      {
+        "id": "vac02",
+        "personId": null,
+        "teamId": "t02",
+        "load": 100,
+        "vacant": true,
+        "role": "Открытая вакансия разработчика"
+      },
+      {
+        "id": "vac03",
+        "personId": null,
+        "teamId": "t03",
+        "load": 100,
+        "vacant": true,
+        "role": "Открытая вакансия разработчика"
+      },
+      {
+        "id": "vac04",
+        "personId": null,
+        "teamId": "t04",
+        "load": 100,
+        "vacant": true,
+        "role": "Открытая вакансия разработчика"
+      },
+      {
+        "id": "vac05",
+        "personId": null,
+        "teamId": "t05",
+        "load": 100,
+        "vacant": true,
+        "role": "Открытая вакансия разработчика"
+      },
+      {
+        "id": "vac06",
+        "personId": null,
+        "teamId": "t06",
+        "load": 100,
+        "vacant": true,
+        "role": "Открытая вакансия разработчика"
+      },
+      {
+        "id": "vac07",
+        "personId": null,
+        "teamId": "t07",
+        "load": 100,
+        "vacant": true,
+        "role": "Открытая вакансия разработчика"
+      },
+      {
+        "id": "vac08",
+        "personId": null,
+        "teamId": "t08",
+        "load": 100,
+        "vacant": true,
+        "role": "Открытая вакансия разработчика"
+      },
+      {
+        "id": "vac09",
+        "personId": null,
+        "teamId": "t09",
+        "load": 100,
+        "vacant": true,
+        "role": "Открытая вакансия разработчика"
+      },
+      {
+        "id": "pos-shared",
+        "personId": "p001",
+        "teamId": "t04",
+        "load": 20,
+        "vacant": false
+      }
+    ],
+    "products": [
+      {
+        "id": "prd01",
+        "name": "Продукт · Клиентский путь",
+        "teamIds": [
+          "t01"
+        ],
+        "ownerIds": [
+          "p001",
+          "p002"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "prd02",
+        "name": "Продукт · Интеграции ЕФС",
+        "teamIds": [
+          "t02"
+        ],
+        "ownerIds": [
+          "p038",
+          "p039"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "prd03",
+        "name": "Продукт · Сервисы платформы",
+        "teamIds": [
+          "t03"
+        ],
+        "ownerIds": [
+          "p061",
+          "p062"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "prd04",
+        "name": "Продукт · Данные и аналитика",
+        "teamIds": [
+          "t04"
+        ],
+        "ownerIds": [
+          "p080",
+          "p081"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "prd05",
+        "name": "Продукт · Надёжность ЕФС",
+        "teamIds": [
+          "t05"
+        ],
+        "ownerIds": [
+          "p095",
+          "p096"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "prd06",
+        "name": "Продукт · Core Чаевых",
+        "teamIds": [
+          "t06"
+        ],
+        "ownerIds": [
+          "p107",
+          "p108"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "prd07",
+        "name": "Продукт · Партнёрские интеграции",
+        "teamIds": [
+          "t07"
+        ],
+        "ownerIds": [
+          "p117",
+          "p118"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "prd08",
+        "name": "Продукт · Продуктовый опыт",
+        "teamIds": [
+          "t08"
+        ],
+        "ownerIds": [
+          "p125",
+          "p126"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "prd09",
+        "name": "Продукт · Расчёты и сверки",
+        "teamIds": [
+          "t09"
+        ],
+        "ownerIds": [
+          "p132",
+          "p133"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "prd10",
+        "name": "Продукт · Web SDK",
+        "teamIds": [
+          "t10"
+        ],
+        "ownerIds": [
+          "p137",
+          "p138"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "prd11",
+        "name": "Продукт · Mobile SDK",
+        "teamIds": [
+          "t11"
+        ],
+        "ownerIds": [
+          "p140"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "long-product-0",
+        "name": "Договорённости и интеграционные контракты внешних партнёров · 1",
+        "teamIds": [
+          "t01"
+        ],
+        "ownerIds": [
+          "p001"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "long-product-1",
+        "name": "Договорённости и интеграционные контракты внешних партнёров · 2",
+        "teamIds": [
+          "t01"
+        ],
+        "ownerIds": [
+          "p002",
+          "p003"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "long-product-2",
+        "name": "Договорённости и интеграционные контракты внешних партнёров · 3",
+        "teamIds": [
+          "t01"
+        ],
+        "ownerIds": [
+          "p003",
+          "p004",
+          "p005",
+          "p006"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "long-product-3",
+        "name": "Договорённости и интеграционные контракты внешних партнёров · 4",
+        "teamIds": [
+          "t01"
+        ],
+        "ownerIds": [
+          "p004",
+          "p005",
+          "p006",
+          "p007",
+          "p008",
+          "p009",
+          "p010",
+          "p011"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "long-product-4",
+        "name": "Договорённости и интеграционные контракты внешних партнёров · 5",
+        "teamIds": [
+          "t01"
+        ],
+        "ownerIds": [
+          "p005"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "long-product-5",
+        "name": "Договорённости и интеграционные контракты внешних партнёров · 6",
+        "teamIds": [
+          "t01"
+        ],
+        "ownerIds": [
+          "p006",
+          "p007"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "long-product-6",
+        "name": "Договорённости и интеграционные контракты внешних партнёров · 7",
+        "teamIds": [
+          "t01"
+        ],
+        "ownerIds": [
+          "p007",
+          "p008",
+          "p009",
+          "p010"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "long-product-7",
+        "name": "Договорённости и интеграционные контракты внешних партнёров · 8",
+        "teamIds": [
+          "t01"
+        ],
+        "ownerIds": [
+          "p008",
+          "p009",
+          "p010",
+          "p011",
+          "p012",
+          "p013",
+          "p014",
+          "p015"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "long-product-8",
+        "name": "Договорённости и интеграционные контракты внешних партнёров · 9",
+        "teamIds": [
+          "t01"
+        ],
+        "ownerIds": [
+          "p009"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "long-product-9",
+        "name": "Договорённости и интеграционные контракты внешних партнёров · 10",
+        "teamIds": [
+          "t01"
+        ],
+        "ownerIds": [
+          "p010",
+          "p011"
+        ],
+        "isSynthetic": true
+      },
+      {
+        "id": "long-product-10",
+        "name": "Договорённости и интеграционные контракты внешних партнёров · 11",
+        "teamIds": [
+          "t01"
+        ],
+        "ownerIds": [
+          "p011",
+          "p012",
+          "p013",
+          "p014"
+        ],
+        "isSynthetic": true
+      }
+    ]
+  }
+}

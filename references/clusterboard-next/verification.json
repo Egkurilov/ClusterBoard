@@ -1,0 +1,389 @@
+{
+  "date": "2026-12-03",
+  "scope": "Node VM scenarios with actual reference modules; browser evidence recorded separately.",
+  "total": 47,
+  "passed": 47,
+  "failed": 0,
+  "suites": [
+    {
+      "runner": "market-age-check.cjs",
+      "exitCode": 0,
+      "report": {
+        "scope": "Date helpers and lifecycle hooks in Node VM, not browser testing",
+        "clock": "2026-12-03T09:00:00+03:00",
+        "checks": [
+          {
+            "name": "New publication has creation timestamp and less than one day waiting",
+            "pass": true
+          },
+          {
+            "name": "Old open task uses continuous open period, not title or status update date",
+            "pass": true
+          },
+          {
+            "name": "Return/reassignment/second return preserves creation and resets waiting period only",
+            "pass": true
+          },
+          {
+            "name": "Missing, malformed, future and inconsistent dates never become fabricated ages",
+            "pass": true
+          },
+          {
+            "name": "Assigned and completed tasks do not display a running waiting counter",
+            "pass": true
+          },
+          {
+            "name": "Sorting uses current waiting periods; unknown ages stay behind known open dates",
+            "pass": true
+          },
+          {
+            "name": "Seed initialization is idempotent and leaves supplied missing dates untouched",
+            "pass": true
+          }
+        ],
+        "summary": {
+          "checks": 7,
+          "passed": 7,
+          "failed": 0
+        }
+      }
+    },
+    {
+      "runner": "goal-assignments-check.cjs",
+      "exitCode": 0,
+      "report": {
+        "scope": "Goal assignments module with actual seed data in Node VM; not browser QA",
+        "checks": 11,
+        "passed": 11,
+        "failed": 0,
+        "results": [
+          {
+            "name": "Demonstration goal has ten unique executors, owner and common progress preserved",
+            "pass": true
+          },
+          {
+            "name": "Bulk selection is not capped at ten and never duplicates employee IDs",
+            "pass": true
+          },
+          {
+            "name": "Filtering and clearing visible candidates preserves selected people outside filter",
+            "pass": true
+          },
+          {
+            "name": "A person with multiple assignments appears once and can be found through the second team",
+            "pass": true
+          },
+          {
+            "name": "Removal is atomic, requires a reason, and retains contribution evidence and archive",
+            "pass": true
+          },
+          {
+            "name": "Retained declined contribution is not silently reactivated",
+            "pass": true
+          },
+          {
+            "name": "Owner change needs reason and acceptance; one owner is independent of ten executors",
+            "pass": true
+          },
+          {
+            "name": "Empty participant list requires explicit confirmation while owner remains",
+            "pass": true
+          },
+          {
+            "name": "Terminal goals and stale assignment drafts reject writes",
+            "pass": true
+          },
+          {
+            "name": "Unsaved navigation can be cancelled; confirmed discard restores current assignments",
+            "pass": true
+          },
+          {
+            "name": "Current goal remains visible outside global scope and source helper uses no hidden actor",
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "runner": "entity-editors-check.cjs",
+      "exitCode": 0,
+      "report": {
+        "checks": 10,
+        "passed": 10,
+        "failed": 0,
+        "scope": "Current entity editor modules in Node VM with minimal DOM/storage stubs; not browser QA",
+        "results": [
+          {
+            "name": "Explicit editor controls and accessible labels are present",
+            "pass": true
+          },
+          {
+            "name": "Goal owner and progress update atomically, retaining participants and replacement lineage",
+            "pass": true
+          },
+          {
+            "name": "Invalid progress or missing change reason leaves goal and history intact",
+            "pass": true
+          },
+          {
+            "name": "Terminal goals cannot be edited or silently reopened",
+            "pass": true
+          },
+          {
+            "name": "Goal completion normalizes common progress without changing personal contributions",
+            "pass": true
+          },
+          {
+            "name": "Initiative owner and progress update, systems deduplicate, current filter updates",
+            "pass": true
+          },
+          {
+            "name": "Invalid initiative period or missing reason leaves the whole entity unchanged",
+            "pass": true
+          },
+          {
+            "name": "Undated initiatives remain valid and identifiable",
+            "pass": true
+          },
+          {
+            "name": "Reopening a completed initiative requires deliberate confirmation",
+            "pass": true
+          },
+          {
+            "name": "Ten executors remain readable and unsafe text is escaped",
+            "pass": true
+          }
+        ]
+      }
+    },
+    {
+      "runner": "reference-check.cjs",
+      "exitCode": 0,
+      "report": {
+        "scope": "Actual current prototype modules in Node VM; minimal DOM and localStorage mocks. Not browser QA, not security testing.",
+        "date": "2026-12-03",
+        "summary": {
+          "checks": 12,
+          "passed": 12,
+          "failed": 0
+        },
+        "checks": [
+          {
+            "name": "Clean boot has shared context, no implicit actor or auth controls",
+            "pass": true,
+            "evidence": {
+              "route": "structure",
+              "actor": null,
+              "persisted": true
+            }
+          },
+          {
+            "name": "Cascade change saves IDs and excludes runtime data",
+            "pass": true,
+            "evidence": {
+              "scope": {
+                "streamId": "efs",
+                "teamId": "t01",
+                "personId": "p004"
+              },
+              "depth": "team"
+            }
+          },
+          {
+            "name": "Fresh VM / reopened page restores saved filters and depth",
+            "pass": true,
+            "evidence": {
+              "scope": {
+                "streamId": "efs",
+                "teamId": "t01",
+                "personId": "p004"
+              },
+              "depth": "team"
+            }
+          },
+          {
+            "name": "Invalid JSON and unknown format version recover without impersonation",
+            "pass": true,
+            "evidence": {
+              "inputs": 4
+            }
+          },
+          {
+            "name": "Preferences validate hierarchy, enum values, deleted IDs and bounded search",
+            "pass": true,
+            "evidence": {
+              "invalid": {
+                "streamId": "sdk",
+                "teamId": "all",
+                "personId": "all"
+              },
+              "derivedParent": "efs"
+            }
+          },
+          {
+            "name": "Denied storage renders and keeps new filters for session",
+            "pass": true,
+            "evidence": {
+              "persistence": "unavailable",
+              "scope": {
+                "streamId": "efs",
+                "teamId": "t01",
+                "personId": "p004"
+              }
+            }
+          },
+          {
+            "name": "Quota error does not discard restored filters or report a saved change",
+            "pass": true,
+            "evidence": {
+              "current": "p003",
+              "stored": "p004"
+            }
+          },
+          {
+            "name": "Hierarchical switch clears incompatible child selections",
+            "pass": true,
+            "evidence": {
+              "reset": {
+                "streamId": "all",
+                "teamId": "all",
+                "personId": "all"
+              }
+            }
+          },
+          {
+            "name": "Dual assignments remain visible while headcount and FTE stay distinct",
+            "pass": true,
+            "evidence": {
+              "teams": [
+                "t01",
+                "t04"
+              ],
+              "uniquePeople": 1,
+              "fte": 1
+            }
+          },
+          {
+            "name": "Stream filter gives matching cards and initiative counts",
+            "pass": true,
+            "evidence": {
+              "goals": 1,
+              "openTasks": 1,
+              "initiatives": 2,
+              "undated": 1
+            }
+          },
+          {
+            "name": "Person filter includes goal contributions without hiding all open tasks",
+            "pass": true,
+            "evidence": {
+              "goals": 3,
+              "review": 1,
+              "open": 4
+            }
+          },
+          {
+            "name": "Overall and participant updates have explicit subjects without verified identity",
+            "pass": true,
+            "evidence": {
+              "recordedFor": "p004",
+              "identityVerified": false,
+              "actorAfterReset": null
+            }
+          }
+        ]
+      }
+    },
+    {
+      "runner": "integration-check.cjs",
+      "exitCode": 0,
+      "report": {
+        "scope": "All 9 shipped modules, real act/change/input/hashchange handlers in Node VM with minimal DOM/storage stubs. Not browser QA.",
+        "date": "2026-12-03",
+        "summary": {
+          "checks": 7,
+          "passed": 7,
+          "failed": 0
+        },
+        "checks": [
+          {
+            "name": "Actual publish → claim → approved return → reassign preserves creation and resets waiting",
+            "pass": true,
+            "evidence": {
+              "task": "B-022",
+              "createdAt": "2026-12-03T09:00:00+03:00",
+              "lastReturnedAt": "2026-12-05T09:00:00+03:00",
+              "currentAssignee": "p005",
+              "events": [
+                "published",
+                "assigned",
+                "returned",
+                "assigned"
+              ]
+            }
+          },
+          {
+            "name": "Cross-stream approval closes waiting only after both business confirmations",
+            "pass": true,
+            "evidence": {
+              "firstConfirmation": "still open",
+              "secondConfirmation": "assigned",
+              "creationPreserved": true
+            }
+          },
+          {
+            "name": "Ten executors are saved through checkbox handlers and action dispatcher without changing progress",
+            "pass": true,
+            "evidence": {
+              "goal": "G-027",
+              "executors": 10,
+              "owner": "p004",
+              "commonProgress": 65,
+              "historyEvents": 1
+            }
+          },
+          {
+            "name": "Goal editor saves owner and progress through the actual dispatcher and preserves executors",
+            "pass": true,
+            "evidence": {
+              "owner": "p012",
+              "progress": 67,
+              "executors": 10
+            }
+          },
+          {
+            "name": "Initiative editor changes IT owner, progress and period and updates registry/Gantt",
+            "pass": true,
+            "evidence": {
+              "owner": "p011",
+              "progress": 81,
+              "end": "2026-12-28",
+              "systems": [
+                "ЕФС",
+                "Profile API"
+              ]
+            }
+          },
+          {
+            "name": "Assignment navigation guard preserves unsaved selections when cancelled, then discards on confirmation",
+            "pass": true,
+            "evidence": {
+              "cancelledNavigation": "kept draft and route",
+              "confirmedNavigation": "discarded draft",
+              "prompts": 3
+            }
+          },
+          {
+            "name": "Editor change events mark dirty and protect closing/navigation until user decides",
+            "pass": true,
+            "evidence": {
+              "cancelledClose": "kept form",
+              "cancelledNavigation": "kept route",
+              "confirmedNavigation": "discarded unsaved editor"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

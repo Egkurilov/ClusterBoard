@@ -1,0 +1,87 @@
+{
+  "scope": "All 9 shipped modules, real act/change/input/hashchange handlers in Node VM with minimal DOM/storage stubs. Not browser QA.",
+  "date": "2026-12-03",
+  "summary": {
+    "checks": 7,
+    "passed": 7,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "name": "Actual publish → claim → approved return → reassign preserves creation and resets waiting",
+      "pass": true,
+      "evidence": {
+        "task": "B-022",
+        "createdAt": "2026-12-03T09:00:00+03:00",
+        "lastReturnedAt": "2026-12-05T09:00:00+03:00",
+        "currentAssignee": "p005",
+        "events": [
+          "published",
+          "assigned",
+          "returned",
+          "assigned"
+        ]
+      }
+    },
+    {
+      "name": "Cross-stream approval closes waiting only after both business confirmations",
+      "pass": true,
+      "evidence": {
+        "firstConfirmation": "still open",
+        "secondConfirmation": "assigned",
+        "creationPreserved": true
+      }
+    },
+    {
+      "name": "Ten executors are saved through checkbox handlers and action dispatcher without changing progress",
+      "pass": true,
+      "evidence": {
+        "goal": "G-027",
+        "executors": 10,
+        "owner": "p004",
+        "commonProgress": 65,
+        "historyEvents": 1
+      }
+    },
+    {
+      "name": "Goal editor saves owner and progress through the actual dispatcher and preserves executors",
+      "pass": true,
+      "evidence": {
+        "owner": "p012",
+        "progress": 67,
+        "executors": 10
+      }
+    },
+    {
+      "name": "Initiative editor changes IT owner, progress and period and updates registry/Gantt",
+      "pass": true,
+      "evidence": {
+        "owner": "p011",
+        "progress": 81,
+        "end": "2026-12-28",
+        "systems": [
+          "ЕФС",
+          "Profile API"
+        ]
+      }
+    },
+    {
+      "name": "Assignment navigation guard preserves unsaved selections when cancelled, then discards on confirmation",
+      "pass": true,
+      "evidence": {
+        "cancelledNavigation": "kept draft and route",
+        "confirmedNavigation": "discarded draft",
+        "prompts": 3
+      }
+    },
+    {
+      "name": "Editor change events mark dirty and protect closing/navigation until user decides",
+      "pass": true,
+      "evidence": {
+        "cancelledClose": "kept form",
+        "cancelledNavigation": "kept route",
+        "confirmedNavigation": "discarded unsaved editor"
+      }
+    }
+  ]
+}
