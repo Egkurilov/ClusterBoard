@@ -1,0 +1,45 @@
+/* v0.12 — visible entity actions and focused editing forms. */
+.cb12-goal-title{display:block;width:100%;border:0;background:none;color:#243b60;text-align:left;font-size:14px;font-weight:700;line-height:1.45;padding:0;white-space:normal;overflow-wrap:anywhere}
+.cb12-goal-title:hover{color:var(--blue)}
+.u11 .v05 .goal-gridrow.cb12-goal-row{grid-template-columns:minmax(135px,1.8fr) minmax(110px,1.1fr) minmax(86px,.8fr) 64px minmax(90px,.8fr) 138px;gap:12px;min-height:98px;cursor:default}
+.u11 .v05 .goal-gridrow.cb12-goal-row>*{min-width:0}
+.u11 .v05 .goal-gridrow.cb12-goal-row .cb12-goal-owner{display:flex;flex-direction:column;align-items:flex-start;gap:7px;line-height:1.4;color:#34465e;white-space:normal;font-size:13px}
+.cb12-row-actions{display:flex!important;flex-direction:column;gap:6px;align-items:stretch;color:inherit!important}
+.cb12-row-actions .btn,.cb12-init-actions .btn{font-size:12px;min-height:31px;padding:7px 8px;line-height:1.25;justify-content:center;white-space:normal}
+.btn.cb12-soft{background:#edf3ff;border-color:#e4edff;color:#285cc4}
+.cb12-executor-link.btn{font-size:12px;background:none;border:0;color:#315dba;padding:2px 0;justify-content:flex-start;min-height:28px;white-space:normal;text-align:left}
+.cb12-goal-ownership{padding:14px;border:1px solid #dfe7f3;border-radius:11px;background:#f9fbff;margin:0 0 16px}
+.cb12-goal-ownership .field{margin-bottom:10px}
+.cb12-goal-ownership .field small{color:#5d6e85;font-size:12px;display:block;margin-top:7px;line-height:1.5}
+.cb12-goal-assignment-line{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12px;color:#5d6e85}
+.cb12-goal-assignment-line small{line-height:1.5}
+.cb12-editor-context{background:#eef4ff;color:#365478;border-radius:9px;padding:12px;margin:0 0 16px;font-size:13px;line-height:1.5}
+.cb12-goal-progress-fields .goal-progress-editor{margin-top:0}
+.cb12-editor-linkline{display:flex;flex-direction:column;gap:8px;margin:14px 0}
+.cb12-editor-linkline .btn{white-space:normal;min-height:38px;line-height:1.35}
+.cb12-closed-note{font-size:12px;line-height:1.45;flex-basis:100%;color:#5d6e85}
+.cb12-init-actions{min-width:145px}
+.cb12-init-actions .btn{display:flex;width:100%;margin-bottom:6px}
+.cb12-init-actions .btn:last-child{margin-bottom:0}
+.u11 .c9-table.cb12-initiative-table{min-width:1050px}
+.c8-goalcard-tools{flex-wrap:wrap}
+.c8-goalcard-tools>.btn{white-space:normal}
+.cb12-owner-field{min-width:0}
+.cb12-goal-edit-layout label,.cb12-goal-edit-layout .field label{font-size:13px;color:#40546e}
+.cb12-goal-edit-layout input,.cb12-goal-edit-layout select,.cb12-goal-edit-layout textarea{font-size:14px}
+@media(min-width:761px) and (max-width:1190px){.u11 .v05 .goal-gridrow.cb12-goal-row{grid-template-columns:minmax(130px,1.5fr) minmax(100px,1fr) minmax(82px,.8fr) 62px minmax(85px,.8fr) 132px;gap:8px}.u11 .v05 .goal-gridrow.cb12-goal-row>:nth-child(4),.u11 .v05 .goal-gridrow.cb12-goal-row>:nth-child(6){display:flex}}
+@media(max-width:760px){
+ .u11 .v05 .goal-gridrow.cb12-goal-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 10px;padding:16px;min-height:0;margin:0 0 12px}
+ .u11 .v05 .goal-gridrow.cb12-goal-row>:nth-child(1){grid-column:1/3;grid-row:1;display:block}
+ .u11 .v05 .goal-gridrow.cb12-goal-row>:nth-child(2){grid-column:1/3;grid-row:2;display:flex;max-width:none}
+ .u11 .v05 .goal-gridrow.cb12-goal-row>:nth-child(3){grid-column:1/3;grid-row:4;display:block}
+ .u11 .v05 .goal-gridrow.cb12-goal-row>:nth-child(4){grid-column:2;grid-row:3;display:block;max-width:none;text-align:right;font-size:13px}
+ .u11 .v05 .goal-gridrow.cb12-goal-row>:nth-child(5){grid-column:1;grid-row:3;display:flex;max-width:none}
+ .u11 .v05 .goal-gridrow.cb12-goal-row>:nth-child(6){grid-column:1/3;grid-row:5;display:grid!important;grid-template-columns:1fr 1fr;width:100%;justify-self:stretch}
+ .cb12-goal-title{font-size:16px}
+ .cb12-row-actions .btn,.cb12-executor-link.btn,.c9-card .c9-actions .btn,.cb12-editor-linkline .btn,.cb12-goal-assignment-line .btn{min-height:44px;font-size:14px}
+ .cb12-goal-ownership{padding:12px}
+ .cb12-goal-ownership .field small,.cb12-goal-assignment-line{font-size:13px}
+ .cb12-goal-edit-layout input,.cb12-goal-edit-layout select,.cb12-goal-edit-layout textarea{font-size:16px}
+ .cb12-goal-edit-layout label,.cb12-goal-edit-layout .field label{font-size:14px}
+}

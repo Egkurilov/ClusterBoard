@@ -1,15 +1,15 @@
 <!doctype html>
 <html lang="ru">
 <head>
-<meta name="clusterboard-version" content="0.11">
-<meta name="clusterboard-build" content="gantt-release-fix-1">
+<meta name="clusterboard-version" content="0.12">
+<meta name="clusterboard-build" content="daily-work-1">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#ffffff">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="ClusterBoard">
-<title>ClusterBoard 0.11 — инициативы</title>
+<title>ClusterBoard 0.12 — управление кластером</title>
 <style>
 :root{--blue:#2c66f5;--blue-light:#eaf1ff;--navy:#142448;--ink:#202e49;--muted:#8794aa;--border:#e6ebf5;--surface:#fff;--bg:#f7f9fd;--shadow:0 8px 34px rgba(40,68,126,.055);--green:#11a887;--violet:#8250e9;--amber:#e89c3a;--red:#e14b62}
 *{box-sizing:border-box}html,body{height:100%}body{margin:0;background:var(--bg);color:var(--ink);font:13px/1.42 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}button:disabled{opacity:.45;cursor:not-allowed}.app{height:100vh;min-height:660px;display:grid;grid-template-columns:202px minmax(0,1fr) 350px;grid-template-rows:65px minmax(0,1fr)}.left{grid-column:1;grid-row:1/3;border-right:1px solid var(--border);background:#fff;display:flex;flex-direction:column;min-height:0}.brand{height:65px;display:flex;gap:10px;align-items:center;padding:0 21px;font-size:17px;font-weight:760;letter-spacing:-.6px;border-bottom:1px solid var(--border);color:var(--navy)}.brand-mark{height:31px;width:31px;display:grid;place-items:center;color:#fff;border-radius:10px;background:linear-gradient(145deg,#2d7cff,#675af8);box-shadow:0 4px 12px #367cf83a}.brand small{font-size:10px;display:block;color:#94a0b2;letter-spacing:0;font-weight:500;margin-top:-3px}.nav{padding:19px 11px;display:grid;gap:5px}.nav-btn{width:100%;border:0;background:transparent;border-radius:11px;text-align:left;display:flex;align-items:center;gap:13px;color:#687993;padding:12px 13px;font-weight:570}.nav-btn svg{width:18px;height:18px}.nav-btn:hover{background:#f3f6fc}.nav-btn.active{background:#eaf1ff;color:#2466ef;font-weight:760}.nav-divider{height:1px;background:var(--border);margin:9px 9px}.nav-label{font-size:10px;font-weight:800;color:#a3adbd;text-transform:uppercase;letter-spacing:1px;margin:12px 13px 3px}.tree-item{border:0;background:none;color:#687995;text-align:left;padding:7px 8px;border-radius:7px;width:100%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:11.5px}.tree-item:hover{background:#f5f8fe;color:var(--blue)}.tree-item span{color:#aebbd1;margin-right:6px}.left-bottom{margin-top:auto;padding:16px}.help-card{border:1px solid var(--border);border-radius:13px;background:#fafcff;padding:13px;line-height:1.6}.help-card b{display:block;color:#354766;font-size:12px}.help-card small{color:#91a0b6}.user-mini{display:flex;gap:9px;align-items:center;margin-top:15px;padding:9px 2px}.avatar{flex:none;display:grid;place-items:center;border-radius:50%;background:linear-gradient(135deg,#f0b4a0,#6579a6);color:white;font-weight:780;letter-spacing:-.3px}.avatar.md{width:34px;height:34px;font-size:11px}.avatar.sm{width:26px;height:26px;font-size:9px}.avatar.tiny{width:20px;height:20px;font-size:8px}.user-mini b{display:block}.user-mini small{color:var(--muted)}
@@ -946,8 +946,96 @@ body[data-workspace="goals"] .modal .btn.primary{background:#087f73;border-color
 }
 
 </style>
+<!-- CB12_STYLE_BEGIN -->
+<style id="clusterboard-v012">
+.cb12 .portal-modules .module-card[data-module="market"]{--card:#7255b0;--card-dark:#59428b;--card-soft:#f3eefb;--card-border:#ded2f0}
+.cb12-short-title{display:none}
+.cb12 .module-market .workspace-inner{max-width:1800px}
+.cb12-market-bottom{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.cb12 .left-bottom .user-mini{display:none}
+.cb12 .module-card-arrow{display:none}
+.cb12 .cb12-pref-state{font-size:12px;color:#536783}
+@media(max-width:760px){
+ .cb12 .v06 .topbar .portal-modules{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:4px!important}
+ .cb12.u11 .v06 .topbar .module-card{flex-direction:column!important;gap:3px!important;padding:5px 2px!important;justify-content:center!important;min-width:0}
+ .cb12.u11 .v06 .topbar .module-card-title{font-size:11px!important;line-height:1.15!important;white-space:nowrap}
+ .cb12 .topbar .cb12-long-title{display:none}.cb12 .topbar .cb12-short-title{display:inline}
+ .cb12 .topbar .module-card-desc{display:none!important}
+ .cb12 .module-market .workspace-inner{padding:12px 12px 86px!important}
+}
+
+
+/* Task marketplace uses the portal's existing visual tokens. */
+.cb12m-workspace{max-width:1520px;margin:0 auto;padding:24px;color:var(--ink)}
+.cb12m-head{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;margin:0 0 22px}.cb12m-head h1{font-size:26px;margin:0 0 6px;letter-spacing:-.4px}.cb12m-head p{font-size:14px;color:#67758c;margin:0;line-height:1.55}.cb12m-head .btn{min-height:42px;white-space:nowrap}
+.cb12m-tabs{display:flex;gap:5px;border-bottom:1px solid var(--border);margin-bottom:20px;overflow-x:auto}.cb12m-tabs button{border:0;border-bottom:3px solid transparent;background:transparent;min-height:46px;padding:12px 14px;font-size:14px;color:#5a6c85;white-space:nowrap}.cb12m-tabs button.active{border-bottom-color:var(--blue);color:#2358d6;font-weight:700}.cb12m-tabs span{font-size:12px;background:#edf2f9;border-radius:6px;padding:2px 6px;margin-left:4px}
+.cb12m-filters{display:grid;grid-template-columns:1.25fr 1fr 1.1fr 1.25fr;gap:12px;padding:15px;background:#fff;border:1px solid var(--border);border-radius:12px}.cb12m-filters label{display:grid;gap:6px;min-width:0;font-size:13px;font-weight:600;color:#5e6c82}.cb12m-filters input,.cb12m-filters select{width:100%;min-width:0;border:1px solid #dce3ed;border-radius:8px;min-height:40px;padding:8px 11px;background:#fff;color:var(--ink);font-size:14px;font-weight:400}.cb12m-summary{display:flex;justify-content:space-between;gap:12px;margin:19px 0 13px;font-size:14px;color:#5c6e86}.cb12m-summary strong{color:#926722;font-weight:600}.cb12m-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:16px;align-items:stretch}
+.cb12m-card{display:flex;flex-direction:column;min-width:0;background:#fff;border:1px solid var(--border);border-radius:13px;padding:18px}.cb12m-card-top{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:12px;color:#708099}.cb12m-card-top>span:first-child{min-width:0;overflow-wrap:anywhere}.cb12m-card h3{margin:14px 0 12px;font-size:17px;line-height:1.4}.cb12m-card h3 button{padding:0;text-align:left;border:0;background:transparent;font:inherit;color:inherit;font-weight:700;overflow-wrap:anywhere}.cb12m-card h3 button:hover{color:var(--blue)}.cb12m-status{display:inline-flex;align-items:center;white-space:nowrap;border-radius:5px;padding:3px 7px;background:#edf2f9;color:#526785;font-size:12px;font-weight:650}.cb12m-status.open{background:#e8f5f0;color:#247860}.cb12m-status.in_progress{background:#eaf1ff;color:#315ec0}.cb12m-status.review{background:#fff4df;color:#8f631c}.cb12m-status.done{background:#ecf0f5;color:#596b80}
+.cb12m-age{background:#f5f7fc;border:1px solid #e8edf5;border-radius:9px;padding:10px 12px;display:grid;gap:7px;font-size:14px;color:#5d7087}.cb12m-age>div{display:flex;gap:8px;align-items:center}.cb12m-age strong{font-size:14px;color:#536e91}.cb12m-age strong.waiting{color:#92651b}.cb12m-age strong.invalid{color:#b33349}.cb12m-age small{font-size:12px;color:#786483}.cb12m-result{font-size:14px;color:#5e6b7e;line-height:1.6;margin:17px 0;white-space:pre-line;overflow-wrap:anywhere}.cb12m-facts{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:12px 0 18px;font-size:14px}.cb12m-facts div{min-width:0}.cb12m-facts dt{color:#718096;font-size:12px;margin-bottom:4px}.cb12m-facts dd{margin:0;color:#2c3d56;font-weight:600;overflow-wrap:anywhere}.cb12m-card-foot{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:14px;border-top:1px solid var(--border);align-items:center}.cb12m-card-foot .btn{min-height:39px;font-size:13px;padding:8px 11px;flex:1;justify-content:center}.cb12m-priority{width:100%;font-size:12px;color:#6d7d93;padding-top:4px}.cb12m-priority.high{color:#956515}.cb12m-pending{font-size:13px;line-height:1.55;color:#8d661f;background:#fff7e6;border-radius:7px;padding:10px}
+.cb12m-hint{font-size:13px!important;line-height:1.6!important;color:#6b7b92!important;margin:16px 0!important}.cb12m-empty{padding:44px 24px;text-align:center;border:1px dashed #d9e2ef;border-radius:12px;background:white}.cb12m-empty h2{font-size:20px;margin:0 0 8px}.cb12m-empty p{max-width:600px;font-size:14px;color:#6a7b92;line-height:1.6;margin:0 auto 18px}
+.cb12m-filter-details,.cb12m-filter-fields{display:contents}.cb12m-filter-details>summary{display:none}.cb12m-filter-status{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0}.cb12m-active-filters{display:flex;flex-wrap:wrap;gap:5px;min-width:0;align-items:center;color:#697b93;font-size:12px}.cb12m-active-filters>span{padding:4px 7px;background:#edf3ff;color:#315b9b;border-radius:5px;overflow-wrap:anywhere;max-width:100%}.cb12m-active-filters>small{font-size:12px}.cb12m-filter-status>.btn{flex:none;padding:5px 8px;min-height:32px;font-size:12px;border-color:transparent;background:transparent;color:#345d9b;white-space:nowrap}.cb12m-filter-details>summary:focus-visible{outline:2px solid #2c66f5;outline-offset:3px}
+.cb12m-modal{width:min(760px,95vw)!important}.cb12m-form{min-width:0}.cb12m-field{display:grid;gap:7px;margin:0 0 16px;font-size:14px;color:#586b83;font-weight:600;min-width:0}.cb12m-field input,.cb12m-field select,.cb12m-field textarea{min-width:0;width:100%;border:1px solid #d9e1eb;border-radius:8px;padding:10px 12px;color:#203553;background:#fff;font-size:14px;line-height:1.45;font-weight:400;min-height:42px}.cb12m-field textarea{resize:vertical;min-height:84px}.cb12m-pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}.cb12m-check{display:flex;align-items:flex-start;gap:10px;font-size:14px;line-height:1.55;color:#344a67;margin:18px 0}.cb12m-check input{width:18px;height:18px;flex:none;margin-top:3px;accent-color:var(--blue)}.cb12m-prose{margin:20px 0}.cb12m-prose h3{font-size:15px;margin:0 0 7px}.cb12m-prose p{font-size:14px!important;line-height:1.65!important;color:#41536d!important;white-space:pre-line;overflow-wrap:anywhere;margin:0!important}.cb12m-detail-head{display:flex;justify-content:space-between;gap:12px;color:#6e7c91;margin-bottom:14px}.cb12m-return-note{border:1px solid #ead8ac;border-radius:10px;background:#fffbf0;padding:16px;margin:18px 0}.cb12m-return-note h3{margin:0 0 9px;font-size:16px}.cb12m-return-note p{font-size:14px!important;color:#6f5e3b!important;white-space:pre-line;overflow-wrap:anywhere;margin:8px 0!important}.cb12m-return-note .btn{margin:8px 5px 0 0}.cb12m-history{border-top:1px solid var(--border);padding:13px 0;font-size:14px}.cb12m-history summary{cursor:pointer;font-weight:600;color:#365375;min-height:30px}.cb12m-history>div{border-left:2px solid #dce6f6;padding:7px 12px;margin:10px 0}.cb12m-history b{font-size:12px;color:#687b94}.cb12m-history p{font-size:14px!important;color:#465b76!important;white-space:pre-line;overflow-wrap:anywhere;margin:5px 0!important}.cb12m-history small{color:#738198;font-size:12px;overflow-wrap:anywhere}.cb12m-workspace button:focus-visible,.cb12m-form input:focus-visible,.cb12m-form textarea:focus-visible,.cb12m-form select:focus-visible{outline:2px solid #2c66f5;outline-offset:3px}
+@media(max-width:1100px){.cb12m-filters{grid-template-columns:1fr 1fr}.cb12m-workspace{padding:20px}.cb12m-head h1{font-size:24px}}
+@media(max-width:680px){.cb12m-workspace{padding:17px 12px 90px}.cb12m-head{display:block}.cb12m-head h1{font-size:24px}.cb12m-head>.btn{margin-top:15px;width:100%;justify-content:center;min-height:44px}.cb12m-filters{grid-template-columns:1fr;gap:10px;padding:12px}.cb12m-filters input,.cb12m-filters select{min-height:44px;font-size:16px}.cb12m-tabs{margin-top:17px}.cb12m-tabs button{padding:10px;font-size:14px;min-height:46px}.cb12m-summary{font-size:13px;flex-wrap:wrap}.cb12m-grid{grid-template-columns:minmax(0,1fr)}.cb12m-card{padding:16px}.cb12m-card-foot .btn{min-height:44px;font-size:14px}.cb12m-pair{grid-template-columns:minmax(0,1fr);gap:0}.cb12m-field input,.cb12m-field textarea,.cb12m-field select{font-size:16px;min-height:44px}.cb12m-modal .modal-actions{flex-wrap:wrap}.cb12m-modal .modal-actions .btn{flex:1;min-height:44px;justify-content:center}.cb12m-facts{gap:12px}.cb12m-prose p{font-size:15px!important}.cb12m-check{font-size:15px}}
+@media(max-width:680px){.cb12m-filter-details{display:block;min-width:0}.cb12m-filter-details>summary{display:list-item;cursor:pointer;font-size:13px;font-weight:600;color:#365a8d;min-height:42px;padding:12px 0;list-style-position:inside}.cb12m-filter-details>summary span{background:#e8effb;border-radius:5px;padding:2px 6px;margin-left:4px}.cb12m-filter-details .cb12m-filter-fields{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;padding:4px 0 10px}.cb12m-filter-details:not([open]) .cb12m-filter-fields{display:none}.cb12m-filter-status{align-items:flex-start;gap:7px}.cb12m-filter-status>.btn{min-height:42px;padding:10px 0 10px 5px}.cb12m-active-filters{padding-top:9px;gap:4px}.cb12m-active-filters>span{font-size:11px}}
+
+
+/* v0.12 compact, touch-capable goal-to-people assignments. */
+.c12a{color:var(--ink,#202e49);font-size:14px;min-width:0;padding:0 0 24px}.c12a *{box-sizing:border-box}.c12a-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 12px}.c12a-heading>p{font-size:13px}.c12a-heading>.btn{flex-shrink:0}.c12a h2{font-size:22px;line-height:1.25;color:var(--navy,#142448);margin:0 0 7px}.c12a h3{margin:0;font-size:17px;line-height:1.35;color:var(--ink,#202e49)}.c12a p{margin:0;color:#58677e;line-height:1.55}.c12a small{font-size:12px;line-height:1.45;color:#64738a}.c12a-panel{border:1px solid var(--border,#e6ebf5);border-radius:14px;background:#fff;min-width:0;overflow:hidden}.c12a-goal-panel{padding:14px 16px;margin-bottom:14px}.c12a-assignment-controls{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px}.c12a-field{display:flex;flex-direction:column;gap:7px;min-width:0;font-size:14px;font-weight:600;color:#4c5d76}.c12a-field input,.c12a-field select,.c12a-field textarea,.c12a-contribution input{width:100%;min-width:0;border:1px solid #d6deea;border-radius:8px;min-height:42px;padding:10px 11px;background:#fff;color:#202e49;font-size:14px;font-weight:400}.c12a select{appearance:none;padding-right:32px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%23556680' stroke-width='1.8'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center}.c12a select:disabled{background-color:#f6f8fc;opacity:1}.c12a input:focus-visible,.c12a select:focus-visible,.c12a textarea:focus-visible,.c12a button:focus-visible,.c12a summary:focus-visible{outline:3px solid #b4c9ff;outline-offset:2px}.c12a .c12a-help{font-size:13px;margin:10px 0 0}.c12a-goal-summary{display:flex;gap:20px;justify-content:space-between;padding:12px 0 0;border-top:1px solid #e6ebf5;margin-top:12px}.c12a-goal-summary>div:first-child{min-width:0}.c12a-goal-summary h3{margin:6px 0;overflow-wrap:anywhere}.c12a-goal-summary p{margin:0 0 8px;overflow-wrap:anywhere}.c12a-state{font-size:12px;font-weight:650;color:#385d9e}.c12a-progress{flex:0 0 145px;text-align:right;display:flex;flex-direction:column;gap:3px}.c12a-progress span{font-size:12px;color:#64738a}.c12a-progress strong{font-size:29px;line-height:1.2;color:#233c67}.c12a-owner-help{font-size:12px;margin:8px 0 0!important}.c12a-columns{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px;align-items:start}.c12a-section-head{padding:16px 18px;border-bottom:1px solid #e6ebf5}.c12a-section-head h3{margin:0 0 5px}.c12a-count{display:inline-flex;padding:2px 6px;border-radius:5px;font-size:13px;background:#eaf1ff;color:#315baf;margin-left:4px;vertical-align:middle}.c12a-filters{padding:16px 18px;display:grid;gap:12px}.c12a-filter-pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.c12a-bulk{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:10px 14px;background:#f8faff;border-bottom:1px solid #e6ebf5;font-size:12px;color:#5d6e87}.c12a-bulk>div{display:flex;gap:6px;flex-wrap:wrap}.c12a .btn{font-size:13px}.c12a-candidates{max-height:510px;overflow-y:auto;overscroll-behavior:contain}.c12a-person{display:flex;gap:10px;align-items:center;padding:11px 15px;min-height:64px;border-bottom:1px solid #edf1f7;cursor:pointer;margin:0;background:#fff}.c12a-person:last-child{border-bottom:0}.c12a-person:hover{background:#f7faff}.c12a-person.is-selected{background:#eef3ff}.c12a-person>input{width:18px;height:18px;flex:0 0 18px;accent-color:#2c66f5}.c12a-person>span:not(.avatar){display:flex;flex-direction:column;gap:3px;min-width:0}.c12a-person b,.c12a-selected-top b{font-size:14px;line-height:1.35;overflow-wrap:anywhere}.c12a-person small{overflow-wrap:anywhere}.c12a-person em{font-size:11px;color:#436bb1;font-style:normal;margin-left:auto}.c12a-selected{max-height:666px;overflow-y:auto;overscroll-behavior:contain}.c12a-selected-person{border-bottom:1px solid #e6ebf5;padding:13px 15px}.c12a-selected-person:last-child{border-bottom:0}.c12a-selected-top{display:flex;align-items:center;gap:10px}.c12a-selected-top>span:not(.avatar){min-width:0;display:grid;gap:3px;flex:1}.c12a-person>.avatar,.c12a-selected-top>.avatar{flex:0 0 30px;width:30px;height:30px;min-width:30px;border-radius:50%}.c12a-remove{border:0;background:transparent;color:#60728c;display:grid;place-items:center;min-width:36px;min-height:36px;border-radius:7px;cursor:pointer}.c12a-remove:hover{background:#fff0f2;color:#a63447}.c12a-contribution{margin:8px 0 0 42px}.c12a-contribution summary{font-size:12px;color:#4b6d9c;cursor:pointer;line-height:1.5}.c12a-contribution label{display:grid;gap:6px;font-size:12px;color:#596980;margin-top:8px}.c12a-contribution input{font-size:13px;min-height:38px}.c12a-selected-help{padding:13px 16px;background:#f8faff;border-top:1px solid #e6ebf5;font-size:12px}.c12a-save{padding:18px;margin-top:16px;overflow:visible}.c12a-save-summary{display:flex;flex-wrap:wrap;gap:7px;justify-content:space-between;margin-bottom:14px;align-items:center}.c12a-save-summary strong{font-size:14px}.c12a-save-summary>span{font-size:12px;color:#67758b}.c12a-save-actions{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:16px}.c12a-save-actions p{font-size:12px;max-width:500px}.c12a-save-actions>div{display:flex;gap:8px;flex-wrap:wrap;flex-shrink:0}.c12a-check{display:flex;align-items:flex-start;gap:9px;min-height:40px;padding-top:12px;font-size:13px;line-height:1.5}.c12a-check input{width:18px;height:18px;flex:0 0 18px;accent-color:#2c66f5;margin:1px 0 0}.c12a-error{margin-bottom:14px;padding:12px;border:1px solid #ebc4cb;background:#fff5f6;color:#9d2c40;border-radius:8px;font-size:14px;line-height:1.5}.c12a-error .btn{margin-top:8px}.c12a-notice{margin:12px 0;padding:12px 14px;border:1px solid #d2e0fa;background:#f1f6ff;border-radius:9px;color:#36577e;font-size:13px;line-height:1.5}.c12a-empty{padding:22px;color:#67758b;font-size:14px;line-height:1.6}.c12a-empty .btn{margin-top:16px}.c12a textarea{resize:vertical;min-height:75px}
+@media(max-width:1100px){.c12a-save-actions{align-items:flex-start;flex-direction:column}.c12a-save-actions>div{width:100%;justify-content:flex-end}.c12a-columns{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:760px){.c12a-heading{flex-direction:column;gap:12px}.c12a-heading>.btn{align-self:flex-start}.c12a-columns{grid-template-columns:minmax(0,1fr)}.c12a-assignment-controls{grid-template-columns:1fr;gap:12px}.c12a-goal-summary{flex-direction:column;gap:14px}.c12a-progress{flex:none;text-align:left;display:flex;flex-direction:row;align-items:baseline;gap:10px;flex-wrap:wrap}.c12a-progress small{width:100%}.c12a-filter-pair{grid-template-columns:1fr}.c12a .btn,.c12a-remove{min-height:44px}.c12a-remove{min-width:44px}.c12a-field input,.c12a-field select,.c12a-field textarea,.c12a-contribution input{font-size:16px;min-height:44px}.c12a-person{min-height:70px}.c12a-candidates{max-height:365px}.c12a-selected{max-height:430px}.c12a-save-actions>div{display:grid;grid-template-columns:1fr;width:100%}.c12a-save-actions .btn{justify-content:center;white-space:normal}.c12a-goal-panel,.c12a-save{padding:15px}.c12a-section-head,.c12a-filters{padding:15px}.c12a-save{margin-bottom:12px}.c12a-bulk>div{display:grid;grid-template-columns:1fr 1fr;width:100%}.c12a-bulk .btn{font-size:12px;justify-content:center;white-space:normal}.c12a-contribution{margin-left:0}.c12a-contribution summary{min-height:32px;padding-top:6px}.c12a-check{min-height:44px}.c12a h2{font-size:21px}}
+
+
+/* v0.12 — visible entity actions and focused editing forms. */
+.cb12-goal-title{display:block;width:100%;border:0;background:none;color:#243b60;text-align:left;font-size:14px;font-weight:700;line-height:1.45;padding:0;white-space:normal;overflow-wrap:anywhere}
+.cb12-goal-title:hover{color:var(--blue)}
+.u11 .v05 .goal-gridrow.cb12-goal-row{grid-template-columns:minmax(135px,1.8fr) minmax(110px,1.1fr) minmax(86px,.8fr) 64px minmax(90px,.8fr) 138px;gap:12px;min-height:98px;cursor:default}
+.u11 .v05 .goal-gridrow.cb12-goal-row>*{min-width:0}
+.u11 .v05 .goal-gridrow.cb12-goal-row .cb12-goal-owner{display:flex;flex-direction:column;align-items:flex-start;gap:7px;line-height:1.4;color:#34465e;white-space:normal;font-size:13px}
+.cb12-row-actions{display:flex!important;flex-direction:column;gap:6px;align-items:stretch;color:inherit!important}
+.cb12-row-actions .btn,.cb12-init-actions .btn{font-size:12px;min-height:31px;padding:7px 8px;line-height:1.25;justify-content:center;white-space:normal}
+.btn.cb12-soft{background:#edf3ff;border-color:#e4edff;color:#285cc4}
+.cb12-executor-link.btn{font-size:12px;background:none;border:0;color:#315dba;padding:2px 0;justify-content:flex-start;min-height:28px;white-space:normal;text-align:left}
+.cb12-goal-ownership{padding:14px;border:1px solid #dfe7f3;border-radius:11px;background:#f9fbff;margin:0 0 16px}
+.cb12-goal-ownership .field{margin-bottom:10px}
+.cb12-goal-ownership .field small{color:#5d6e85;font-size:12px;display:block;margin-top:7px;line-height:1.5}
+.cb12-goal-assignment-line{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12px;color:#5d6e85}
+.cb12-goal-assignment-line small{line-height:1.5}
+.cb12-editor-context{background:#eef4ff;color:#365478;border-radius:9px;padding:12px;margin:0 0 16px;font-size:13px;line-height:1.5}
+.cb12-goal-progress-fields .goal-progress-editor{margin-top:0}
+.cb12-editor-linkline{display:flex;flex-direction:column;gap:8px;margin:14px 0}
+.cb12-editor-linkline .btn{white-space:normal;min-height:38px;line-height:1.35}
+.cb12-closed-note{font-size:12px;line-height:1.45;flex-basis:100%;color:#5d6e85}
+.cb12-init-actions{min-width:145px}
+.cb12-init-actions .btn{display:flex;width:100%;margin-bottom:6px}
+.cb12-init-actions .btn:last-child{margin-bottom:0}
+.u11 .c9-table.cb12-initiative-table{min-width:1050px}
+.c8-goalcard-tools{flex-wrap:wrap}
+.c8-goalcard-tools>.btn{white-space:normal}
+.cb12-owner-field{min-width:0}
+.cb12-goal-edit-layout label,.cb12-goal-edit-layout .field label{font-size:13px;color:#40546e}
+.cb12-goal-edit-layout input,.cb12-goal-edit-layout select,.cb12-goal-edit-layout textarea{font-size:14px}
+@media(min-width:761px) and (max-width:1190px){.u11 .v05 .goal-gridrow.cb12-goal-row{grid-template-columns:minmax(130px,1.5fr) minmax(100px,1fr) minmax(82px,.8fr) 62px minmax(85px,.8fr) 132px;gap:8px}.u11 .v05 .goal-gridrow.cb12-goal-row>:nth-child(4),.u11 .v05 .goal-gridrow.cb12-goal-row>:nth-child(6){display:flex}}
+@media(max-width:760px){
+ .u11 .v05 .goal-gridrow.cb12-goal-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 10px;padding:16px;min-height:0;margin:0 0 12px}
+ .u11 .v05 .goal-gridrow.cb12-goal-row>:nth-child(1){grid-column:1/3;grid-row:1;display:block}
+ .u11 .v05 .goal-gridrow.cb12-goal-row>:nth-child(2){grid-column:1/3;grid-row:2;display:flex;max-width:none}
+ .u11 .v05 .goal-gridrow.cb12-goal-row>:nth-child(3){grid-column:1/3;grid-row:4;display:block}
+ .u11 .v05 .goal-gridrow.cb12-goal-row>:nth-child(4){grid-column:2;grid-row:3;display:block;max-width:none;text-align:right;font-size:13px}
+ .u11 .v05 .goal-gridrow.cb12-goal-row>:nth-child(5){grid-column:1;grid-row:3;display:flex;max-width:none}
+ .u11 .v05 .goal-gridrow.cb12-goal-row>:nth-child(6){grid-column:1/3;grid-row:5;display:grid!important;grid-template-columns:1fr 1fr;width:100%;justify-self:stretch}
+ .cb12-goal-title{font-size:16px}
+ .cb12-row-actions .btn,.cb12-executor-link.btn,.c9-card .c9-actions .btn,.cb12-editor-linkline .btn,.cb12-goal-assignment-line .btn{min-height:44px;font-size:14px}
+ .cb12-goal-ownership{padding:12px}
+ .cb12-goal-ownership .field small,.cb12-goal-assignment-line{font-size:13px}
+ .cb12-goal-edit-layout input,.cb12-goal-edit-layout select,.cb12-goal-edit-layout textarea{font-size:16px}
+ .cb12-goal-edit-layout label,.cb12-goal-edit-layout .field label{font-size:14px}
+}
+
+</style>
+<!-- CB12_STYLE_END -->
 </head>
-<body><section id="cb-boot" class="cb-boot" role="status" aria-live="polite"><div class="cb-boot-card"><div class="cb-boot-brand"><span id="cb-boot-mark">◇</span>ClusterBoard <small>v0.11</small></div><h1 id="cb-boot-title">Открываем портал…</h1><p id="cb-boot-text">Загружаем структуру, продукты и цели из этого браузера.</p><pre id="cb-boot-detail" hidden></pre><div id="cb-boot-actions" class="cb-boot-actions" hidden><button class="cb-primary" data-cb-recovery="reload">Повторить запуск</button><button data-cb-recovery="lite">Облегчённый обзор</button><button data-cb-recovery="export">Скачать исходный JSON</button><button data-cb-recovery="diagnostics">Диагностика</button><button id="cb-continue" data-cb-recovery="continue" hidden>Вернуться в портал</button></div><p class="cb-boot-foot">Открывай страницу в Safari или Chrome, не в предпросмотре HTML-вложения. Этот экран не очищает данные сайта.</p><noscript>В этом просмотрщике JavaScript выключен. Открой адрес страницы в браузере. Интерактивный портал не работает в статическом предпросмотре файла.</noscript></div></section><div id="cb-storage-warning" hidden role="status"><span id="cb-storage-message"></span><button data-cb-recovery="export">Экспорт JSON</button></div><div id="app"></div><div id="modal-host"></div><div id="toast-host"></div><input id="import-file" type="file" accept="application/json,.json" hidden>
+<body><section id="cb-boot" class="cb-boot" role="status" aria-live="polite"><div class="cb-boot-card"><div class="cb-boot-brand"><span id="cb-boot-mark">◇</span>ClusterBoard <small>v0.12</small></div><h1 id="cb-boot-title">Открываем портал…</h1><p id="cb-boot-text">Загружаем структуру, продукты и цели из этого браузера.</p><pre id="cb-boot-detail" hidden></pre><div id="cb-boot-actions" class="cb-boot-actions" hidden><button class="cb-primary" data-cb-recovery="reload">Повторить запуск</button><button data-cb-recovery="lite">Облегчённый обзор</button><button data-cb-recovery="export">Скачать исходный JSON</button><button data-cb-recovery="diagnostics">Диагностика</button><button id="cb-continue" data-cb-recovery="continue" hidden>Вернуться в портал</button></div><p class="cb-boot-foot">Открывай страницу в Safari или Chrome, не в предпросмотре HTML-вложения. Этот экран не очищает данные сайта.</p><noscript>В этом просмотрщике JavaScript выключен. Открой адрес страницы в браузере. Интерактивный портал не работает в статическом предпросмотре файла.</noscript></div></section><div id="cb-storage-warning" hidden role="status"><span id="cb-storage-message"></span><button data-cb-recovery="export">Экспорт JSON</button></div><div id="app"></div><div id="modal-host"></div><div id="toast-host"></div><input id="import-file" type="file" accept="application/json,.json" hidden>
 <script>
 /* ClusterBoard 0.11: independent ES5 startup / recovery controller.
    No application data is sent anywhere; this script runs before the app parses. */
@@ -5106,7 +5194,7 @@ const c81MapBase = m7MapHTML;
 m7MapHTML = function () { let html = c81MapBase(); const m = m7.model, ports = [...m.containerPorts.values()].map(p => { var _a; return `<circle class="c81-frame-port" data-frame-port="${esc(p.groupId)}" cx="${p.x}" cy="${p.y}" r="3.5" style="stroke:${p.color}"><title>Связь с контейнером ${esc(((_a = m.targets.get(p.groupId)) === null || _a === void 0 ? void 0 : _a.title) || '')}</title></circle>`; }).join(''); html = html.replace('</svg>', ports + '</svg>'); html = html.replace('Технический контур · подчинение', 'Подразделения и подчинение'); return html; };
 const c81RenderBase = render;
 render = function () { c81RenderBase(); document.querySelectorAll('.portal-version-tag,.v5-phone-brand small').forEach(n => n.textContent = n.textContent.replace(/v0\.[678](?:\.\d+)?/g, 'v0.8.1')); document.title = 'ClusterBoard 0.8.1 — команды, продукты и цели'; };
-c81AutoDemo();
+if (!c82Raw) c81AutoDemo(); /* v0.12: preserve existing empty catalogs. */
 /* v0.11 browser-compatible bootstrap and low-cost recovery view. */
 function c82ValidateLoaded(d) {
     if (!d || typeof d !== 'object' || !Array.isArray(d.people))
@@ -5250,7 +5338,7 @@ function c9Discard(){if(c9.dirty&&!confirm('В инициативе есть н�
 applyRoute5=function(hash){if(ui.view==='initiatives'&&c9.dirty&&!c9Discard()){try{history.replaceState(null,'',v5.route);}catch(_e){}return;}const a=(hash||'').replace(/^#\/?/,'').split('/');c9.presentation=null;if(a[0]==='initiatives'){ui.view='initiatives';v5.module='initiatives';c9.page=C9_PAGES[a[1]]?a[1]:'registry';ui.inspectorOpen=false;}else c9ApplyBase(hash);};
 navigate5=function(module,page){if(module==='initiatives'){if(goalHasUnsavedChanges()&&!confirm('В цели есть несохранённые изменения. Перейти без сохранения?'))return;if(!c9Discard())return;if(ui.view!=='initiatives'){if(ui.view==='goals')v5.goalView=ui.goalTab;else v5.peopleView=ui.view;}closeModal();v5.focus=false;ui.inspectorOpen=false;ui.view='initiatives';v5.module='initiatives';if(page&&C9_PAGES[page])c9.page=page;c9.presentation=null;render();return;}if(ui.view==='initiatives'){if(!c9Discard())return;c9.presentation=null;ui.view=v5.peopleView||'structure';v5.module='people';}c9NavigateBase(module,page);};
 function c9Nav(){return `<div class="nav-label">В ЭТОМ РАЗДЕЛЕ</div>${Object.entries(C9_PAGES).map(([key,n])=>`<button class="nav-btn ${c9.page===key?'active':''}" data-c9="page" data-page="${key}" ${c9.page===key?'aria-current="page"':''}>${ico(key==='gantt'?'gantt':key==='board'?'grid':key==='archive'?'history':'list',18)}<span>${n}</span></button>`).join('')}<div class="nav-divider"></div><div class="nav-label">ДЛЯ ВСТРЕЧИ</div><button class="nav-btn" data-c9="present">${ico('expand',18)}<span>Режим презентации</span></button><button class="nav-btn" data-c9="csv">${ico('download',18)}<span>Выгрузить реестр</span></button><div class="nav-divider"></div><div style="font-size:10px;color:#93a1b1;line-height:1.8;padding:0 11px">Отдельный реестр.<br>Не меняет цели, состав<br>и загрузку команд.</div>`;}
-function c9Shell(){return `<div class="app v05 v06 c9-app module-initiatives inspector-collapsed ${c9.page==='gantt'?'c10-work':''}"><aside class="left" aria-label="Разделы портала"><div class="brand"><span class="brand-mark">${ico('layers',21)}</span><div>ClusterBoard<small>Управление кластером</small></div></div><div class="workspace-switcher"><div class="workspace-switcher-label">РАБОЧИЕ РАЗДЕЛЫ</div>${portalModules5()}</div><nav class="nav">${c9Nav()}</nav><div class="left-bottom"><div class="user-mini"><span class="avatar md" style="background:#edf1f7;color:#5e718d">ЕК</span><div><b>Егор К.</b><small>Администратор кластера</small></div></div><div class="portal-version-tag">v0.11 · Данные в этом браузере</div></div></aside><header class="topbar">${isMobile()?`<div class="v5-phone-brand"><span class="brand-mark">${ico('layers',17)}</span>ClusterBoard <small>v0.11</small></div>${portalModules5()}`:`<div class="section-location"><span class="section-location-icon">${ico('briefcase',17)}</span><span class="section-location-text"><b>Инициативы</b><span>${esc(C9_PAGES[c9.page])}</span></span></div>`}<div class="portal-save-state"><i></i> Локальное сохранение</div><div class="top-actions"><button class="btn icon-only" data-v5="menu" aria-label="Действия и данные">${ico('more',18)}</button></div></header><main class="workspace" id="c9-workspace"><div class="workspace-inner"><div class="c9-hero"><div><div class="c9-eyebrow">ВАЖНОЕ В РАБОТЕ / ${esc(data.current.cluster.name)}</div><h1>${c9.page==='archive'?'Архив инициатив':c9.page==='gantt'?'Календарь инициатив':'Портфель инициатив'}</h1><p>${c9.page==='gantt'?'Плановые периоды, пересечения работ и сроки на одной шкале.':'Что происходит, кто отвечает и какое решение нужно принять.'}</p></div><div class="c9-actions"><button class="btn" data-c9="present">${ico('expand',15)} Презентация</button><button class="btn c9-accent" data-c9="new">${ico('plus',15)} Новая инициатива</button></div></div><div id="c9-metrics">${c9Metrics()}</div>${c9Controls()}<div id="c9-results">${c9Results()}</div></div></main><nav class="mobile-nav" aria-label="Навигация инициатив"><button data-c9="page" data-page="registry" class="${c9.page==='registry'?'active':''}">${ico('list',21)}<span>Реестр</span></button><button data-c9="page" data-page="board" class="${c9.page==='board'?'active':''}">${ico('grid',21)}<span>Доска</span></button><button data-c9="page" data-page="gantt" class="${c9.page==='gantt'?'active':''}">${ico('gantt',21)}<span>Гант</span></button><button data-c9="present">${ico('expand',21)}<span>Показать</span></button><button data-v5="menu">${ico('menu',21)}<span>Данные</span></button></nav></div>`;}
+function c9Shell(){return `<div class="app v05 v06 c9-app module-initiatives inspector-collapsed ${c9.page==='gantt'?'c10-work':''}"><aside class="left" aria-label="Разделы портала"><div class="brand"><span class="brand-mark">${ico('layers',21)}</span><div>ClusterBoard<small>Управление кластером</small></div></div><div class="workspace-switcher"><div class="workspace-switcher-label">РАБОЧИЕ РАЗДЕЛЫ</div>${portalModules5()}</div><nav class="nav">${c9Nav()}</nav><div class="left-bottom"><div class="user-mini"><span class="avatar md" style="background:#edf1f7;color:#5e718d">ЕК</span><div><b>Егор К.</b><small>Администратор кластера</small></div></div><div class="portal-version-tag">v0.11 · Данные в этом браузере</div></div></aside><header class="topbar">${isMobile()?`<div class="v5-phone-brand"><span class="brand-mark">${ico('layers',17)}</span>ClusterBoard <small>v0.12</small></div>${portalModules5()}`:`<div class="section-location"><span class="section-location-icon">${ico('briefcase',17)}</span><span class="section-location-text"><b>Инициативы</b><span>${esc(C9_PAGES[c9.page])}</span></span></div>`}<div class="portal-save-state"><i></i> Локальное сохранение</div><div class="top-actions"><button class="btn icon-only" data-v5="menu" aria-label="Действия и данные">${ico('more',18)}</button></div></header><main class="workspace" id="c9-workspace"><div class="workspace-inner"><div class="c9-hero"><div><div class="c9-eyebrow">ВАЖНОЕ В РАБОТЕ / ${esc(data.current.cluster.name)}</div><h1>${c9.page==='archive'?'Архив инициатив':c9.page==='gantt'?'Календарь инициатив':'Портфель инициатив'}</h1><p>${c9.page==='gantt'?'Плановые периоды, пересечения работ и сроки на одной шкале.':'Что происходит, кто отвечает и какое решение нужно принять.'}</p></div><div class="c9-actions"><button class="btn" data-c9="present">${ico('expand',15)} Презентация</button><button class="btn c9-accent" data-c9="new">${ico('plus',15)} Новая инициатива</button></div></div><div id="c9-metrics">${c9Metrics()}</div>${c9Controls()}<div id="c9-results">${c9Results()}</div></div></main><nav class="mobile-nav" aria-label="Навигация инициатив"><button data-c9="page" data-page="registry" class="${c9.page==='registry'?'active':''}">${ico('list',21)}<span>Реестр</span></button><button data-c9="page" data-page="board" class="${c9.page==='board'?'active':''}">${ico('grid',21)}<span>Доска</span></button><button data-c9="page" data-page="gantt" class="${c9.page==='gantt'?'active':''}">${ico('gantt',21)}<span>Гант</span></button><button data-c9="present">${ico('expand',21)}<span>Показать</span></button><button data-v5="menu">${ico('menu',21)}<span>Данные</span></button></nav></div>`;}
 function c9Scoped(){return data.initiatives.filter(x=>!!x.archived===(c9.page==='archive')&&(c9.stream==='all'||x.streamId===c9.stream)&&(c9.owner==='all'||(c9.owner==='none'?c9Missing(x):x.itOwnerId===c9.owner))&&(c9.priority==='all'||x.priority===c9.priority)&&(c9.system==='all'||x.systems.includes(c9.system))&&(c9.stage==='all'||x.status===c9.stage)&&(!c9.query||[x.title,x.customer,c9Person(x.itOwnerId),x.statusText,x.description,x.nextStep,x.decisionNeeded,x.code,...x.systems].join(' ').toLocaleLowerCase('ru').includes(c9.query.toLocaleLowerCase('ru'))));}
 function c9Filtered(){let rows=c9Scoped();if(c9.page!=='archive'){rows=rows.filter(x=>c9.metric==='all'||(c9.metric==='active'?c9Active(x):c9.metric==='attention'?c9Attention(x):c9.metric==='upcoming'?c9Upcoming(x):c9.metric==='stale'?c9Stale(x):c9.metric==='owner'?c9Active(x)&&c9Missing(x):true));}const pr=x=>Object.keys(C9_PRIORITY).indexOf(x.priority),deadline=x=>x.deadline||'9999-12-31';rows.sort((a,b)=>{if(c9.sort==='deadline')return deadline(a).localeCompare(deadline(b));if(c9.sort==='priority')return pr(a)-pr(b)||deadline(a).localeCompare(deadline(b));if(c9.sort==='updated')return b.updatedAt.localeCompare(a.updatedAt);return Number(c9Attention(b))-Number(c9Attention(a))||pr(a)-pr(b)||deadline(a).localeCompare(deadline(b));});return rows;}
 function c9Metrics(){const a=c9Scoped(),m=[['active','Активные',a.filter(c9Active).length,'включая черновики','briefcase'],['attention','Нужно внимание',a.filter(c9Attention).length,'риски, блокеры, решения','warning'],['upcoming','Срок ≤ 14 дней',a.filter(c9Upcoming).length,'без уже просроченных','calendar'],['stale','Нет обновления',a.filter(c9Stale).length,'от '+data.initiativeSettings.staleDays+' дней','history'],['owner','Без ИТ-владельца',a.filter(x=>c9Active(x)&&c9Missing(x)).length,'не готовы к работе','users']];return c9.page==='archive'?'':`<div class="c9-kpis" aria-label="Быстрые фильтры инициатив">${m.map(([key,label,n,note,icon])=>`<button class="c9-kpi ${key==='attention'?'attention':''} ${c9.metric===key?'active':''}" data-c9="metric" data-key="${key}" aria-pressed="${c9.metric===key}">${ico(icon,16)}<span>${label}</span><b>${n}</b><small>${note}</small></button>`).join('')}</div>`;}
@@ -5750,15 +5838,889 @@ const u11ErrorsFinal=UX11.errors;
 UX11.errors=function(root,items){u11ErrorsFinal(root,items);if(!items.length)return;const first=root&&root.querySelector(items[0].selector);if(first&&first.hidden){const box=first.closest('.c8-picker');if(box){const radio=box.querySelector('input[type="radio"]');if(radio){radio.focus({preventScroll:true});radio.scrollIntoView({block:'center'});}}}};
 
 
-ui.view = 'structure';
-ui.version = 'current';
-ui.inspectorOpen = false;
-ui.perspective = 'cluster';
-ui.goalCollapsed = {};
-applyRoute5(location.hash);
-render();
-requestAnimationFrame(() => { if (!document.querySelector("#app .app, #app .m7-focus-shell"))
-    throw Error("EMPTY_APP: интерфейс не построен"); window.CBRecovery.ready(); save(); });
+/* CB12_BEGIN */
+/* v0.12 integration. The existing v3 data key stays the source of local data. */
+window.CB12 = {
+  version: '0.12', preferencesKey: STORAGE + '-preferences-v012',
+  preferencesAvailable: true, importing: false, lastPreferenceJSON: '',
+  initialHash: location.hash, previousRoute: '',
+  guard(next) { if (!UX11.bypass && UX11.dirty()) UX11.ask(next); else next(); },
+  eventIds: new Set(),
+  trackEvents() {
+    for (const list of [data.goalEvents, data.transferEvents])
+      for (const event of list || []) if (event.id) this.eventIds.add(event.id);
+  },
+  markNewEvents() {
+    for (const list of [data.goalEvents, data.transferEvents])
+      for (const event of list || []) if (event.id && !this.eventIds.has(event.id)) {
+        if (event.actor === 'Егор К.') event.actor = 'Локальная запись';
+        event.identityVerified = false;
+      }
+  },
+  normalize(d) {
+    if (this.market) this.market.normalize(d);
+    if (this.assignments && this.assignments.normalize) this.assignments.normalize(d);
+    return d;
+  },
+  validate(d) {
+    if (this.market) this.market.validate(d);
+    if (this.assignments && this.assignments.validate) this.assignments.validate(d);
+    return d;
+  },
+  snapshotPreferences() {
+    const pick = (obj, keys) => Object.fromEntries(keys.map(k => [k, obj[k]]));
+    return {
+      version: 1, route: routeFor5(),
+      ui: pick(ui, ['version','perspective','scopeStream','scopeTeam','scopeLinks','goalQuarter','goalStream','goalTeam','goalPerson','goalFilter','goalQuery','goalTab','disc','query']),
+      initiatives: pick(c9, ['page','query','stage','priority','owner','system','stream','metric','sort','filters']),
+      market: this.market ? pick(this.market.state, ['tab','query','sort','streamId','personId']) : {},
+      structure: {peopleView:v5.peopleView, goalView:v5.goalView,goalKind:v5.goalKind},
+      gantt: {scale:c10.scale,group:c10.group}
+    };
+  },
+  persistPreferences() {
+    if (this.restoring || !this.started) return;
+    const text = JSON.stringify(this.snapshotPreferences());
+    if (text === this.lastPreferenceJSON) return;
+    try { CBStorage.setItem(this.preferencesKey, text); this.lastPreferenceJSON=text; this.preferencesAvailable=true; }
+    catch (_e) { this.preferencesAvailable=false; }
+  },
+  restorePreferences() {
+    this.restoring=true;
+    let p={};
+    try { p=JSON.parse(CBStorage.getItem(this.preferencesKey)||'{}'); }
+    catch (_e) { this.preferencesAvailable=false; }
+    const one=(value,allowed,fallback)=>allowed.includes(value)?value:fallback;
+    const str=(value,fallback='')=>typeof value==='string'?value.slice(0,240):fallback;
+    if (p && p.version===1) {
+      const u=p.ui||{}, streams=data.current.streams.map(s=>s.id), teams=data.current.teams.map(t=>t.id), people=data.people.map(p=>p.id);
+      ui.version=one(u.version,['current','future'],'current');
+      ui.perspective=one(u.perspective,['cluster','stream','team'],'cluster');
+      const scopeStreams=data[ui.version].streams.map(s=>s.id);
+      ui.scopeStream=one(u.scopeStream,scopeStreams,scopeStreams[0]||'');
+      const scopeTeams=data[ui.version].teams.filter(t=>t.streamId===ui.scopeStream).map(t=>t.id);
+      ui.scopeTeam=one(u.scopeTeam,scopeTeams,scopeTeams[0]||'');
+      ui.scopeLinks=!!u.scopeLinks;
+      ui.goalQuarter=/^\d{4}-Q[1-4]$/.test(u.goalQuarter)?u.goalQuarter:qKey();
+      ui.goalStream=one(u.goalStream,['all','none',...streams],'all');
+      const goalTeams=data.current.teams.filter(t=>ui.goalStream==='all'||t.streamId===ui.goalStream).map(t=>t.id);
+      ui.goalTeam=one(u.goalTeam,['all',...goalTeams],'all');
+      ui.goalPerson=one(u.goalPerson,['',...people],'');
+      ui.goalFilter=one(u.goalFilter,['all','active','done','attention','unassigned','nostream','nogGoals','no-main','cancelled'],'all');
+      ui.goalQuery=str(u.goalQuery); ui.query=str(u.query); ui.goalTab=one(u.goalTab,['streams','assign','people','summary'],'streams');
+      ui.disc=one(u.disc,['Все направления',...data.disciplines],'Все направления');
+      const i=p.initiatives||{};
+      c9.page=one(i.page,Object.keys(C9_PAGES),'registry'); c9.query=str(i.query);
+      c9.stage=one(i.stage,['all',...Object.keys(C9_STATUS)],'all'); c9.priority=one(i.priority,['all',...Object.keys(C9_PRIORITY)],'all');
+      c9.owner=one(i.owner,['all','none',...people],'all'); c9.stream=one(i.stream,['all','',...streams],'all');
+      c9.system=one(i.system,['all',...new Set(data.initiatives.flatMap(x=>x.systems||[]))],'all');
+      c9.metric=one(i.metric,['all','active','attention','upcoming','stale','owner'],'active');
+      c9.sort=one(i.sort,['urgency','deadline','priority','updated'],'urgency'); c9.filters=!!i.filters;
+      const m=p.market||{};
+      if(this.market) Object.assign(this.market.state,{
+        tab:one(m.tab,['open','in_progress','review','done','all'],'open'),query:str(m.query),
+        sort:one(m.sort,['waiting','newest'],'waiting'),streamId:one(m.streamId,['all','cluster',...streams],'all'),personId:one(m.personId,['all',...people],'all')
+      });
+      const s=p.structure||{};
+      v5.peopleView=one(s.peopleView,['structure','transfers','people','products','responsibilities','analytics','settings'],'structure');
+      v5.goalView=one(s.goalView,['streams','assign','people','summary'],'streams');
+      v5.goalKind=one(s.goalKind,['all','main','additional'],'all');
+      const gantt=p.gantt||{};c10.scale=one(gantt.scale,['fit','days','weeks','months'],'fit');c10.group=one(gantt.group,['stream','owner','none'],'stream');
+      this.savedRoute=typeof p.route==='string' && /^#\/(people|goals|initiatives|market)(\/[-a-z]+)?$/.test(p.route)?p.route:'';
+    }
+    this.restoring=false;
+  },
+  exportObject() {
+    const out=this.baseExport(); out.uiVersion=this.version;
+    out.data.marketTasks=clone(data.marketTasks||[]);
+    return out;
+  },
+  async importFile(input) {
+    const file=input.files&&input.files[0]; if(!file||this.importing)return;
+    this.importing=true;
+    try {
+      if(file.size>15*1024*1024)throw Error('Файл больше 15 МБ.');
+      const next=validateImport5(JSON.parse(await file.text()));
+      if(!confirm('Импорт заменит рабочие данные этого браузера, включая биржу задач. Продолжить?'))return;
+      if(v5.storageConflict)throw Error('Данные изменились в другой вкладке. Сначала обнови страницу.');
+      CBStorage.setItem(STORAGE+'-before-import-v012',JSON.stringify(data));
+      if(!UX11.commit(()=>{data=next;},'Данные импортированы вместе с целями, назначениями и биржей.'))return;
+      if(this.assignments)this.assignments.discard();
+      closeModal(); c9CloseDrawer(true); ui.inspectorOpen=false; ui.goalSelected=null; ui.selection=null;
+      ui.version='current'; ui.view='structure'; v5.module='people'; v5.peopleView='structure'; v5.focus=false;
+      this.trackEvents(); this.reconcilePreferences(); render();
+    } catch(e) { toast('Импорт не выполнен: '+e.message); }
+    finally { input.value='';this.importing=false; }
+  },
+  reconcilePreferences() {
+    const streams=new Set(data.current.streams.map(s=>s.id)),teams=new Set(data.current.teams.map(t=>t.id)),people=new Set(data.people.map(p=>p.id));
+    if(!['all','none'].includes(ui.goalStream)&&!streams.has(ui.goalStream))ui.goalStream='all';
+    if(ui.goalTeam!=='all'&&!teams.has(ui.goalTeam))ui.goalTeam='all';
+    if(ui.goalPerson&&!people.has(ui.goalPerson))ui.goalPerson='';
+    if(c9.stream!=='all'&&c9.stream!==''&&!streams.has(c9.stream))c9.stream='all';
+    if(!['all','none'].includes(c9.owner)&&!people.has(c9.owner))c9.owner='all';
+    if(this.market){const m=this.market.state;if(!['all','cluster'].includes(m.streamId)&&!streams.has(m.streamId))m.streamId='all';if(m.personId!=='all'&&!people.has(m.personId))m.personId='all';}
+  },
+  decorate() {
+    document.body.classList.add('cb12');
+    document.querySelectorAll('.left-bottom .user-mini').forEach(n=>n.remove());
+    document.querySelectorAll('.portal-version-tag').forEach(n=>n.textContent='v0.12 · Данные в этом браузере');
+    document.querySelectorAll('.v5-phone-brand small').forEach(n=>n.textContent='v0.12');
+    document.querySelectorAll('.c10-count[title]').forEach(n=>{if(n.title.startsWith('Версия реально загруженного'))n.textContent='v0.12';});
+    document.title='ClusterBoard 0.12 · '+(WORKSPACES6[v5.module]||WORKSPACES6.people).title;
+    const title=document.querySelector('[data-v5="nav"][data-page="assign"] span');if(title)title.textContent='Назначение целей';
+    this.persistPreferences(); window.CBRecovery.showStorage();
+  },
+  marketShell() {
+    const title=WORKSPACES6.market.title;
+    return `<div class="app v05 v06 c9-app module-market inspector-collapsed"><aside class="left" aria-label="Разделы портала"><div class="brand"><span class="brand-mark">${ico('layers',21)}</span><div>ClusterBoard<small>Управление кластером</small></div></div><div class="workspace-switcher"><div class="workspace-switcher-label">РАБОЧИЕ РАЗДЕЛЫ</div>${portalModules5()}</div><nav class="nav"><div class="nav-label">БИРЖА ЗАДАЧ</div><button class="nav-btn active" data-cb12="market-home">${ico('briefcase',18)}<span>Задачи и ответственность</span></button><button class="nav-btn" data-v5="export">${ico('download',18)}<span>Экспорт JSON</span></button></nav><div class="left-bottom"><div class="portal-version-tag">v0.12 · Данные в этом браузере</div></div></aside><header class="topbar">${isMobile()?`<div class="v5-phone-brand"><span class="brand-mark">${ico('layers',17)}</span>ClusterBoard <small>v0.12</small></div>${portalModules5()}`:`<div class="section-location"><span class="section-location-icon">${ico('briefcase',17)}</span><span class="section-location-text"><b>${title}</b><span>Задачи, исполнители и результат</span></span></div>`}<div class="portal-save-state"><i></i> Сохранено в этом браузере</div><div class="top-actions"><button class="btn icon-only" data-v5="menu" aria-label="Действия и данные">${ico('more',18)}</button></div></header><main class="workspace" id="cb12-market-workspace"><div class="workspace-inner">${this.market.render()}</div></main><nav class="mobile-nav cb12-market-bottom" aria-label="Действия биржи"><button data-cb12="market-home">${ico('briefcase',21)}<span>Биржа</span></button><button data-cb12="market-new">${ico('plus',21)}<span>Новая задача</span></button><button data-v5="menu">${ico('menu',21)}<span>Данные</span></button></nav></div>`;
+  }
+};
+
+
+/* ClusterBoard 0.12: a persisted, shared task marketplace. No identity is inferred from filters. */
+(function () {
+  'use strict';
+  const M = CB12.market = {};
+  const STATUSES = {open:'Можно взять',in_progress:'В работе',review:'На приёмке',done:'Завершена'};
+  const PRIORITIES = {P1:'Высокий',P2:'Обычный',P3:'Низкий'};
+  const DAY = 86400000;
+  M.state = {tab:'open',query:'',sort:'waiting',streamId:'all',personId:'all'};
+  M.context = null;
+  const now = () => new Date().toISOString();
+  const text = v => typeof v === 'string' ? v : '';
+  const byId = taskId => (data.marketTasks || []).find(t => t.id === taskId);
+  const name = pid => (data.people.find(p => p.id === pid) || {}).name || 'Сотрудник недоступен';
+  const streamName = sid => (data.current.streams.find(s => s.id === sid) || {}).name || 'Кластер';
+  const parse = v => typeof v === 'string' && /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d+)?(?:Z|[+-]\d{2}:\d{2})$/.test(v) && Number.isFinite(Date.parse(v)) && c9ValidDate(v.slice(0,10)) ? Date.parse(v) : null;
+  const safeArray = v => Array.isArray(v) ? v : [];
+  const date = v => { const n=parse(v); return n===null ? 'Дата не указана' : new Intl.DateTimeFormat('ru-RU',{day:'numeric',month:'short',year:new Date(n).getFullYear()!==new Date().getFullYear()?'numeric':undefined,timeZone:'Europe/Moscow'}).format(new Date(n)); };
+  const dateFull = v => {const n=parse(v);return n===null?'Дата не указана':new Intl.DateTimeFormat('ru-RU',{dateStyle:'long',timeStyle:'short',timeZone:'Europe/Moscow'}).format(new Date(n));};
+  const due = v => !v ? 'Не согласован' : !c9ValidDate(v) ? 'Проверьте срок' : new Intl.DateTimeFormat('ru-RU',{day:'numeric',month:'short',year:'numeric',timeZone:'Europe/Moscow'}).format(new Date(v+'T12:00:00Z'));
+  const val = key => {const n=document.getElementById('cb12m-'+key);return n?String(n.value).trim():'';};
+  const checked = key => !!document.getElementById('cb12m-'+key)?.checked;
+  const btn = (label,action,taskId='',cls='') => `<button type="button" class="btn ${cls}" data-cb12="market-${action}" data-id="${esc(taskId)}">${esc(label)}</button>`;
+  const opts = (list,chosen,first) => `${first===undefined?'':`<option value="">${esc(first)}</option>`}${list.map(x=>`<option value="${esc(x.id)}" ${x.id===chosen?'selected':''}>${esc(x.name)}</option>`).join('')}`;
+  const field = (key,label,value='',kind='text',extra='') => `<label class="cb12m-field" for="cb12m-${key}"><span>${esc(label)}</span>${kind==='textarea'?`<textarea id="cb12m-${key}" rows="3" maxlength="6000" ${extra}>${esc(value)}</textarea>`:`<input id="cb12m-${key}" type="${kind}" value="${esc(value)}" ${extra}>`}</label>`;
+  const select = (key,label,html) => `<label class="cb12m-field" for="cb12m-${key}"><span>${esc(label)}</span><select id="cb12m-${key}">${html}</select></label>`;
+  function error(message,key) { const root=document.getElementById('cb12m-form');if(root&&typeof UX11.errors==='function'){UX11.errors(root,[{selector:key?'#cb12m-'+key:'#cb12m-error',message}]);}else toast(message);return false; }
+  function start(mode,t,title,body,buttons,description) {
+    M.context={mode,id:t?.id||null,revision:t?JSON.stringify(t):null};
+    modal(esc(title),esc(description||'Изменения сохраняются в этом браузере. Выбранные сотрудники обозначают ответственность; личность посетителя не проверяется.'),`<form id="cb12m-form" class="cb12m-form"><div id="cb12m-error" tabindex="-1"></div>${body}</form>`,buttons);
+    document.querySelector('#modal-layer .modal')?.classList.add('cb12m-modal');
+  }
+  function currentTask() {
+    const ctx=M.context,t=ctx&&byId(ctx.id);
+    if(!t){error('Задача больше недоступна. Закройте форму и обновите список.');return null;}
+    if(JSON.stringify(t)!==ctx.revision){error('Задача уже изменилась. Закройте форму и откройте её заново.');return null;}
+    return t;
+  }
+  function saveTransition(t,fn,message) {
+    const taskId=t.id,expected=JSON.stringify(t);
+    const ok=UX11.commit(()=>{const live=byId(taskId);if(!live||JSON.stringify(live)!==expected)throw Error('Задача изменилась. Откройте её заново.');fn(live);live.version=(Number(live.version)||0)+1;live.updatedAt=now();},message);
+    if(!ok){error('Не удалось сохранить. Черновик оставлен открытым; проверьте хранилище или конфликт вкладок.');return false;}
+    closeModal();M.context=null;render();return true;
+  }
+  function event(t,kind,personId,note,extra={}) { t.events=safeArray(t.events);t.events.push(Object.assign({id:id('market_event'),kind,at:now(),recordedFor:personId||null,identityVerified:false,note:text(note)},extra));t.events=t.events.slice(-200); }
+  M.age = function(t,clock=Date.now()) {
+    if(t.status!=='open'||t.assigneeId)return {active:false,days:null,label:'',invalid:false};
+    const since=parse(t.openSince),created=parse(t.createdAt),returned=parse(t.returnedAt);
+    const invalid=(t.openSince&&since===null)||(t.createdAt&&created===null)||(t.returnedAt&&returned===null)||(since!==null&&since>clock)||(created!==null&&created>clock)||(since!==null&&created!==null&&since<created)||(returned!==null&&since!==null&&returned>since);
+    if(invalid)return {active:true,days:null,label:'Проверьте даты ожидания',invalid:true};
+    if(since===null)return {active:true,days:null,label:'Срок без исполнителя неизвестен',invalid:false};
+    const days=Math.floor((clock-since)/DAY),word=days%10===1&&days%100!==11?'день':days%10>=2&&days%10<=4&&(days%100<12||days%100>14)?'дня':'дней';
+    return {active:true,days,label:days?`Без исполнителя ${days} ${word}`:'Без исполнителя менее дня',invalid:false};
+  };
+  M.normalize = function(d) {
+    if(d.marketTasks===undefined)d.marketTasks=[];
+    if(!Array.isArray(d.marketTasks))throw Error('Биржа задач: ожидается массив marketTasks.');
+    for(const t of d.marketTasks){if(!t||typeof t!=='object'||Array.isArray(t))throw Error('Биржа задач: некорректная запись.');if(t.events===undefined)t.events=[];if(t.returnHistory===undefined)t.returnHistory=[];if(t.version===undefined)t.version=1;}
+    return d;
+  };
+  M.validate = function(d) {
+    if(d.marketTasks===undefined)return true;
+    if(!Array.isArray(d.marketTasks)||d.marketTasks.length>10000)throw Error('Биржа задач: неверный массив или больше 10 000 записей.');
+    const people=new Set(d.people.map(p=>p.id)),streams=new Set(d.current.streams.map(s=>s.id)),ids=new Set();
+    for(const t of d.marketTasks){
+      if(!t||typeof t!=='object'||Array.isArray(t)||typeof t.id!=='string'||!t.id||ids.has(t.id))throw Error('Биржа задач: отсутствует или повторяется ID.');ids.add(t.id);
+      if(!Object.hasOwn(STATUSES,t.status)||!Object.hasOwn(PRIORITIES,t.priority))throw Error('Биржа задач: неизвестный статус или приоритет.');
+      for(const k of ['code','title','context','what','how','result'])if(typeof t[k]!=='string'||t[k].length>(k==='title'?240:6000))throw Error('Биржа задач: неверное поле '+k+'.');
+      if(!t.title.trim()||!t.what.trim()||!t.result.trim())throw Error('Биржа задач: нужны название, что сделать и ожидаемый результат.');
+      for(const k of ['requesterId','acceptingOwnerId'])if(!people.has(t[k]))throw Error('Биржа задач: постановщик или принимающий отсутствует в справочнике.');
+      if(t.createdById!=null&&!people.has(t.createdById))throw Error('Биржа задач: автор отсутствует в справочнике.');
+      if(t.assigneeId!=null&&!people.has(t.assigneeId))throw Error('Биржа задач: исполнитель отсутствует в справочнике.');
+      if(t.streamId!=null&&!streams.has(t.streamId))throw Error('Биржа задач: стрим отсутствует в структуре.');
+      if(t.status==='open'&&t.assigneeId||t.status!=='open'&&!t.assigneeId)throw Error('Биржа задач: статус не согласован с исполнителем.');
+      if(t.status!=='open'&&t.openSince)throw Error('Биржа задач: назначенная задача не может продолжать ожидание.');
+      for(const k of ['createdAt','updatedAt','openSince','assignedAt','returnedAt','completedAt'])if(t[k]!=null&&t[k]!==''&&parse(t[k])===null)throw Error('Биржа задач: неверная дата '+k+'.');
+      if(t.dueDate!==undefined&&(typeof t.dueDate!=='string'||!c9ValidDate(t.dueDate)))throw Error('Биржа задач: неверный срок.');
+      if(t.estimateHours!=null&&(!Number.isFinite(t.estimateHours)||t.estimateHours<=0||t.estimateHours>10000))throw Error('Биржа задач: неверная оценка трудоёмкости.');
+      for(const k of ['events','returnHistory'])if(t[k]!==undefined&&(!Array.isArray(t[k])||t[k].some(x=>!x||typeof x!=='object'||Array.isArray(x))))throw Error('Биржа задач: неверная история.');
+      if(t.version!==undefined&&(!Number.isInteger(t.version)||t.version<1))throw Error('Биржа задач: неверная версия записи.');
+      if(t.submission!=null&&(typeof t.submission!=='object'||Array.isArray(t.submission)||typeof t.submission.evidence!=='string'||!t.submission.evidence.trim()||parse(t.submission.submittedAt)===null||t.submission.submittedFor!==t.assigneeId))throw Error('Биржа задач: неверная запись приёмки.');
+      if(t.pendingReturn!=null){const p=t.pendingReturn;if(typeof p!=='object'||Array.isArray(p)||typeof p.reason!=='string'||!p.reason.trim()||typeof p.remainingWork!=='string'||!p.remainingWork.trim()||parse(p.requestedAt)===null||p.requestedFor!==t.assigneeId||t.status!=='in_progress')throw Error('Биржа задач: неверный запрос возврата.');}
+    }
+    return true;
+  };
+  // Publishing a valid future structure must also preserve the new marketplace references.
+  const publishIssuesBefore = publishIssues5;
+  publishIssues5 = function() {
+    const issues=publishIssuesBefore(),futureStreams=new Set((data.future.streams||[]).map(s=>s.id)),missing=new Map();
+    for(const t of data.marketTasks||[])if(t.streamId&&!futureStreams.has(t.streamId)){if(!missing.has(t.streamId))missing.set(t.streamId,[]);missing.get(t.streamId).push(t);}
+    for(const [sid,tasks] of missing){const codes=tasks.slice(0,3).map(t=>t.code||t.title).join(', ');issues.push(`Биржа задач: стрим «${streamName(sid)}» отсутствует в будущем плане. Задачи: ${codes}${tasks.length>3?' и ещё '+(tasks.length-3):''}. Сначала согласуйте структуру и привязки задач.`);}
+    return issues;
+  };
+  M.filtered = function(clock=Date.now()) {
+    const q=M.state.query.toLocaleLowerCase('ru-RU');
+    return (data.marketTasks||[]).filter(t=>(M.state.tab==='all'||t.status===M.state.tab)&&(M.state.streamId==='all'||(t.streamId||'cluster')===M.state.streamId)&&(M.state.personId==='all'||t.status==='open'||[t.assigneeId,t.acceptingOwnerId,t.requesterId].includes(M.state.personId))&&(!q||[t.code,t.title,t.context,t.what,t.how,t.result,name(t.assigneeId)].join(' ').toLocaleLowerCase('ru-RU').includes(q))).sort((a,b)=>{
+      if(M.state.sort==='newest')return (parse(b.createdAt)||-Infinity)-(parse(a.createdAt)||-Infinity)||text(a.id).localeCompare(text(b.id));
+      const x=M.age(a,clock),y=M.age(b,clock),ax=x.active&&x.days!==null?x.days:-1,by=y.active&&y.days!==null?y.days:-1;
+      return by-ax||(Number(y.active)-Number(x.active))||(parse(a.openSince)||Infinity)-(parse(b.openSince)||Infinity)||text(a.id).localeCompare(text(b.id));
+    });
+  };
+  function ageHTML(t) {const a=M.age(t);return `<div class="cb12m-age"><div title="${esc(dateFull(t.createdAt))}">${ico('history',15)} <span>${parse(t.createdAt)===null?'Дата создания не указана':'Создана '+esc(date(t.createdAt))}</span></div>${a.active?`<strong class="${a.invalid?'invalid':a.days>=7?'waiting':''}">${esc(a.label)}</strong>`:t.assignedAt?`<span>Назначена ${esc(date(t.assignedAt))}</span>`:''}${t.returnedAt?`<small>Возвращена ${esc(date(t.returnedAt))}${t.status==='open'?' · снова доступна':''}</small>`:''}</div>`;}
+  function card(t) {return `<article class="cb12m-card"><div class="cb12m-card-top"><span>${esc(t.code)} · ${esc(streamName(t.streamId))}</span><span class="cb12m-status ${esc(t.status)}">${esc(STATUSES[t.status]||'Неизвестно')}</span></div><h3><button data-cb12="market-detail" data-id="${esc(t.id)}">${esc(t.title)}</button></h3>${ageHTML(t)}<p class="cb12m-result">${esc(t.result)}</p><dl class="cb12m-facts"><div><dt>Срок реализации</dt><dd>${esc(due(t.dueDate))}</dd></div><div><dt>Оценка участия</dt><dd>${t.estimateHours?esc(t.estimateHours)+' ч':'Не указана'}</dd></div><div><dt>Принимает результат</dt><dd>${esc(name(t.acceptingOwnerId))}</dd></div>${t.assigneeId?`<div><dt>Исполнитель</dt><dd>${esc(name(t.assigneeId))}</dd></div>`:''}</dl>${t.pendingReturn?'<p class="cb12m-pending">Запрошен возврат · ответственность сохраняется до согласования</p>':''}<div class="cb12m-card-foot">${btn('Условия и результат','detail',t.id)}${t.status==='open'?btn('Взять задачу','claim',t.id,'primary'):''}<span class="cb12m-priority ${t.priority==='P1'?'high':''}">${esc(PRIORITIES[t.priority]||t.priority)}</span></div></article>`;}
+  function filtersHTML() {
+    const active=[];
+    if(M.state.streamId!=='all')active.push('Стрим: '+streamName(M.state.streamId==='cluster'?null:M.state.streamId));
+    if(M.state.personId!=='all')active.push('Сотрудник: '+name(M.state.personId));
+    if(M.state.sort==='newest')active.push('Сначала новые');
+    const compact=typeof window!=='undefined'&&typeof window.matchMedia==='function'&&window.matchMedia('(max-width:680px)').matches;
+    const open=!compact||!!document.getElementById('cb12m-filter-details')?.open;
+    return `<div class="cb12m-filters"><label for="cb12m-search">Поиск<input id="cb12m-search" type="search" value="${esc(M.state.query)}" placeholder="Задача, результат или исполнитель" maxlength="200"></label><details id="cb12m-filter-details" class="cb12m-filter-details" ${open?'open':''}><summary>Фильтры и порядок${active.length?` <span>${active.length}</span>`:''}</summary><div class="cb12m-filter-fields"><label for="cb12m-filter-stream">Стрим<select id="cb12m-filter-stream"><option value="all">Все стримы</option><option value="cluster" ${M.state.streamId==='cluster'?'selected':''}>Кластер</option>${opts(data.current.streams,M.state.streamId)}</select></label><label for="cb12m-filter-person">Сотрудник в назначенных задачах<select id="cb12m-filter-person"><option value="all">Все сотрудники</option>${opts(data.people,M.state.personId)}</select></label><label for="cb12m-filter-sort">Порядок<select id="cb12m-filter-sort"><option value="waiting" ${M.state.sort==='waiting'?'selected':''}>Сначала долго без исполнителя</option><option value="newest" ${M.state.sort==='newest'?'selected':''}>Сначала новые</option></select></label></div></details><div class="cb12m-filter-status"><div class="cb12m-active-filters" aria-label="Активные фильтры">${active.length?active.map(label=>`<span>${esc(label)}</span>`).join(''):'<small>Все стримы · все сотрудники</small>'}</div>${btn('Сбросить фильтры','reset','','small')}</div></div>`;
+  }
+  M.render = function() {
+    M.normalize(data);
+    M.state.query=text(M.state.query).slice(0,200);
+    if(!Object.hasOwn(STATUSES,M.state.tab)&&M.state.tab!=='all')M.state.tab='open';
+    if(!['waiting','newest'].includes(M.state.sort))M.state.sort='waiting';
+    if(!['all','cluster',...data.current.streams.map(s=>s.id)].includes(M.state.streamId))M.state.streamId='all';
+    if(M.state.personId!=='all'&&!data.people.some(p=>p.id===M.state.personId))M.state.personId='all';
+    const tasks=M.filtered(),scope=(data.marketTasks||[]).filter(t=>M.state.streamId==='all'||(t.streamId||'cluster')===M.state.streamId),open=scope.filter(t=>t.status==='open'&&!t.assigneeId),old=open.filter(t=>M.age(t).days>=7);
+    return `<section class="cb12m-workspace"><header class="cb12m-head"><div><h1>Биржа задач</h1><p>Понятная постановка, явная ответственность и приёмка результата.</p></div>${btn('Создать задачу','new','','primary')}</header><nav class="cb12m-tabs" aria-label="Состояние задач">${[['open','Можно взять'],['in_progress','В работе'],['review','На приёмке'],['done','Завершённые'],['all','Все задачи']].map(([key,label])=>`<button data-cb12="market-tab" data-id="${key}" class="${M.state.tab===key?'active':''}" aria-pressed="${M.state.tab===key}">${label} <span>${key==='all'?scope.length:scope.filter(t=>t.status===key).length}</span></button>`).join('')}</nav>${filtersHTML()}<div class="cb12m-summary"><span>${open.length} без исполнителя${old.length?` · <strong>${old.length} ожидают неделю и больше</strong>`:''}</span><span>Показано ${tasks.length}</span></div>${M.state.personId!=='all'?'<p class="cb12m-hint">Открытые задачи доступны всем в выбранном стриме. Фильтр сотрудника применяется к задачам с назначенным исполнителем.</p>':''}<div id="cb12m-results">${tasks.length?`<div class="cb12m-grid">${tasks.map(card).join('')}</div>`:`<div class="cb12m-empty"><h2>${data.marketTasks.length?'В этом срезе задач нет':'Биржа готова к первой задаче'}</h2><p>${data.marketTasks.length?'Измените состояние или фильтры.':'Опишите контекст, что сделать, подход и ожидаемый результат. Укажите постановщика и того, кто примет результат.'}</p>${btn(data.marketTasks.length?'Сбросить фильтры':'Создать задачу',data.marketTasks.length?'reset':'new','','primary')}</div>`}</div><p class="cb12m-hint">Дата создания сохраняется при возврате. Срок «Без исполнителя» считается с публикации или последнего согласованного возврата и прекращается при назначении.</p></section>`;
+  };
+  M.detail = function(taskId) {
+    const t=byId(taskId);if(!t)return toast('Задача недоступна.');
+    const events=safeArray(t.events).slice(-12).reverse();
+    const content=`<div class="cb12m-detail-head"><span class="cb12m-status ${esc(t.status)}">${esc(STATUSES[t.status])}</span><span>${esc(t.code)} · ${esc(PRIORITIES[t.priority])}</span></div>${ageHTML(t)}<dl class="cb12m-facts"><div><dt>Постановщик</dt><dd>${esc(name(t.requesterId))}</dd></div><div><dt>Принимает результат</dt><dd>${esc(name(t.acceptingOwnerId))}</dd></div><div><dt>Исполнитель</dt><dd>${t.assigneeId?esc(name(t.assigneeId)):'Не назначен'}</dd></div><div><dt>Срок</dt><dd>${esc(due(t.dueDate))}</dd></div></dl>${[['Контекст и проблема',t.context],['Что сделать',t.what],['Как сделать',t.how],['Ожидаемый результат',t.result]].map(([label,value])=>`<section class="cb12m-prose"><h3>${label}</h3><p>${esc(value||'Не указано')}</p></section>`).join('')}${t.submission?`<section class="cb12m-prose"><h3>Передано на приёмку</h3><p>${esc(t.submission.evidence)}</p><small>${esc(dateFull(t.submission.submittedAt))}</small></section>`:''}${t.status==='in_progress'&&t.reworkNote?`<section class="cb12m-return-note"><h3>Требуется доработка</h3><p>${esc(t.reworkNote)}</p></section>`:''}${t.pendingReturn?`<section class="cb12m-return-note"><h3>Запрос возврата на биржу</h3><p><b>Причина:</b> ${esc(t.pendingReturn.reason)}</p><p><b>Осталось:</b> ${esc(t.pendingReturn.remainingWork)}</p><p>До согласования исполнителем остаётся ${esc(name(t.assigneeId))}.</p>${btn('Согласовать возврат','approve-return',t.id)} ${btn('Отклонить возврат','reject-return',t.id)}</section>`:''}${t.remainingWork?`<section class="cb12m-prose"><h3>Остаток работы после возврата</h3><p>${esc(t.remainingWork)}</p></section>`:''}${safeArray(t.returnHistory).length?`<details class="cb12m-history"><summary>Возвраты на биржу · ${t.returnHistory.length}</summary>${t.returnHistory.slice().reverse().map(x=>`<div><b>${esc(dateFull(x.at))}</b><p>${esc(name(x.previousAssigneeId))} · ${esc(x.reason)}</p><small>Осталось: ${esc(x.remainingWork)}</small></div>`).join('')}</details>`:''}<details class="cb12m-history"><summary>История · ${safeArray(t.events).length}</summary>${events.length?events.map(x=>`<div><b>${esc(dateFull(x.at))}</b><p>${esc(x.note)}</p><small>Участник: ${esc(name(x.recordedFor))} · личность не проверялась</small></div>`).join(''):'<p>История ещё не записана.</p>'}</details>`;
+    const actions=t.status==='open'?btn('Взять задачу','claim',t.id,'primary')+btn('Редактировать','edit',t.id):t.status==='in_progress'?btn('Передать на приёмку','submit',t.id,'primary')+(!t.pendingReturn?btn('Вернуть на биржу','return',t.id):'')+btn('Редактировать','edit',t.id):t.status==='review'?btn('Принять результат','accept',t.id,'primary')+btn('Вернуть на доработку','rework',t.id):'';
+    start('detail',t,t.title,content,actions,'Постановка, исполнение и приёмка. Изменения ответственности записываются в историю.');
+    const cancel=document.querySelector('#modal-host [data-modal-action="cancel"]');if(cancel)cancel.textContent='Закрыть';
+  };
+  function editor(taskId) {
+    const t=taskId?byId(taskId):null;if(taskId&&!t)return toast('Задача недоступна.');if(t?.status==='done')return toast('Завершённая задача доступна для просмотра.');
+    if(!data.people.length)return toast('Сначала добавьте постановщика и принимающего в справочник сотрудников.');
+    const x=t||{title:'',context:'',what:'',how:'',result:'',requesterId:'',acceptingOwnerId:'',streamId:'',priority:'P2',dueDate:'',estimateHours:''};
+    start('edit',t,t?'Редактирование задачи':'Новая задача на бирже',field('title','Название задачи *',x.title,'text','maxlength="240" required')+`<div class="cb12m-pair">${select('requester','Постановщик *',opts(data.people,x.requesterId,'Выберите сотрудника'))}${select('owner','Принимает результат *',opts(data.people,x.acceptingOwnerId,'Выберите сотрудника'))}</div><div class="cb12m-pair">${select('stream','Стрим',opts(data.current.streams,x.streamId,'Кластер'))}${select('priority','Приоритет',Object.entries(PRIORITIES).map(([v,n])=>`<option value="${v}" ${v===x.priority?'selected':''}>${esc(n)}</option>`).join(''))}</div>`+field('context','Контекст и проблема',x.context,'textarea')+field('what','Что сделать *',x.what,'textarea','required')+field('how','Как сделать / ограничения',x.how,'textarea')+field('result','Какой результат должен быть достигнут *',x.result,'textarea','required')+`<div class="cb12m-pair">${field('due','Срок реализации',x.dueDate,'date')}${field('estimate','Оценка участия, часов',x.estimateHours||'','number','min="0.5" max="10000" step="0.5"')}</div>`+(t?field('reason','Причина изменения ответственного, стрима или срока', '', 'textarea'):'')+`<p class="cb12m-hint">${t?'Дата создания и история ожидания сохраняются.':'Публикация сразу делает задачу доступной для выбора исполнителя.'} Оценка часов не резервирует FTE и не изменяет структуру команд.</p>`,btn(t?'Сохранить изменения':'Опубликовать задачу','save',t?.id||'','primary'));
+  }
+  function saveEditor() {
+    const ctx=M.context;if(!ctx||ctx.mode!=='edit')return false;const t=ctx.id?currentTask():null;if(ctx.id&&!t)return false;
+    const x={title:val('title'),requesterId:val('requester'),acceptingOwnerId:val('owner'),streamId:val('stream')||null,priority:val('priority'),context:val('context'),what:val('what'),how:val('how'),result:val('result'),dueDate:val('due'),estimateHours:val('estimate')===''?null:Number(val('estimate'))};
+    if(!x.title||x.title.length>240)return error('Укажите название до 240 символов.','title');
+    if(!data.people.some(p=>p.id===x.requesterId))return error('Выберите постановщика.','requester');
+    if(!data.people.some(p=>p.id===x.acceptingOwnerId))return error('Выберите принимающего результат.','owner');
+    if(x.streamId&&!data.current.streams.some(s=>s.id===x.streamId))return error('Выберите существующий стрим.','stream');
+    if(!Object.hasOwn(PRIORITIES,x.priority))return error('Выберите приоритет.','priority');
+    if(!x.what)return error('Опишите, что необходимо сделать.','what');if(!x.result)return error('Укажите проверяемый результат.','result');
+    if(!c9ValidDate(x.dueDate))return error('Укажите корректный срок или оставьте поле пустым.','due');
+    if(x.estimateHours!==null&&(!Number.isFinite(x.estimateHours)||x.estimateHours<=0||x.estimateHours>10000))return error('Оценка — положительное число до 10 000 часов.','estimate');
+    for(const k of ['context','what','how','result'])if(x[k].length>6000)return error('Сократите текст до 6000 символов.',k);
+    const reason=val('reason');if(t&&['acceptingOwnerId','streamId','dueDate'].some(k=>x[k]!==t[k])&&!reason)return error('Поясните изменение ответственного, стрима или срока.','reason');
+    if(t)return saveTransition(t,live=>{const before={};for(const k of Object.keys(x))before[k]=live[k];Object.assign(live,x);event(live,'edited',x.requesterId,reason||'Постановка задачи обновлена',{before,after:clone(x)});},'Задача сохранена.');
+    const at=now(),n=(data.marketTasks||[]).reduce((m,a)=>Math.max(m,Number(text(a.code).replace(/\D/g,''))||0),0)+1,newTask=Object.assign({id:id('market'),code:'БЗ-'+String(n).padStart(3,'0'),status:'open',assigneeId:null,createdById:x.requesterId,createdAt:at,updatedAt:at,openSince:at,assignedAt:null,returnedAt:null,completedAt:null,returnHistory:[],events:[],pendingReturn:null,submission:null,version:1},x);
+    event(newTask,'published',x.requesterId,'Задача опубликована на бирже.');
+    if(!UX11.commit(()=>{M.normalize(data);data.marketTasks.push(newTask);},'Задача опубликована.'))return error('Не удалось записать задачу. Введённые данные оставлены в форме.');
+    M.state.tab='open';M.state.query='';if(M.state.streamId!=='all'&&M.state.streamId!==(x.streamId||'cluster'))M.state.streamId='all';closeModal();M.context=null;persist();render();return true;
+  }
+  function operation(taskId,mode) {
+    const t=byId(taskId);if(!t)return toast('Задача недоступна.');
+    const acceptor=`<p class="cb12m-hint">Принимает решение: <b>${esc(name(t.acceptingOwnerId))}</b>. В портале без входа подтверждение фиксируется со слов участника.</p>`;
+    if(mode==='claim') {
+      if(t.status!=='open'||t.assigneeId)return toast('Задача уже назначена.');
+      start(mode,t,'Принять ответственность',`<h3>${esc(t.title)}</h3>${select('assignee','Исполнитель *',opts(data.people,'','Выберите сотрудника'))}${field('note','Первый шаг / договорённость','','textarea')}<label class="cb12m-check"><input type="checkbox" id="cb12m-confirm">Выбранный сотрудник согласовал участие и принимает ответственность</label><p class="cb12m-hint">Назначение не меняет FTE, команду или цели сотрудника.</p>`,btn('Назначить исполнителя','claim-save',taskId,'primary'));return;
+    }
+    if(mode==='return') {
+      if(t.status!=='in_progress'||t.pendingReturn)return toast('Возврат сейчас недоступен.');
+      start(mode,t,'Запрос возврата на биржу',`<p>Исполнитель: <b>${esc(name(t.assigneeId))}</b></p>${field('reason','Почему задача возвращается *','','textarea','required')}${field('remaining','Что осталось сделать *','','textarea','required')}<p class="cb12m-hint">Исполнитель сохранится до подтверждения возврата принимающим результат.</p>`,btn('Отправить на согласование','return-save',taskId,'primary'));return;
+    }
+    if(mode==='approve-return'||mode==='reject-return') {
+      if(!t.pendingReturn)return toast('Нет ожидающего запроса возврата.');
+      start(mode,t,mode==='approve-return'?'Согласовать возврат':'Отклонить возврат',`${acceptor}<div class="cb12m-prose"><b>Причина</b><p>${esc(t.pendingReturn.reason)}</p><b>Остаток работы</b><p>${esc(t.pendingReturn.remainingWork)}</p></div>${field('decision','Комментарий к решению'+(mode==='reject-return'?' *':''),'','textarea')}<label class="cb12m-check"><input type="checkbox" id="cb12m-confirm">${esc(name(t.acceptingOwnerId))} подтвердил${mode==='approve-return'?' возврат задачи':' продолжение работы'}</label>`,btn(mode==='approve-return'?'Вернуть на биржу':'Продолжить работу',mode+'-save',taskId,'primary'));return;
+    }
+    if(mode==='submit') {
+      if(t.status!=='in_progress'||t.pendingReturn)return toast(t.pendingReturn?'Сначала завершите согласование возврата.':'Задача не находится в работе.');
+      start(mode,t,'Передать результат на приёмку',`<p>Исполнитель: <b>${esc(name(t.assigneeId))}</b></p><div class="cb12m-prose"><b>Ожидалось</b><p>${esc(t.result)}</p></div>${field('evidence','Что сделано и где проверить результат *','','textarea','required')}`,btn('Передать на приёмку','submit-save',taskId,'primary'));return;
+    }
+    if(mode==='accept'||mode==='rework') {
+      if(t.status!=='review')return toast('Задача не находится на приёмке.');
+      start(mode,t,mode==='accept'?'Принять результат':'Вернуть на доработку',`${acceptor}<div class="cb12m-prose"><b>Результат исполнителя</b><p>${esc(t.submission?.evidence||'Не описан')}</p></div>${field('decision',mode==='accept'?'Комментарий к приёмке':'Что необходимо доработать *','','textarea')}${mode==='accept'?`<label class="cb12m-check"><input type="checkbox" id="cb12m-confirm">${esc(name(t.acceptingOwnerId))} подтвердил достижение результата</label>`:''}`,btn(mode==='accept'?'Завершить задачу':'Вернуть исполнителю',mode+'-save',taskId,'primary'));return;
+    }
+  }
+  M.transition = function(t,kind,payload={},at=now()) {
+    if(kind==='claim') {
+      if(t.status!=='open'||t.assigneeId)throw Error('Задача уже назначена.');
+      if(!payload.personId||!data.people.some(p=>p.id===payload.personId)||!payload.confirmed)throw Error('Нужны исполнитель из справочника и подтверждение ответственности.');
+      t.assigneeId=payload.personId;t.status='in_progress';t.assignedAt=at;t.openSince=null;t.pendingReturn=null;t.submission=null;t.reworkNote=null;
+      event(t,'assigned',payload.personId,'Исполнитель назначен: '+name(payload.personId)+(payload.note?' · '+payload.note:''));
+    } else if(kind==='request-return') {
+      if(t.status!=='in_progress'||!t.assigneeId||t.pendingReturn)throw Error('Возврат сейчас недоступен.');
+      if(!text(payload.reason).trim()||!text(payload.remainingWork).trim())throw Error('Нужны причина возврата и остаток работы.');
+      t.pendingReturn={requestedAt:at,requestedFor:t.assigneeId,reason:payload.reason,remainingWork:payload.remainingWork};event(t,'return_requested',t.assigneeId,'Запрошен возврат: '+payload.reason);
+    } else if(kind==='approve-return') {
+      if(!t.pendingReturn||t.status!=='in_progress'||!t.assigneeId||!payload.confirmed)throw Error('Нужны действующий запрос и подтверждение возврата.');
+      const p=t.pendingReturn,previous=t.assigneeId;
+      t.returnHistory=safeArray(t.returnHistory);t.returnHistory.push({at,previousAssigneeId:previous,acceptedById:t.acceptingOwnerId,identityVerified:false,reason:p.reason,remainingWork:p.remainingWork,decision:text(payload.note)});
+      t.remainingWork=p.remainingWork;t.returnedAt=at;t.openSince=at;t.assigneeId=null;t.status='open';t.pendingReturn=null;t.submission=null;
+      event(t,'returned',t.acceptingOwnerId,'Возврат согласован: '+p.reason,{previousAssigneeId:previous,remainingWork:p.remainingWork});
+    } else if(kind==='reject-return') {
+      if(!t.pendingReturn||t.status!=='in_progress'||!t.assigneeId||!payload.confirmed||!text(payload.note).trim())throw Error('Нужны запрос, подтверждение и причина решения.');
+      event(t,'return_rejected',t.acceptingOwnerId,'Возврат отклонён: '+payload.note);t.pendingReturn=null;
+    } else if(kind==='submit') {
+      if(t.status!=='in_progress'||t.pendingReturn||!text(payload.evidence).trim())throw Error('Опишите результат; запрос возврата должен быть закрыт.');
+      t.status='review';t.reworkNote=null;t.submission={submittedAt:at,evidence:payload.evidence,submittedFor:t.assigneeId};event(t,'submitted',t.assigneeId,'Результат передан на приёмку: '+payload.evidence);
+    } else if(kind==='accept') {
+      if(t.status!=='review'||!payload.confirmed)throw Error('Подтвердите приёмку результата.');
+      t.status='done';t.completedAt=at;event(t,'accepted',t.acceptingOwnerId,'Результат принят'+(payload.note?': '+payload.note:'.'));
+    } else if(kind==='rework') {
+      if(t.status!=='review'||!text(payload.note).trim())throw Error('Укажите, что необходимо доработать.');
+      t.status='in_progress';event(t,'rework',t.acceptingOwnerId,'Возвращено на доработку: '+payload.note);t.reworkNote=payload.note;
+    } else throw Error('Неизвестное действие с задачей.');
+    return t;
+  };
+  function operationSave(action) {
+    const t=currentTask();if(!t)return false;const mode=M.context.mode;
+    if(action!==mode+'-save')return false;
+    let kind=mode,payload={};
+    if(mode==='claim'){payload={personId:val('assignee'),confirmed:checked('confirm'),note:val('note')};if(!data.people.some(p=>p.id===payload.personId))return error('Выберите исполнителя.','assignee');if(!payload.confirmed)return error('Подтвердите согласие сотрудника.','confirm');}
+    if(mode==='return'){kind='request-return';payload={reason:val('reason'),remainingWork:val('remaining')};if(!payload.reason)return error('Укажите причину возврата.','reason');if(!payload.remainingWork)return error('Опишите остаток работы.','remaining');}
+    if(['approve-return','reject-return','accept','rework'].includes(mode)){payload={note:val('decision'),confirmed:checked('confirm')};if(mode!=='rework'&&!payload.confirmed)return error('Подтвердите решение принимающего результат.','confirm');if(['reject-return','rework'].includes(mode)&&!payload.note)return error('Поясните решение.','decision');}
+    if(mode==='submit'){payload={evidence:val('evidence')};if(!payload.evidence)return error('Опишите результат и способ проверки.','evidence');}
+    for(const value of Object.values(payload))if(typeof value==='string'&&value.length>6000)return error('Сократите текст до 6000 символов.');
+    const messages={claim:'Исполнитель назначен.',return:'Запрос возврата сохранён. Ответственность пока остаётся у исполнителя.','approve-return':'Задача возвращена на биржу. Ожидание начинается заново.','reject-return':'Возврат отклонён. Исполнитель сохранён.',submit:'Результат передан на приёмку.',accept:'Результат принят. Задача завершена.',rework:'Задача возвращена исполнителю на доработку.'};
+    return saveTransition(t,live=>M.transition(live,kind,payload),messages[mode]);
+  }
+  function persist(){if(typeof CB12.persistPreferences==='function')CB12.persistPreferences();}
+  M.action = function(action,taskId,el) {
+    if(!action.startsWith('market-'))return false;
+    const a=action.slice(7);
+    if(a==='new'){editor(null);return true;}if(a==='detail'){M.detail(taskId);return true;}if(a==='edit'){editor(taskId);return true;}if(a==='save'){saveEditor();return true;}
+    if(a==='tab'){if(Object.hasOwn(STATUSES,taskId)||taskId==='all')M.state.tab=taskId;persist();render();return true;}
+    if(a==='reset'){Object.assign(M.state,{tab:'all',query:'',sort:'waiting',streamId:'all',personId:'all'});persist();render();return true;}
+    if(['claim','return','approve-return','reject-return','submit','accept','rework'].includes(a)){operation(taskId,a);return true;}
+    if(a.endsWith('-save')){operationSave(a);return true;}
+    return true;
+  };
+  M.change = function(e) {
+    const target=e.target;
+    if(target.id==='cb12m-filter-stream'){M.state.streamId=['all','cluster',...data.current.streams.map(s=>s.id)].includes(target.value)?target.value:'all';}
+    else if(target.id==='cb12m-filter-person'){M.state.personId=data.people.some(p=>p.id===target.value)?target.value:'all';}
+    else if(target.id==='cb12m-filter-sort'){M.state.sort=target.value==='newest'?'newest':'waiting';}
+    else return false;
+    persist();render();return true;
+  };
+  M.input = function(e) {
+    if(e.target.id!=='cb12m-search')return false;
+    M.state.query=e.target.value.slice(0,200);persist();
+    const root=document.getElementById('cb12m-results'),tasks=M.filtered();
+    if(root)root.innerHTML=tasks.length?`<div class="cb12m-grid">${tasks.map(card).join('')}</div>`:'<div class="cb12m-empty"><h2>Задач не найдено</h2><p>Измените поиск или фильтры.</p></div>';
+    const shown=document.querySelector('.cb12m-summary > span:last-child');if(shown)shown.textContent='Показано '+tasks.length;return true;
+  };
+  M.dirty = () => !!document.getElementById('cb12m-form') && UX11.modalDirty();
+  M.time = {parse,date,dateFull};
+})();
+
+
+/* ClusterBoard v0.12: one saved goal, one owner, any number of executors.
+ * Uses the existing data model and UX11.commit rollback. No demo migration. */
+(function () {
+  'use strict';
+  const A = window.CB12.assignments = {};
+  let draft = null;
+  const uniq = values => [...new Set((values || []).filter(Boolean))];
+  const copy = value => value === undefined ? undefined : JSON.parse(JSON.stringify(value));
+  const stable = value => Array.isArray(value) ? value.map(stable) : value && typeof value === 'object' ? Object.fromEntries(Object.keys(value).sort().map(key => [key, stable(value[key])])) : value;
+  const signature = value => JSON.stringify(stable(value));
+  const knownPeople = () => { const seen = new Set(); return data.people.filter(p => p && p.id && !seen.has(p.id) && seen.add(p.id)); };
+  const findPerson = pid => data.people.find(p => p.id === pid);
+  const goal = gid => data.goals.find(g => g.id === gid);
+  const closed = g => ['done', 'cancelled', 'replaced', 'archived'].includes(g.status) || !!g.archived || !!g.replacedById || !!g.replacedBy;
+  const controlId = pid => 'c12a-person-'+Array.from(String(pid)).map(c=>c.codePointAt(0).toString(16)).join('_');
+  const expectedText = value => typeof value === 'string' ? value : value && typeof value === 'object' ? String(value.expected || value.description || '') : '';
+  function makeDraft(g) {
+    return { goalId:g.id, ownerId:g.ownerId || '', initialOwner:g.ownerId || '', selected:uniq(g.participants).filter(pid => pid !== g.ownerId), contributions:copy(g.contributions || {}), revision:signature(g), baseline:signature({ownerId:g.ownerId || '', selected:uniq(g.participants).filter(pid => pid !== g.ownerId).sort(), contributions:g.contributions || {}}), query:'', streamId:'all', teamId:'all', note:'', ownerConfirmed:false, emptyConfirmed:false, ownerSelectionWasParticipant:false, error:'' };
+  }
+  function getDraft() {
+    if (draft && goal(draft.goalId)) return draft;
+    const gs = typeof gFiltered === 'function' ? gFiltered() : data.goals;
+    const g = gs.find(g => !closed(g)) || gs[0];
+    draft = g ? makeDraft(g) : null;
+    return draft;
+  }
+  A.dirty = function () {
+    return !!draft && (signature({ownerId:draft.ownerId,selected:uniq(draft.selected).sort(),contributions:draft.contributions}) !== draft.baseline || !!draft.note.trim());
+  };
+  A.discard = function () { const g = draft && goal(draft.goalId); draft = g ? makeDraft(g) : null; };
+  A.peek = () => draft;
+  A.closed = closed;
+  function allowDiscard(message) {
+    if (!A.dirty() || UX11.bypass) return true;
+    if (!confirm(message || 'Назначения не сохранены. Отменить изменения и перейти?')) return false;
+    A.discard(); return true;
+  }
+  function roles(pid) { return uniq(Object.values(data.current.positions || {}).filter(p => p.personId === pid).map(p => p.role)).join(', '); }
+  function membership(pid) { return typeof gPersonMembership === 'function' ? gPersonMembership(pid) : ''; }
+  A.candidates = function (d = getDraft()) {
+    if (!d) return [];
+    const q = d.query.trim().toLocaleLowerCase('ru');
+    return knownPeople().filter(p => (!q || [p.name,roles(p.id),membership(p.id)].join(' ').toLocaleLowerCase('ru').includes(q)) && ((d.teamId === 'all' && d.streamId === 'all') || c8PersonInTeam(p.id,d.teamId,d.streamId)));
+  };
+  function changes(d,g) {
+    const before = new Set(uniq(g.participants)), after = new Set(uniq(d.selected).filter(pid => pid !== d.ownerId));
+    return {added:[...after].filter(pid=>!before.has(pid)),removed:[...before].filter(pid=>!after.has(pid)),ownerChanged:(g.ownerId || '')!==d.ownerId};
+  }
+  function setError(message) { if (draft) draft.error=message; refresh(); const el=$('#c12a-error');if(el){el.focus({preventScroll:true});el.scrollIntoView({block:'nearest'});}return false; }
+  A.validate = function (d) {
+    for (const g of d.goals || []) {
+      if (g.assignmentArchive !== undefined && (!Array.isArray(g.assignmentArchive) || g.assignmentArchive.some(x => !x || typeof x !== 'object' || typeof x.personId !== 'string'))) throw Error('Некорректная история снятых назначений цели.');
+      if (g.assignmentVersion !== undefined && (!Number.isInteger(g.assignmentVersion) || g.assignmentVersion < 0)) throw Error('Некорректная версия назначений цели.');
+    }
+    return d;
+  };
+  A.save = function () {
+    const d = getDraft(), g = d && goal(d.goalId);
+    if (!g) return setError('Цель недоступна. Выберите другую цель.');
+    if (closed(g)) return setError('Завершенную, отмененную или замененную цель можно только просматривать.');
+    if (signature(g) !== d.revision) return setError('Цель уже изменилась. Нажмите «Обновить данные» и повторите выбор.');
+    if (d.ownerId && !findPerson(d.ownerId)) return setError('Выберите ответственного из справочника сотрудников.');
+    if (!d.ownerId && g.status !== 'draft') return setError('У действующей цели должен быть один ответственный. Снять владельца можно только у черновика.');
+    const selected = uniq(d.selected).filter(pid => pid !== d.ownerId);
+    if (selected.some(pid => !findPerson(pid))) return setError('В составе есть сотрудник, которого больше нет в справочнике. Уберите его из выбранных.');
+    const delta = changes({...d,selected},g);
+    if ((delta.removed.length || delta.ownerChanged) && !d.note.trim()) return setError('Укажите причину снятия исполнителей или смены ответственного.');
+    if (d.note.trim().length > 2000) return setError('Комментарий не должен быть длиннее 2000 символов.');
+    if (delta.ownerChanged && d.ownerId && !d.ownerConfirmed) return setError('Подтвердите, что новый владелец принял ответственность за общий результат.');
+    if (!selected.length && !d.emptyConfirmed && (g.participants || []).length) return setError('Подтвердите сохранение цели без дополнительных исполнителей.');
+    if (!A.dirty()) { toast('Назначения не изменились.'); return true; }
+    const before = {ownerId:g.ownerId || null,participants:uniq(g.participants)}, after = {ownerId:d.ownerId || null,participants:selected}, at = new Date().toISOString();
+    const oldContributions = copy(g.contributions || {}), nextContributions = copy(d.contributions);
+    const ok = UX11.commit(() => {
+      data.goalUndo = data.goalUndo || []; data.goalUndo.push(copy(data.goals)); if(data.goalUndo.length>20)data.goalUndo.shift();
+      g.ownerId = after.ownerId; g.participants = selected; g.contributions = nextContributions;
+      g.assignmentArchive = Array.isArray(g.assignmentArchive) ? g.assignmentArchive : [];
+      for (const pid of delta.removed) g.assignmentArchive.push({personId:pid,role:'executor',at,reason:d.note.trim(),contribution:copy(oldContributions[pid]) || '',identityVerified:false});
+      // Preserve the effective freshness of the last result update.
+      if (!g.progressUpdatedAt && g.updatedAt) g.progressUpdatedAt=g.updatedAt;
+      g.updatedAt=at; g.assignmentVersion=(g.assignmentVersion || 0)+1;
+      data.goalEvents=data.goalEvents || [];
+      const details=[delta.ownerChanged?'Ответственный: '+(after.ownerId?labelPerson(after.ownerId):'не назначен'):'',delta.added.length?'Добавлены исполнители: '+delta.added.map(labelPerson).join(', '):'',delta.removed.length?'Сняты исполнители: '+delta.removed.map(labelPerson).join(', '):'',d.note.trim()].filter(Boolean);
+      data.goalEvents.unshift({id:id('evt'),goalId:g.id,at,actor:'Участник портала',identityVerified:false,recordedFor:after.ownerId,type:'goal_assignments',text:details.join(' · ') || 'Ожидаемый вклад исполнителей обновлён',before,after,added:delta.added,removed:delta.removed,ownerConfirmed:!!d.ownerConfirmed,from:g.progress,to:g.progress});
+      data.goalEvents=data.goalEvents.slice(0,200);
+    },'Назначения сохранены в этом браузере.');
+    if (!ok) return setError('Не удалось сохранить назначения. Данные не применены, выбор сохранен в форме. Проверьте хранилище или конфликт вкладок.');
+    const updated=goal(d.goalId), filters={query:d.query,streamId:d.streamId,teamId:d.teamId};
+    draft=Object.assign(makeDraft(updated),filters);render();return true;
+  };
+  function option(value,label,current) {return `<option value="${esc(value)}" ${current===value?'selected':''}>${esc(label)}</option>`;}
+  function personRow(p,d,readonly) {
+    const owner=p.id===d.ownerId,selected=d.selected.includes(p.id);
+    return `<label class="c12a-person ${selected?'is-selected':''}"><input id="${controlId(p.id)}" type="checkbox" data-cb12-person="${esc(p.id)}" aria-label="Назначить ${esc(p.name)}" ${selected?'checked':''} ${readonly||owner?'disabled':''}>${avatar(p.id,'sm')}<span><b>${esc(p.name)}</b><small>${esc(roles(p.id)||membership(p.id)||'Сотрудник кластера')}</small>${roles(p.id)?`<small>${esc(membership(p.id))}</small>`:''}</span>${owner?'<em>Владелец</em>':''}</label>`;
+  }
+  function selectedRow(pid,d,readonly) {
+    const p=findPerson(pid),name=p?p.name:'Сотрудник отсутствует в справочнике';
+    return `<div class="c12a-selected-person"><div class="c12a-selected-top">${p?avatar(pid,'sm'):ico('warning',18)}<span><b>${esc(name)}</b><small>${esc(p?membership(pid):pid)}</small></span>${!readonly?`<button type="button" class="c12a-remove" data-cb12="assign-remove" data-id="${esc(pid)}" aria-label="Убрать ${esc(name)} из исполнителей">${ico('close',16)}</button>`:''}</div><details class="c12a-contribution"><summary>${expectedText(d.contributions[pid])?'Ожидаемый вклад указан':'Добавить ожидаемый вклад'}</summary><label>Ожидаемый вклад · необязательно<input data-cb12-contribution="${esc(pid)}" aria-label="Ожидаемый вклад: ${esc(name)}" maxlength="400" value="${esc(expectedText(d.contributions[pid]))}" ${readonly?'readonly':''} placeholder="Какой результат поручен сотруднику"></label></details></div>`;
+  }
+  A.render = function () {
+    const d=getDraft(),g=d&&goal(d.goalId),visible=typeof gFiltered==='function'?gFiltered():data.goals;
+    if(!g)return `<section id="cb12-assignment" class="c12a"><div class="c12a-empty"><h2>Нет целей в выбранном срезе</h2><p>Измените квартал или фильтры сверху, либо создайте новую цель.</p><button class="btn primary" data-cb="new-goal">${ico('plus',16)} Добавить цель</button></div></section>`;
+    const outside=!visible.some(x=>x.id===g.id),options=outside?[g,...visible]:visible,readonly=closed(g),delta=changes(d,g),candidates=A.candidates(d),count=uniq(d.selected).length,teams=data.current.teams.filter(t=>d.streamId==='all'||t.streamId===d.streamId),dirty=A.dirty();
+    return `<section id="cb12-assignment" class="c12a" aria-label="Назначение цели сотрудникам"><header class="c12a-heading"><p>Одна цель, один владелец результата и несколько исполнителей.</p><button class="btn" data-cb12="assign-back">К списку целей</button></header>
+      <div class="c12a-panel c12a-goal-panel"><div class="c12a-assignment-controls"><label class="c12a-field" for="c12a-goal">Цель<select id="c12a-goal" aria-label="Цель для назначения">${options.map(x=>option(x.id,x.title+(closed(x)?' · только просмотр':''),g.id)).join('')}</select></label><label class="c12a-field" for="c12a-owner">Владелец общего результата<select id="c12a-owner" ${readonly?'disabled':''}>${option('','Не назначен · только черновик',d.ownerId)}${knownPeople().map(p=>option(p.id,p.name,d.ownerId)).join('')}</select></label></div>${outside?'<div class="c12a-notice">Открытая цель находится вне текущего фильтра. Ее выбор сохранен; остальные варианты ограничены фильтрами сверху.</div>':'<p class="c12a-help">Цели ограничены фильтрами сверху. Исполнителей можно выбирать из всего кластера.</p>'}<div class="c12a-goal-summary"><div><span class="c12a-state">${esc(G_STATUSES[g.status]||g.status)}${g.isAdditional?' · ДОП':''}</span><h3>${esc(g.title)}</h3><p>${esc(g.criterion||'Критерий результата пока не указан.')}</p><small>${esc(qLabel(g.quarter))} · срок ${esc(g.dueDate||'не указан')}</small>${delta.ownerChanged&&g.ownerId?'<p class="c12a-owner-help">Прежний владелец остается исполнителем, пока вы явно не снимете назначение.</p>':''}</div><div class="c12a-progress"><span>Общий результат</span><strong>${g.progress}%</strong><small>Назначения его не меняют</small></div></div></div>
+      ${readonly?'<div class="c12a-notice">Цель закрыта. Состав и история доступны только для просмотра.</div>':''}
+      <div class="c12a-columns"><section class="c12a-panel"><div class="c12a-section-head"><h3>Добавить исполнителей</h3><small>Справочник кластера · ${knownPeople().length} человек</small></div><div class="c12a-filters"><label class="c12a-field" for="c12a-search">Поиск сотрудника<input id="c12a-search" type="search" value="${esc(d.query)}" placeholder="Имя, роль или команда"></label><div class="c12a-filter-pair"><label class="c12a-field" for="c12a-stream">Стрим<select id="c12a-stream">${option('all','Все стримы',d.streamId)}${data.current.streams.map(s=>option(s.id,s.name,d.streamId)).join('')}</select></label><label class="c12a-field" for="c12a-team">Команда<select id="c12a-team">${option('all','Все команды',d.teamId)}${teams.map(t=>option(t.id,t.name,d.teamId)).join('')}</select></label></div></div><div class="c12a-bulk"><span>Найдено ${candidates.length}</span>${!readonly?`<div><button class="btn small" data-cb12="assign-select-found">Выбрать найденных</button><button class="btn small" data-cb12="assign-clear-found">Снять найденных</button></div>`:''}</div><div class="c12a-candidates" role="group" aria-label="Кандидаты в исполнители">${candidates.map(p=>personRow(p,d,readonly)).join('')||'<div class="c12a-empty">Сотрудники не найдены. Измените поиск или фильтры.</div>'}</div></section>
+      <section class="c12a-panel"><div class="c12a-section-head"><h3>Исполнители <span class="c12a-count">${count}</span></h3><small>Полный состав, включая скрытых поиском</small></div><div class="c12a-selected">${d.selected.map(pid=>selectedRow(pid,d,readonly)).join('')||'<div class="c12a-empty">Дополнительные исполнители не назначены. Владелец результата указан выше.</div>'}</div><p class="c12a-selected-help">Можно назначить 10 исполнителей и больше. Один человек учитывается один раз. Фильтры не снимают назначения.</p></section></div>
+      ${!readonly?`<section class="c12a-panel c12a-save"><div class="c12a-save-summary"><strong id="c12a-save-state" role="status">${dirty?'Есть несохраненные назначения':'Назначения сохранены'}</strong><span>Добавляется: ${delta.added.length} · снимается: ${delta.removed.length}${delta.ownerChanged?' · меняется владелец':''}</span></div>${d.error?`<div id="c12a-error" class="c12a-error" role="alert" tabindex="-1">${esc(d.error)} <button class="btn small" data-cb12="assign-reload">Обновить данные</button></div>`:''}<label class="c12a-field" for="c12a-note">${delta.removed.length||delta.ownerChanged?'Причина изменения *':'Комментарий к назначению'}<textarea id="c12a-note" maxlength="2000" rows="2" placeholder="Причина изменения состава и договоренности">${esc(d.note)}</textarea></label>${delta.ownerChanged&&d.ownerId?`<label class="c12a-check"><input id="c12a-owner-confirm" type="checkbox" ${d.ownerConfirmed?'checked':''}>Новый владелец подтвердил ответственность за общий результат</label>`:''}${!count&&(g.participants||[]).length?`<label class="c12a-check"><input id="c12a-empty-confirm" type="checkbox" ${d.emptyConfirmed?'checked':''}>Сохранить без дополнительных исполнителей; владелец результата указан выше</label>`:''}<div class="c12a-save-actions"><p>Срок, статус и общий прогресс сохранятся. Снятые назначения останутся в истории.</p><div><button class="btn" data-cb12="assign-cancel">Отменить изменения</button><button id="c12a-save" class="btn primary" data-cb12="assign-save" ${!dirty?'disabled':''}>${ico('check',16)} Сохранить назначения</button></div></div></section>`:''}</section>`;
+  };
+  function syncStatus() {const save=$('#c12a-save'),label=$('#c12a-save-state');if(save)save.disabled=!A.dirty();if(label)label.textContent=A.dirty()?'Есть несохраненные назначения':'Назначения сохранены';if(UX11.status)UX11.status();}
+  function refresh() {
+    const host=$('#cb12-assignment');if(!host){render();return;}
+    const focus=document.activeElement,focusId=focus&&focus.id,selection=focus&&focus.selectionStart;
+    const list=host.querySelector('.c12a-candidates'),selected=host.querySelector('.c12a-selected'),listTop=list?list.scrollTop:0,selectedTop=selected?selected.scrollTop:0;
+    host.outerHTML=A.render();const nextList=$('.c12a-candidates'),nextSelected=$('.c12a-selected');if(nextList)nextList.scrollTop=listTop;if(nextSelected)nextSelected.scrollTop=selectedTop;
+    const next=focusId&&$('#'+focusId);if(next){next.focus({preventScroll:true});if(typeof selection==='number'&&typeof next.setSelectionRange==='function'&&['text','search'].includes(next.type))next.setSelectionRange(selection,selection);}
+    syncStatus();
+  }
+  A.open = function (gid) {
+    const g=goal(gid);if(!g){toast('Цель недоступна.');return false;}
+    if (!UX11.bypass && UX11.dirty()) {UX11.ask(()=>{A.discard();A.open(gid);});return false;}
+    if(draft&&draft.goalId!==gid&&!allowDiscard())return false;
+    closeModal();if(typeof c9CloseDrawer==='function')c9CloseDrawer(true);
+    if(!draft||draft.goalId!==gid)draft=makeDraft(g);
+    ui.inspectorOpen=false;ui.goalSelected=gid;ui.goalQuarter=g.quarter;ui.view='goals';ui.goalTab='assign';v5.module='goals';v5.goalView='assign';render();
+    const root=$('#cb12-assignment');if(root)root.scrollIntoView({block:'start'});return true;
+  };
+  A.action = function (action,pid) {
+    if(!['assign-open','assign-back','assign-cancel','assign-reload','assign-save','assign-select-found','assign-clear-found','assign-remove'].includes(action))return false;
+    if(action==='assign-open'){A.open(pid);return true;}
+    const d=getDraft(),g=d&&goal(d.goalId);
+    if(action==='assign-back'){if(allowDiscard()){A.discard();navigate5('goals','streams');}return true;}
+    if(action==='assign-cancel'||action==='assign-reload'){if(allowDiscard(action==='assign-cancel'?'Отменить несохраненные назначения и вернуть сохраненный состав?':'Обновить данные и отменить несохраненные назначения?')){A.discard();refresh();}return true;}
+    if(!g||closed(g))return true;
+    if(action==='assign-save'){A.save();return true;}
+    if(action==='assign-select-found')d.selected=uniq([...d.selected,...A.candidates(d).map(p=>p.id)]).filter(x=>x!==d.ownerId);
+    else if(action==='assign-clear-found'){const found=new Set(A.candidates(d).map(p=>p.id));d.selected=d.selected.filter(x=>!found.has(x));}
+    else if(action==='assign-remove')d.selected=d.selected.filter(x=>x!==pid);
+    else return false;
+    d.error='';refresh();return true;
+  };
+  A.change = function (e) {
+    const el=e.target;if(!el||(!['c12a-goal','c12a-stream','c12a-team','c12a-owner','c12a-owner-confirm','c12a-empty-confirm'].includes(el.id)&&!(el.dataset&&el.dataset.cb12Person)))return false;
+    const d=getDraft();if(!d)return false;
+    if(el.id==='c12a-goal'){const target=el.value;if(!allowDiscard()){el.value=d.goalId;return true;}const g=goal(target);if(g){draft=makeDraft(g);ui.goalSelected=g.id;refresh();}return true;}
+    if(el.id==='c12a-stream'){d.streamId=el.value;if(d.teamId!=='all'&&!data.current.teams.some(t=>t.id===d.teamId&&t.streamId===d.streamId))d.teamId='all';refresh();return true;}
+    if(el.id==='c12a-team'){d.teamId=el.value;const t=data.current.teams.find(t=>t.id===d.teamId);if(t)d.streamId=t.streamId;refresh();return true;}
+    const g=goal(d.goalId);if(!g||closed(g))return false;
+    if(el.id==='c12a-owner'){
+      const next=el.value,selected=new Set(d.selected);
+      if(d.ownerId!==d.initialOwner&&d.ownerSelectionWasParticipant)selected.add(d.ownerId);
+      if(d.initialOwner&&next!==d.initialOwner&&findPerson(d.initialOwner))selected.add(d.initialOwner);
+      d.ownerSelectionWasParticipant=selected.has(next);if(next)selected.delete(next);d.selected=[...selected];d.ownerId=next;d.ownerConfirmed=false;d.error='';refresh();return true;
+    }
+    if(el.dataset&&el.dataset.cb12Person){const pid=el.dataset.cb12Person;if(pid!==d.ownerId&&findPerson(pid))d.selected=el.checked?uniq([...d.selected,pid]):d.selected.filter(x=>x!==pid);d.error='';refresh();return true;}
+    if(el.id==='c12a-owner-confirm'){d.ownerConfirmed=el.checked;syncStatus();return true;}
+    if(el.id==='c12a-empty-confirm'){d.emptyConfirmed=el.checked;syncStatus();return true;}
+    return false;
+  };
+  A.input = function (e) {
+    const el=e.target;if(!el||(!['c12a-search','c12a-note'].includes(el.id)&&!(el.dataset&&el.dataset.cb12Contribution)))return false;
+    const d=getDraft();if(!d)return false;
+    if(el.id==='c12a-search'){d.query=el.value.slice(0,200);refresh();return true;}
+    const g=goal(d.goalId);if(!g||closed(g))return false;
+    if(el.id==='c12a-note'){d.note=el.value;syncStatus();return true;}
+    if(el.dataset&&el.dataset.cb12Contribution){const pid=el.dataset.cb12Contribution;if(!d.selected.includes(pid))return true;const old=d.contributions[pid];d.contributions[pid]=old&&typeof old==='object'?Object.assign({},old,{expected:el.value.slice(0,400)}):el.value.slice(0,400);syncStatus();return true;}
+    return false;
+  };
+  renderGoalAssignment = function () { return A.render(); };
+  c8OpenAssignments = function (gid) { return A.open(gid); };
+  mobileAssign = function (gid) { return A.open(gid); };
+})();
+
+
+/* v0.12: explicit editing actions over the existing persisted goal/initiative models. */
+(function () {
+  const api = CB12.editors = {
+    goalContext: null,
+    goalMode: 'update',
+    closed: g => !!g && (['done', 'cancelled', 'replaced', 'archived'].includes(g.status) || !!g.archived || !!g.replacedById || !!g.replacedBy),
+    button(text, action, gid, cls = '') {
+      return `<button type="button" class="btn ${cls}" data-cb12="editor-${action}" data-id="${esc(gid || '')}">${text}</button>`;
+    },
+    participantIds(g) { return [...new Set(g.participants || [])].filter(pid => pid !== g.ownerId); },
+    count(g) {
+      const n = api.participantIds(g).length;
+      return n ? n + ' ' + c8Plural(n, 'исполнитель', 'исполнителя', 'исполнителей') : 'Назначить исполнителей';
+    },
+    mergeGoal(old, parsed) {
+      const result = Object.assign({}, old ? clone(old) : {}, parsed);
+      if (old) {
+        // Editing metadata never silently removes an assignment or its expected-work evidence.
+        const participants = [...new Set(old.participants || [])];
+        if (old.ownerId && old.ownerId !== result.ownerId && !participants.includes(old.ownerId)) participants.push(old.ownerId);
+        result.participants = participants.filter(pid => pid !== result.ownerId);
+        result.contributions = clone(old.contributions || {});
+        if (old.assignmentArchive) result.assignmentArchive = clone(old.assignmentArchive);
+      }
+      return result;
+    },
+    goalReasonErrors(g, next, reason) {
+      if (!g || reason.trim()) return [];
+      const changed = ['ownerId', 'streamId', 'dueDate', 'quarter'].some(k => (g[k] || '') !== (next[k] || ''));
+      return changed ? [{selector:'#ge-comment', message:'Укажи причину смены ответственного, стрима, квартала или срока.'}] : [];
+    },
+    openGoal(gid, mode) {
+      const g = gGet(gid); if (!g) return toast('Цель не найдена.');
+      const open = () => {
+        closeModal(); if (c9.drawer) c9CloseDrawer(true);
+        api.goalContext = {id:gid, revision:JSON.stringify(g)};
+        api.goalMode = mode;
+        if (ui.view !== 'goals') navigate5('goals', 'streams');
+        ui.goalQuarter = g.quarter; ui.goalSelected = gid; ui.inspectorOpen = true;
+        render();
+        const target = mode === 'edit' ? $('#ge-owner') : $('#ge-progress');
+        if (target) { target.focus({preventScroll:true}); target.scrollIntoView({block:'nearest'}); }
+      };
+      if (UX11.dirty() && !UX11.bypass) UX11.ask(open); else open();
+    },
+    action(action, gid) {
+      if (action === 'editor-goal-update' || action === 'editor-goal-edit') { api.openGoal(gid, action.endsWith('edit') ? 'edit' : 'update'); return true; }
+      if (action === 'editor-goal-assign') {
+        const open = () => { closeModal(); ui.inspectorOpen = false; c8OpenAssignments(gid); };
+        if (UX11.dirty() && !UX11.bypass) UX11.ask(open); else open();
+        return true;
+      }
+      if (action === 'editor-initiative-edit' || action === 'editor-initiative-update') {
+        const open = () => { closeModal(); c9CloseDrawer(true); c9Open(gid, action.endsWith('edit') ? 'edit' : 'update'); };
+        if (UX11.dirty() && !UX11.bypass) UX11.ask(open); else open();
+        return true;
+      }
+      return false;
+    },
+    change(e) {
+      const t = e.target;
+      if (t.id === 'ge-status' && t.value === 'done') {
+        const p = $('#ge-progress'); if (p) p.value = '100';
+        const range = $('#ge-range'); if (range) range.value = '100';
+      }
+      if (t.id === 'c9f-status' && t.value === 'done') {
+        const p = $('#c9f-progress'); if (p) p.value = '100';
+        if (c9.drawer) c9.drawer.draft.progress = 100;
+      }
+      return false;
+    },
+    input() { return false; },
+    decorate() {
+      document.querySelectorAll('.goal-gridrow.header').forEach(row => { const last = row.lastElementChild; if (last) last.textContent = 'Действия'; });
+      document.querySelectorAll('.c9-table').forEach(table => {
+        table.classList.add('cb12-initiative-table');
+        const widths = ['3.5%', '22%', '10%', '12%', '18%', '10%', '10%', '14.5%'];
+        table.querySelectorAll('col').forEach((col, i) => { if (widths[i]) col.style.width = widths[i]; });
+      });
+    }
+  };
+
+  // Visible owner control. Multiple assignments have their own screen and cannot be lost in this form.
+  const fieldsBefore = goalFormFields;
+  goalFormFields = function (g) {
+    const host = document.createElement('div'); host.innerHTML = fieldsBefore(g);
+    const team = host.querySelector('.c8-formteam');
+    if (team) {
+      const participants = api.participantIds(g);
+      team.outerHTML = `<section class="cb12-goal-ownership" data-c8-picker="ge"><div class="field"><label for="ge-owner">Ответственный за общий результат</label><select id="ge-owner"><option value="">Не назначен · только черновик</option>${data.people.map(p => `<option value="${esc(p.id)}" ${p.id === g.ownerId ? 'selected' : ''}>${esc(p.name)}</option>`).join('')}</select><small>Один владелец отвечает за результат цели. При передаче прежний владелец остается исполнителем.</small></div><div class="cb12-goal-assignment-line"><span>Команда исполнения</span>${g.id ? api.button(api.count(g), 'goal-assign', g.id, 'small') : '<small>Сначала сохрани цель, затем назначь исполнителей.</small>'}</div><div hidden>${participants.map(pid => `<input type="checkbox" name="ge-participant" value="${esc(pid)}" checked>`).join('')}</div></section>`;
+    }
+    const comment = host.querySelector('#ge-comment');
+    if (comment) {
+      const field = comment.closest('.field'), label = field && field.querySelector('label');
+      if (label) { label.textContent = 'Обновление / причина изменения'; label.setAttribute('for','ge-comment'); }
+      comment.placeholder = 'Что изменилось и почему; при передаче ответственности или изменении срока причина обязательна';
+      const hint = field && field.querySelector('small');
+      if (hint) hint.textContent = 'Обязательно при изменении прогресса, статуса, ответственного, стрима, квартала или срока.';
+    }
+    return host.innerHTML;
+  };
+
+  const readBefore = readGoalForm;
+  readGoalForm = function (gid = null) {
+    const out = readBefore(gid); if (out.error) return out;
+    const old = gid ? gGet(gid) : null;
+    out.goal = api.mergeGoal(old, out.goal);
+    // The older picker builds its message before the old owner is retained as an executor.
+    // Build the message from the final model so history never claims that person was removed.
+    const note = String(($('#ge-comment') || {}).value || '').trim(), changes=[];
+    if (old && old.ownerId !== out.goal.ownerId) changes.push('Ответственный: '+(old.ownerId?labelPerson(old.ownerId):'не назначен')+' → '+(out.goal.ownerId?labelPerson(out.goal.ownerId):'не назначен'));
+    if (old && old.productId !== out.goal.productId) changes.push('Продукт цели изменён');
+    out.comment = [note,...changes].filter(Boolean).join(' · ');
+    return out;
+  };
+
+  const errorsBefore = UX11.goalErrors;
+  UX11.goalErrors = function (gid) {
+    const errors = errorsBefore(gid), g = gid ? gGet(gid) : null;
+    if (api.closed(g)) errors.push({selector:'#ge-title', message:'Закрытая цель доступна только для просмотра. Для новой работы создай копию.'});
+    if (g && api.goalContext && api.goalContext.id === gid && api.goalContext.revision !== JSON.stringify(g)) errors.push({selector:'#ge-title',message:'Цель уже изменилась. Открой её заново перед сохранением.'});
+    const read = key => ($('#'+key) || {}).value || '';
+    errors.push(...api.goalReasonErrors(g, {ownerId:read('ge-owner'),streamId:read('ge-stream'),dueDate:read('ge-due'),quarter:read('ge-quarter')}, read('ge-comment')));
+    return errors;
+  };
+
+  saveGoalForm = function (gid = null) {
+    const form = $('#g-edit-form'), errors = UX11.goalErrors(gid);
+    if (errors.length) { UX11.errors(form, errors); return false; }
+    const out = readGoalForm(gid);
+    if (out.error) { UX11.errors(form,[{selector:'#ge-title',message:out.error}]); return false; }
+    const goal = out.goal, old = gid ? gGet(gid) : null, label = out.comment || (old ? 'Параметры цели обновлены' : 'Цель создана');
+    const before = old ? clone(old) : null;
+    const ok = UX11.commit(() => {
+      data.goalUndo.push(clone(data.goals)); if (data.goalUndo.length > 20) data.goalUndo.shift();
+      const index = data.goals.findIndex(g => g.id === goal.id);
+      if (index >= 0) data.goals[index] = goal; else data.goals.push(goal);
+      data.goalEvents.unshift({id:id('evt'),goalId:goal.id,at:new Date().toISOString(),actor:'Локальная запись',identityVerified:false,recordedFor:goal.ownerId || null,text:label,from:before ? before.progress : undefined,to:goal.progress,before,after:clone(goal)});
+      data.goalEvents = data.goalEvents.slice(0,200);
+    }, label);
+    if (!ok) return false;
+    closeModal(); api.goalContext = null;
+    ui.goalSelected = goal.id; ui.inspectorOpen = false; ui.goalQuarter = goal.quarter; ui.goalFilter = 'all';
+    // Keep filters unless the changed record would be hidden from the person who just saved it.
+    if (ui.goalPerson && !c8Assigned(goal).includes(ui.goalPerson)) ui.goalPerson = '';
+    if (ui.goalStream !== 'all' && ui.goalStream !== goal.streamId) ui.goalStream = 'all';
+    if (ui.goalTeam !== 'all' && ui.goalTeam !== goal.teamId) ui.goalTeam = 'all';
+    render(); return true;
+  };
+
+  UX11.goalLayout = function (g) {
+    const host = document.createElement('div'); host.innerHTML = goalFormFields(g);
+    const take = (selector, closest) => { const el=host.querySelector(selector); if(!el)return ''; const node=closest?el.closest(closest):el; node.remove(); return node.outerHTML; };
+    const progress=take('.goal-progress-editor'),status=take('#ge-status','.field'),comment=take('#ge-comment','.field'),ownership=take('.cb12-goal-ownership');
+    const edit = api.goalContext && api.goalContext.id === g.id && api.goalMode === 'edit';
+    if (edit) return `<div class="cb12-goal-edit-layout"><div class="cb12-editor-context">Ответственный, общий прогресс и параметры цели. Состав исполнителей меняется отдельно.</div>${ownership}<div class="cb12-goal-progress-fields">${progress}${status}</div>${comment}${host.innerHTML}</div>`;
+    return `<div class="u11-goal-update"><h3>Обновить общий прогресс</h3>${progress}${status}${comment}</div><div class="cb12-editor-linkline">${api.button('Редактировать ответственного и параметры', 'goal-edit', g.id)}${api.button(api.count(g), 'goal-assign', g.id)}</div><details class="u11-details cb12-goal-parameters"><summary>Параметры цели</summary><div>${ownership}${host.innerHTML}</div></details>`;
+  };
+
+  const inspectorBefore = renderGoalInspector;
+  renderGoalInspector = function () {
+    const g = gGet(ui.goalSelected); if (!g) return inspectorBefore();
+    if (!api.goalContext || api.goalContext.id !== g.id) { api.goalContext={id:g.id,revision:JSON.stringify(g)}; api.goalMode='update'; }
+    const host=document.createElement('div'); host.innerHTML=inspectorBefore();
+    const headline=host.querySelector('.inspect-topline');
+    if (headline) headline.innerHTML=(api.closed(g)?'Просмотр цели':api.goalMode==='edit'?'Редактирование цели':'Обновление прогресса')+' '+inspectorClose();
+    if (api.closed(g)) {
+      host.querySelectorAll('input,select,textarea').forEach(el=>el.disabled=true);
+      const footer=host.querySelector('.inspector-footer');
+      if (footer) footer.innerHTML=`<span class="cb12-closed-note">Цель закрыта. История и состав сохранены.</span>${UX11.btn('Закрыть','goal-cancel')}<button class="btn" data-cb="copy-goal" data-id="${esc(g.id)}">Создать копию</button>`;
+    }
+    return host.innerHTML;
+  };
+
+  renderGoalRow = function (g) {
+    const team=data.current.teams.find(t=>t.id===g.teamId),closed=api.closed(g);
+    return `<div class="goal-gridrow cb12-goal-row ${ui.goalSelected===g.id?'selected':''} ${g.isAdditional?'goal-additional':''}"><div class="goal-titleline"><div><button class="cb12-goal-title" type="button" data-cb12="editor-goal-edit" data-id="${esc(g.id)}">${goalTitle5(g)}</button><small>${esc(team?team.name:'Цель стрима')}</small></div></div><div class="goal-owner cb12-goal-owner"><span>${g.ownerId?esc(labelPerson(g.ownerId)):'Ответственный не назначен'}</span>${api.button(api.count(g),'goal-assign',g.id,'small cb12-executor-link')}</div>${gProgress(g)}<div class="goal-date ${gLate(g)?'late':''}">${gDate(g.dueDate)}</div><div>${gStatus(g)}</div><div class="cb12-row-actions">${closed?api.button('Просмотр','goal-edit',g.id):api.button('Обновить прогресс','goal-update',g.id,'cb12-soft')+api.button('Редактировать','goal-edit',g.id)}</div></div>`;
+  };
+
+  const catalogBefore=c8GoalCatalogCard;
+  c8GoalCatalogCard=function(g){const host=document.createElement('div');host.innerHTML=catalogBefore(g);const tools=host.querySelector('.c8-goalcard-tools');if(tools)tools.innerHTML=api.button(api.count(g),'goal-assign',g.id)+api.button('Обновить прогресс','goal-update',g.id)+api.button('Редактировать','goal-edit',g.id);return host.innerHTML;};
+
+  const initRowBefore=c9TableRow;
+  c9TableRow=function(x){const host=document.createElement('tbody');host.innerHTML=initRowBefore(x);const row=host.querySelector('tr');if(row){const cell=row.lastElementChild;cell.classList.add('cb12-init-actions');cell.innerHTML=api.button('Обновить прогресс','initiative-update',x.id,'cb12-soft')+api.button('Редактировать','initiative-edit',x.id);}return host.innerHTML;};
+  const initCardBefore=c9Card;
+  c9Card=function(x,board){const host=document.createElement('div');host.innerHTML=initCardBefore(x,board);const actions=host.querySelector('.c9-actions');if(actions){const old=actions.querySelector('[data-c9="update"]');if(old)old.outerHTML=api.button('Обновить прогресс','initiative-update',x.id,'cb12-soft');actions.insertAdjacentHTML('beforeend',api.button('Редактировать','initiative-edit',x.id));}return host.innerHTML;};
+
+  const initFieldsBefore=c9EditForm;
+  c9EditForm=function(quick){
+    const host=document.createElement('div');host.innerHTML=initFieldsBefore(quick);
+    const fields=host.querySelector('.c9-fields'),owner=host.querySelector('#c9f-itOwnerId'),progress=host.querySelector('#c9f-progress'),title=host.querySelector('#c9f-title');
+    if(fields&&owner){const o=owner.closest('label');o.classList.add('cb12-owner-field');const insert=title?title.closest('label').nextSibling:fields.firstChild;fields.insertBefore(o,insert);if(progress)fields.insertBefore(progress.closest('label'),o.nextSibling);}
+    const cm=host.querySelector('#c9f-comment');if(cm){const label=cm.closest('label');if(quick&&fields)fields.appendChild(label);cm.placeholder='Причина передачи ответственности, смены стрима или изменения срока';const hint=label.querySelector('small');if(hint)hint.textContent='При смене ответственного, стрима или планового периода причина обязательна.';}
+    return host.innerHTML;
+  };
+  const initErrorsBefore=UX11.c9Errors;
+  UX11.c9Errors=function(){const errors=initErrorsBefore(),ctx=c9.drawer;if(!ctx)return errors;const old=ctx.id?c9ById(ctx.id):null;
+    if(old&&((old.itOwnerId||'')!==(ctx.draft.itOwnerId||'')||(old.streamId||'')!==(ctx.draft.streamId||''))&&!ctx.comment.trim())errors.push({selector:'#c9f-comment',message:'Укажи причину смены ответственного от ИТ или стрима.'});
+    if(!Number.isInteger(ctx.draft.progress))errors.push({selector:'#c9f-progress',message:'Прогресс — целое число от 0 до 100.'});
+    const progress=$('#c9f-progress');if(progress&&progress.value==='')errors.push({selector:'#c9f-progress',message:'Укажи прогресс инициативы.'});
+    return errors;
+  };
+  const initiativeSaveBefore=c9Save;
+  c9Save=function(){const errors=UX11.c9Errors();if(errors.length){UX11.errors($('#c9-form'),errors);return false;}return initiativeSaveBefore();};
+  const initPaintBefore=c9PaintDrawer;
+  c9PaintDrawer=function(){initPaintBefore();const root=$('#c9-overlay');if(!root)return;root.querySelectorAll('[data-c9="edit"]').forEach(b=>b.textContent='Редактировать');root.querySelectorAll('[data-c9="quick"]').forEach(b=>b.textContent='Обновить прогресс');if(c9.drawer&&c9.drawer.mode==='update'){const h=root.querySelector('#c9-dialog-title');if(h)h.textContent='Обновить прогресс инициативы';}};
+
+  const decorateBefore=UX11.decorate;
+  UX11.decorate=function(){decorateBefore();api.decorate();};
+})();
+
+
+/* Integrate modules before the original first render and save. */
+(function () {
+  'use strict';
+  WORKSPACES6.market={title:'Биржа задач',icon:'briefcase',subtitle:'Постановка · ответственность · результат',card:'Задачи и исполнители',pages:{market:'Биржа задач'}};
+  WORKSPACES6.goals.pages.assign='Назначение целей';
+  const routeBase=routeFor5,applyBase=applyRoute5,navigateBase=navigate5,renderBase=render;
+  routeFor5=function(){return ui.view==='market'?'#/market/tasks':routeBase();};
+  applyRoute5=function(hash){
+    if(/^#\/?market(?:\/|$)/.test(hash||'')){ui.view='market';v5.module='market';v5.focus=false;ui.inspectorOpen=false;c9.presentation=null;return;}
+    if(ui.view==='market'){ui.view=v5.peopleView||'structure';v5.module='people';}
+    applyBase(hash);
+  };
+  navigate5=function(module,page){
+    if(module==='market'){
+      CB12.guard(()=>{closeModal();c9CloseDrawer(true);if(v5.module==='people')v5.peopleView=ui.view;if(v5.module==='goals')v5.goalView=ui.goalTab;
+        ui.view='market';v5.module='market';v5.focus=false;ui.inspectorOpen=false;c9.presentation=null;render();});return;
+    }
+    if(ui.view==='market'){closeModal();ui.view=v5.peopleView||'structure';v5.module='people';}
+    navigateBase(module,page);
+  };
+  portalModules5=function(){
+    const short={people:'Команды',goals:'Цели',initiatives:'Инициативы',market:'Биржа'};
+    return `<div class="portal-modules" role="group" aria-label="Рабочие разделы портала">${Object.entries(WORKSPACES6).map(([key,m])=>`<button class="module-card ${v5.module===key?'active':''}" data-v5="module" data-module="${key}" aria-label="${esc(m.title)}" aria-pressed="${v5.module===key}"><span class="module-card-icon">${ico(m.icon,22)}</span><span class="module-card-copy"><span class="module-card-title"><span class="cb12-long-title">${esc(m.title)}</span><span class="cb12-short-title">${short[key]||esc(m.title)}</span></span><span class="module-card-desc">${esc(m.card)}</span></span></button>`).join('')}</div>`;
+  };
+  render=function(){
+    CB12.normalize(data);
+    if(ui.view==='market'){
+      v5.module='market';document.body.dataset.workspace='market';syncRoute5();
+      const top=document.querySelector('#cb12-market-workspace')?.scrollTop||0;
+      document.querySelector('#app').innerHTML=CB12.marketShell();
+      const workspace=document.querySelector('#cb12-market-workspace');if(workspace)workspace.scrollTop=top;
+      UX11.decorate();
+    }else renderBase();
+    CB12.previousRoute=routeFor5(); CB12.decorate();
+  };
+  const refreshBase=c9Refresh;
+  c9Refresh=function(){refreshBase();CB12.decorate();};
+  const cleanBase=UX11.clean,dirtyBase=UX11.dirty;
+  UX11.dirty=function(){return dirtyBase()||!!CB12.assignments?.dirty();};
+  UX11.clean=function(){cleanBase();if(CB12.assignments?.dirty())CB12.assignments.discard();};
+  const saveBase=save;
+  save=function(){if(!CB12.importing)CB12.markNewEvents();const ok=saveBase();if(ok)CB12.trackEvents();return ok;};
+  CB12.baseExport=c8ExportObject;
+  c8ExportObject=function(){return CB12.exportObject();};
+  exportJSON=function(){c9Download('clusterboard-v012-backup.json',JSON.stringify(c8ExportObject(),null,2));toast('Сохранён JSON: структура, продукты, цели, инициативы и биржа задач.');};
+  const importBase=validateImport5;
+  validateImport5=function(raw){const next=importBase(raw);CB12.normalize(next);CB12.validate(next);return next;};
+  const menuBase=menu5;
+  menu5=function(){menuBase();const el=document.querySelector('.m-menu-grid');if(!el)return;
+    const exp=el.querySelector('[data-v5="export"] small'),imp=el.querySelector('[data-v5="import"] small');
+    if(exp)exp.textContent='Структура, продукты, цели, инициативы и биржа задач';
+    if(imp)imp.textContent='Экспорт ClusterBoard до v0.12 включительно';
+    if(v5.module==='market')el.querySelector('[data-v5="goal-undo"]')?.remove();
+    document.querySelectorAll('#modal-layer .transfer-muted').forEach(n=>{if(n.textContent.includes('v0.7'))n.textContent='v0.12 · Данные сохраняются в этом браузере. Серверная синхронизация не подключена.';});
+  };
+  const gateBase=window.CB11Gate;
+  const marketGuardActions=new Set(['market-home','market-new','market-detail','market-edit','market-claim','market-return','market-approve-return','market-reject-return','market-submit','market-accept','market-rework','market-tab','market-reset']);
+  function dispatch(action,pid,el){
+    if(action==='market-home'){navigate5('market');return;}
+    if(action.startsWith('market-'))return CB12.market.action(action,pid,el);
+    if(action.startsWith('assign-'))return CB12.assignments.action(action,pid,el);
+    if(action.startsWith('editor-'))return CB12.editors.action(action,pid,el);
+  }
+  window.CB11Gate=function(e){
+    const t=e.target;if(!(t instanceof Element))return gateBase(e);
+    if(UX11.asking)return gateBase(e);
+    if(e.type==='change'&&t.id==='import-file'){UX11.stop(e);void CB12.importFile(t);return;}
+    if(e.type==='keydown'&&ui.view==='goals'&&ui.goalTab==='assign'){
+      if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='s'){UX11.stop(e);CB12.assignments.save();return;}
+      if(e.key==='Escape'&&CB12.assignments.dirty()){UX11.stop(e);CB12.guard(()=>{CB12.assignments.discard();render();});return;}
+    }
+    if(e.type==='click'){
+      const b=t.closest('[data-cb12]');
+      if(b){UX11.stop(e);const a=b.dataset.cb12,invoke=()=>dispatch(a,b.dataset.id||'',b);
+        if(marketGuardActions.has(a))CB12.guard(invoke);else invoke();return;}
+    }
+    if(e.type==='change'||e.type==='input'){
+      const name=e.type;
+      for(const module of [CB12.assignments,CB12.market,CB12.editors])if(module&&module[name]&&module[name](e)){UX11.stop(e);UX11.status();return;}
+    }
+    gateBase(e);
+    if(e.type==='change'||e.type==='input'||e.type==='click')setTimeout(()=>CB12.persistPreferences(),0);
+  };
+  window.addEventListener('submit',e=>{
+    if(e.target.id!=='cb12m-form')return;e.preventDefault();e.stopImmediatePropagation();
+    const button=document.querySelector('#modal-layer .modal-actions .primary[data-cb12]');if(button)button.click();
+  },true);
+  const decorateBase=UX11.decorate;
+  UX11.decorate=function(){decorateBase();if(CB12.started)CB12.decorate();};
+  CB12.start=function(){
+    CB12.normalize(data);CB12.validate(data);CB12.trackEvents();
+    ui.view='structure';ui.version='current';ui.inspectorOpen=false;ui.perspective='cluster';ui.goalCollapsed={};
+    CB12.restorePreferences();CB12.started=true;
+    applyRoute5(CB12.initialHash||CB12.savedRoute||'#/people/structure');
+    render();
+    requestAnimationFrame(()=>{
+      if(!document.querySelector('#app .app, #app .m7-focus-shell'))throw Error('EMPTY_APP: интерфейс не построен');
+      window.CBRecovery.ready();save();CB12.persistPreferences();
+    });
+  };
+})();
+
+CB12.start();
+/* CB12_END */
 
 </script>
 </body>

@@ -1,0 +1,303 @@
+{
+  "version": "0.12",
+  "baseCommit": "72d3148c0a91716058a1c46bffc438a080f16185",
+  "htmlSha256": "88de658c94bd2a13403458a15e56a83643ee6436ca0f1aa8cf2326dbfaf8ab72",
+  "runtime": "v24.22.3",
+  "automated": {
+    "checks": 46,
+    "passed": 46,
+    "failed": 0,
+    "inlineScriptSyntaxChecks": 2,
+    "idempotentBuild": true,
+    "suites": {
+      "assignments": {
+        "scope": "Production v0.12 assignment module in Node VM, actual module functions, existing data shape, storage/DOM stubs; not browser QA",
+        "checks": 13,
+        "passed": 13,
+        "failed": 0,
+        "results": [
+          {
+            "name": "Uses actual IDs without demo seeding and renders owner plus multiple executors",
+            "pass": true
+          },
+          {
+            "name": "Saving 17 executors is persisted and preserves result, lineage and expected contributions",
+            "pass": true
+          },
+          {
+            "name": "Select/clear found only affects candidates and leaves hidden selected people intact",
+            "pass": true
+          },
+          {
+            "name": "Multiple team positions do not duplicate a person and secondary membership is searchable",
+            "pass": true
+          },
+          {
+            "name": "Removal needs a reason and archives original evidence without deleting it",
+            "pass": true
+          },
+          {
+            "name": "Owner change retains previous owner as executor and needs reason plus acceptance",
+            "pass": true
+          },
+          {
+            "name": "Active goal cannot lose owner; draft can remain ownerless without changing status",
+            "pass": true
+          },
+          {
+            "name": "Removing all executors requires explicit empty confirmation",
+            "pass": true
+          },
+          {
+            "name": "Storage failure rolls back whole model and retains draft for retry",
+            "pass": true
+          },
+          {
+            "name": "Changed entity revision and terminal goal reject assignment writes",
+            "pass": true
+          },
+          {
+            "name": "Cancelled goal change keeps dirty selection; accepted cancel restores saved composition",
+            "pass": true
+          },
+          {
+            "name": "Expected contribution edit preserves richer legacy contribution fields and unsafe names are escaped",
+            "pass": true
+          },
+          {
+            "name": "Current goal stays explicit outside filters and malformed assignment metadata is rejected",
+            "pass": true
+          }
+        ]
+      },
+      "editors": {
+        "scope": "Shipped v0.12 editors module, real legacy goal form parsers, minimal DOM/transaction stubs; browser QA is separate",
+        "checks": 7,
+        "passed": 7,
+        "failed": 0,
+        "results": [
+          {
+            "name": "Progress edit preserves ten executors, inactive contribution evidence and extension metadata",
+            "pass": true
+          },
+          {
+            "name": "Owner transfer requires reason and retains prior owner as executor without a misleading removal event",
+            "pass": true
+          },
+          {
+            "name": "Stale editor cannot overwrite an intervening assignment change",
+            "pass": true
+          },
+          {
+            "name": "Storage rejection leaves stored goal unchanged and keeps edited form for retry",
+            "pass": true
+          },
+          {
+            "name": "Closed goals reject writes; invalid percentages leave data unchanged",
+            "pass": true
+          },
+          {
+            "name": "Initiative owner transfer requires a reason before the base writer runs",
+            "pass": true
+          },
+          {
+            "name": "Initiative fractional or empty progress cannot silently save as a valid percentage",
+            "pass": true
+          }
+        ]
+      },
+      "market": {
+        "scope": "Actual persisted marketplace module in Node VM; browser and storage integration checked by parent.",
+        "summary": {
+          "checks": 14,
+          "passed": 14,
+          "failed": 0
+        },
+        "checks": [
+          {
+            "name": "Legacy data gains an empty market without replacing people, structures or goals",
+            "pass": true
+          },
+          {
+            "name": "Unknown, invalid, future or inconsistent timestamps never invent an idle duration",
+            "pass": true
+          },
+          {
+            "name": "Waiting is full 24-hour periods; assigned/done tasks have no active counter",
+            "pass": true
+          },
+          {
+            "name": "Claim requires an existing explicit person and accepted responsibility",
+            "pass": true
+          },
+          {
+            "name": "Return request retains assignee; approved return resets waiting, preserving creation and evidence",
+            "pass": true
+          },
+          {
+            "name": "A second return begins a separate waiting period and keeps both return events",
+            "pass": true
+          },
+          {
+            "name": "Result submission/rework/acceptance retain responsibility and require evidence/confirmation",
+            "pass": true
+          },
+          {
+            "name": "Repeated return request is rejected and a rejection preserves the assigned task",
+            "pass": true
+          },
+          {
+            "name": "Imported records are validated before adoption, including IDs, references and pending states",
+            "pass": true
+          },
+          {
+            "name": "Sort prioritizes longest known continuous waiting; unknown dates follow known ones",
+            "pass": true
+          },
+          {
+            "name": "Rendered task text is escaped and malformed due dates do not blank the page",
+            "pass": true
+          },
+          {
+            "name": "Task detail escapes user supplied modal titles before the legacy HTML renderer",
+            "pass": true
+          },
+          {
+            "name": "Publishing preserves legacy validation and blocks orphaned marketplace streams without mutating data",
+            "pass": true
+          },
+          {
+            "name": "Mobile keeps search and active filters outside a native collapsed disclosure; desktop remains open",
+            "pass": true
+          }
+        ]
+      },
+      "integration": {
+        "scope": "Actual built inline scripts; final CB12.start disabled; minimal DOM and controllable localStorage. Business functions are not substituted.",
+        "checks": 12,
+        "results": [
+          {
+            "name": "built production inline scripts initialize with real integration wrappers",
+            "pass": true
+          },
+          {
+            "name": "v0.11 browser data survive startup and actual save without replacing people or assignments",
+            "pass": true
+          },
+          {
+            "name": "existing empty catalogs remain empty on startup and import without adding demo people",
+            "pass": true
+          },
+          {
+            "name": "real assignment save persists 10+ executors, old contributions, lineage and historical results",
+            "pass": true
+          },
+          {
+            "name": "actual marketplace create action writes dates, ownership and ADR fields through UX11.commit",
+            "pass": true
+          },
+          {
+            "name": "real commit rolls back data and persisted bytes on storage failure, mutation error and tab conflict",
+            "pass": true
+          },
+          {
+            "name": "real assignment storage failure retains draft and rollback; retry succeeds once",
+            "pass": true
+          },
+          {
+            "name": "v0.11 import uses actual file workflow, backs up prior data and preserves historical actors",
+            "pass": true
+          },
+          {
+            "name": "actual download export and re-import preserve marketplace and assignment history",
+            "pass": true
+          },
+          {
+            "name": "rejected, cancelled and failed imports leave active and saved data intact",
+            "pass": true
+          },
+          {
+            "name": "saved filters round-trip across reload including future-only stream and team",
+            "pass": true
+          },
+          {
+            "name": "preference storage failure is isolated from business data and invalid IDs safely reset",
+            "pass": true
+          }
+        ]
+      }
+    }
+  },
+  "browser": {
+    "environment": "Cloud Chrome desktop; same actual static HTML served over HTTP with native localStorage. Mobile layout through 390x844 iframe, not a physical phone.",
+    "observedChecks": [
+      {
+        "name": "Task creation displays creation date and active waiting age",
+        "result": "passed"
+      },
+      {
+        "name": "Task claim clears active waiting and keeps explicit assignee",
+        "result": "passed"
+      },
+      {
+        "name": "Return request keeps assignee until approval",
+        "result": "passed"
+      },
+      {
+        "name": "Approved return preserves creation and restarts waiting",
+        "result": "passed"
+      },
+      {
+        "name": "Task and search/stream filters survive reload",
+        "result": "passed"
+      },
+      {
+        "name": "Goal progress changes from 65 to 70 and preserves assignments",
+        "result": "passed"
+      },
+      {
+        "name": "Ten executors saved and visible after reload; filtered candidates do not hide selected composition",
+        "result": "passed"
+      },
+      {
+        "name": "Unsaved assignments block navigation; continue editing retains draft",
+        "result": "passed"
+      },
+      {
+        "name": "Initiative created with dates, then progress 20 to 45 and IT owner changed; values survive reload",
+        "result": "passed"
+      },
+      {
+        "name": "Gantt shows initiative and saved 45 percent progress",
+        "result": "passed"
+      },
+      {
+        "name": "Cluster, stream and team views work; team depth survives reload",
+        "result": "passed"
+      },
+      {
+        "name": "Mobile marketplace opens with collapsed extra filters and visible active filter",
+        "result": "passed"
+      },
+      {
+        "name": "Mobile assignment document width equals 390px viewport; avatars are 30x30px",
+        "result": "passed"
+      },
+      {
+        "name": "Mobile goal owner change preserves ten executors and 70 percent; saved result visible on desktop after reload",
+        "result": "passed"
+      },
+      {
+        "name": "Final desktop assignment layout has one heading and round avatars",
+        "result": "passed"
+      }
+    ],
+    "limitations": [
+      "Safari/WebKit and physical iOS/Android devices not tested",
+      "No production server installation or live user-data migration was performed",
+      "Node integration tests do not replace browser layout testing",
+      "No shared backend or simultaneous multi-user service is implemented"
+    ]
+  },
+  "productionDeployment": false
+}
